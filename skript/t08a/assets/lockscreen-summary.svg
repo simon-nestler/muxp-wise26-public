@@ -27,7 +27,7 @@
     <text class="app" x="72" y="220">NEWS · 08:05</text>
     <text class="msg" x="72" y="248">Delegations meet for third round</text>
 
-    <rect class="card" x="50" y="280" width="380" height="72" rx="14"/>
+    <rect class="card" x="50" y="280" width="380" height="96" rx="14"/>
     <text class="app" x="72" y="308">NEWS · 09:41</text>
     <text class="msg-b" x="72" y="336">Ceasefire talks continue –</text>
     <text class="msg-b" x="72" y="336" dy="24">no agreement yet</text>

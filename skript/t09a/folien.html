@@ -1730,6 +1730,20 @@ strong { color: var(--ink); }
   border-bottom: 0.5pt solid var(--rule);
 }
 
+/* Kästen, Quellenzeile und Textmarker aus der Projektion (Klassen aus
+   build-thi.js): im Skript ruhiger, aber erkennbar dieselben. */
+blockquote.thi-aufloesung,
+blockquote.thi-prompt {
+  margin: 0.8em 0;
+  padding: 0.5em 0.9em;
+  border-left: 3pt solid #fcd430;
+  background: #f5f3ee;
+}
+blockquote.thi-prompt { border-left-color: #3391ff; background: #e2eefc; }
+blockquote:is(.thi-aufloesung, .thi-prompt) p { margin: 0; }
+p.thi-quelle { font-size: 0.85em; color: var(--ink-soft); }
+mark { background: linear-gradient(transparent 55%, #fcd430 55%, #fcd430 92%, transparent 92%); color: inherit; }
+
 </style>
 <style>.script-only,.annot-box,.annot-add{display:none!important}</style></head>
 <body data-slide-nums="horizontal"  data-marginalia="margin" data-reader="on">
@@ -1737,14 +1751,14 @@ strong { color: var(--ink); }
 <nav id="psiINT-reader-contents" class="rd-contents" aria-label="Contents" hidden>
   <div class="rd-head"><span class="rd-label">Contents</span><button type="button" class="rd-close" aria-label="Close contents">×</button></div>
   <ol class="rd-list">
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#opening">Opening</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-1" aria-label="Slides in this part: Opening"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-1"><li><a href="#karte-semester" data-rd="karte-semester"><span class="rd-num">2</span><span class="rd-text">Where we stand</span></a></li><li><a href="#these-core-conflict" data-rd="these-core-conflict"><span class="rd-num">3</span><span class="rd-text">The sync engine is production-ready in 2026 – the UX of the conflict case is unresearched.</span></a></li><li><a href="#kern-airplane-gallery" data-rd="kern-airplane-gallery"><span class="rd-num">4</span><span class="rd-text">Three columns: silently broken, honestly broken, still working</span></a></li><li><a href="#frage-empty-column" data-rd="frage-empty-column"><span class="rd-num">5</span><span class="rd-text">Why is the third column almost empty?</span></a></li><li><a href="#these-error-state" data-rd="these-error-state"><span class="rd-num">6</span><span class="rd-text">Most apps in 2026 still treat offline as an error state</span></a></li><li><a href="#fig-offline-error-states" data-rd="fig-offline-error-states"><span class="rd-num">7</span><span class="rd-text">Honestly broken, 2023 – three dead ends, two ways out</span></a></li><li><a href="#these-offline-is-a-place" data-rd="these-offline-is-a-place"><span class="rd-num">8</span><span class="rd-text">Offline is a place: the train, the basement, the tunnel, the border without a data plan.</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#two-things">Two things, one name</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-2" aria-label="Slides in this part: Two things, one name"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-2"><li><a href="#vergleich-local-first-vs-sync" data-rd="vergleich-local-first-vs-sync"><span class="rd-num">9</span><span class="rd-text">Two things, one name</span></a></li><li><a href="#vergleich-seven-ideals" data-rd="vergleich-seven-ideals"><span class="rd-num">10</span><span class="rd-text">The seven ideals (Ink &amp; Switch, 2019)</span></a></li><li><a href="#kern-map-2026" data-rd="kern-map-2026"><span class="rd-num">11</span><span class="rd-text">The 2026 map</span></a></li><li><a href="#these-market-took-latency" data-rd="these-market-took-latency"><span class="rd-num">12</span><span class="rd-text">Linear, Figma and Obsidian shipped the UX ideals – no spinners, network optional – and left data ownership and the long now in the essay.</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#conflict-case">The conflict case</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-3" aria-label="Slides in this part: The conflict case"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-3"><li><a href="#fig-sync-conflict" data-rd="fig-sync-conflict"><span class="rd-num">13</span><span class="rd-text">The conflict case</span></a></li><li><a href="#these-spend-deliberately" data-rd="these-spend-deliberately"><span class="rd-num">14</span><span class="rd-text">Offline capability is bought with conflict risk, one write operation at a time.</span></a></li><li><a href="#kern-three-strategies" data-rd="kern-three-strategies"><span class="rd-num">15</span><span class="rd-text">Three resolution strategies, three characters</span></a></li><li><a href="#quiz-shopping-list" data-rd="quiz-shopping-list"><span class="rd-num">16</span><span class="rd-text">Peer instruction · Your shopping list, edited offline on two devices – as the user, which strategy do you want?</span></a></li><li><a href="#these-strategy-follows-datatype" data-rd="these-strategy-follows-datatype"><span class="rd-num">17</span><span class="rd-text">The resolution strategy follows the data type: your vote on the shopping list moved as soon as the record became a care log.</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#interface">The interface requirement</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-4" aria-label="Slides in this part: The interface requirement"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-4"><li><a href="#vergleich-see-never-see" data-rd="vergleich-see-never-see"><span class="rd-num">18</span><span class="rd-text">What the human must see – and must never see</span></a></li><li><a href="#these-interface-lie" data-rd="these-interface-lie"><span class="rd-num">19</span><span class="rd-text">A silent merge that discards data is a lie told by an interface.</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#design">Designing inside the gap</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-5" aria-label="Slides in this part: Designing inside the gap"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-5"><li><a href="#challenge-conflict-ui" data-rd="challenge-conflict-ui"><span class="rd-num">20</span><span class="rd-text">Design the conflict UI</span></a></li><li><a href="#kern-vignette-variants" data-rd="kern-vignette-variants"><span class="rd-num">21</span><span class="rd-text">The vignette – same conflict, three data worlds</span></a></li><li><a href="#arbeit-conflict-ui" data-rd="arbeit-conflict-ui"><span class="rd-num">22</span><span class="rd-text">Design the conflict UI – 25:00</span></a></li><li><a href="#wand-three-variants" data-rd="wand-three-variants"><span class="rd-num">23</span><span class="rd-text">Resolution: three variants, one wall</span></a></li><li><a href="#stat-zero-studies" data-rd="stat-zero-studies"><span class="rd-num">24</span><span class="rd-text">0</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#switch">The switch</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-6" aria-label="Slides in this part: The switch"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-6"><li><a href="#these-role-switch" data-rd="these-role-switch"><span class="rd-num">25</span><span class="rd-text">The switch, as announced: the AI role now flips to object of examination.</span></a></li><li><a href="#challenge-machine-guess" data-rd="challenge-machine-guess"><span class="rd-num">26</span><span class="rd-text">The machine&#39;s confident guess</span></a></li><li><a href="#wand-comparison-findings" data-rd="wand-comparison-findings"><span class="rd-num">27</span><span class="rd-text">What the comparison shows</span></a></li><li><a href="#these-confident-improvisation" data-rd="these-confident-improvisation"><span class="rd-num">28</span><span class="rd-text">On a question the field has not answered between 2024 and 2026, the model still delivered a finished conflict dialog, in the tone it uses for settled ones.</span></a></li><li><a href="#these-seminar-offer" data-rd="these-seminar-offer"><span class="rd-num">29</span><span class="rd-text">I offer this gap as a seminar-paper topic.</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#closing">Closing</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-7" aria-label="Slides in this part: Closing"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-7"><li><a href="#sicherung-two-things-one-name" data-rd="sicherung-two-things-one-name"><span class="rd-num">30</span><span class="rd-text">Offline states and sync conflicts</span></a></li><li><a href="#frage-unsettled-ideology" data-rd="frage-unsettled-ideology"><span class="rd-num">31</span><span class="rd-text">Did the ideology fail on UX grounds – or on business grounds?</span></a></li><li><a href="#challenge-bridge-borderline" data-rd="challenge-bridge-borderline"><span class="rd-num">32</span><span class="rd-text">Until Topic 10: find your borderline case</span></a></li><li><a href="#danke" data-rd="danke"><span class="rd-num">33</span><span class="rd-text">Thank you</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#appendix">Appendix</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-8" aria-label="Slides in this part: Appendix"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-8"><li><a href="#fallback-part-a" data-rd="fallback-part-a"><span class="rd-num">34</span><span class="rd-text">Fallbacks</span></a></li><li><a href="#reserve-airplane-cases" data-rd="reserve-airplane-cases"><span class="rd-num">35</span><span class="rd-text">Reserve: two prepared airplane-mode cases</span></a></li><li><a href="#fig-three-screen-template" data-rd="fig-three-screen-template"><span class="rd-num">36</span><span class="rd-text">Reserve: the three-screen template</span></a></li><li><a href="#reserve-model-printout" data-rd="reserve-model-printout"><span class="rd-num">37</span><span class="rd-text">Reserve: the model&#39;s proposal as printout</span></a></li><li><a href="#frage-undo-meets-offline" data-rd="frage-undo-meets-offline"><span class="rd-num">38</span><span class="rd-text">What becomes of &quot;undo instead of confirm&quot; when the server is gone?</span></a></li><li><a href="#challenge-ideals-vs-reality" data-rd="challenge-ideals-vs-reality"><span class="rd-num">39</span><span class="rd-text">Self-study: ideals against reality</span></a></li><li><a href="#reserve-case-for-the-server" data-rd="reserve-case-for-the-server"><span class="rd-num">40</span><span class="rd-text">Reserve: the case for the server</span></a></li><li><a href="#reserve-kleppmann-keynote" data-rd="reserve-kleppmann-keynote"><span class="rd-num">41</span><span class="rd-text">Reserve: Kleppmann keynote – past, present, and future of local-first (2024)</span></a></li><li><a href="#reserve-zero-fine-print" data-rd="reserve-zero-fine-print"><span class="rd-num">42</span><span class="rd-text">Reserve: Zero 1.0 – the fine print (June 2026)</span></a></li><li><a href="#reserve-pwa-episode" data-rd="reserve-pwa-episode"><span class="rd-num">43</span><span class="rd-text">Reserve: platform politics as a UX risk – the PWA episode</span></a></li><li><a href="#sparring-check-question" data-rd="sparring-check-question"><span class="rd-num">44</span><span class="rd-text">Sparring partner block</span></a></li><li><a href="#sparring-deepening" data-rd="sparring-deepening"><span class="rd-num">45</span><span class="rd-text">Sparring partner block, continued</span></a></li><li><a href="#weiterdenken-part-a" data-rd="weiterdenken-part-a"><span class="rd-num">46</span><span class="rd-text">To think further</span></a></li><li><a href="#lit-sources" data-rd="lit-sources"><span class="rd-num">47</span><span class="rd-text">Sources</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#opening">Opening</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-1" aria-label="Slides in this part: Opening"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-1"><li><a href="#karte-semester" data-rd="karte-semester"><span class="rd-num">2</span><span class="rd-text">Where we stand</span></a></li><li><a href="#these-core-conflict" data-rd="these-core-conflict"><span class="rd-num">3</span><span class="rd-text">The sync engine is production-ready in 2026 – the UX of the conflict case is unresearched.</span></a></li><li><a href="#kern-airplane-gallery" data-rd="kern-airplane-gallery"><span class="rd-num">4</span><span class="rd-text">Three columns: silently broken, honestly broken, still working</span></a></li><li><a href="#frage-empty-column" data-rd="frage-empty-column"><span class="rd-num">5</span><span class="rd-text">Why is the third column almost empty?</span></a></li><li><a href="#these-error-state" data-rd="these-error-state"><span class="rd-num">6</span><span class="rd-text">Most apps in 2026 still treat offline as an error state</span></a></li><li><a href="#fig-offline-error-states" data-rd="fig-offline-error-states"><span class="rd-num">7</span><span class="rd-text">Honestly broken, 2023: three dead ends, two ways out</span></a></li><li><a href="#these-offline-is-a-place" data-rd="these-offline-is-a-place"><span class="rd-num">8</span><span class="rd-text">Offline is a place: the train, the basement, the tunnel, the border without a data plan.</span></a></li><li><a href="#lernziele-t09a" data-rd="lernziele-t09a"><span class="rd-num">9</span><span class="rd-text">Topic 9 · Learning objectives</span></a></li><li><a href="#leitfragen-t09a" data-rd="leitfragen-t09a"><span class="rd-num">10</span><span class="rd-text">Three questions for today</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#two-things">Two things, one name</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-2" aria-label="Slides in this part: Two things, one name"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-2"><li><a href="#vergleich-local-first-vs-sync" data-rd="vergleich-local-first-vs-sync"><span class="rd-num">11</span><span class="rd-text">Local-first and sync engine: two things, one name</span></a></li><li><a href="#vergleich-seven-ideals" data-rd="vergleich-seven-ideals"><span class="rd-num">12</span><span class="rd-text">Seven ideals: Ink &amp; Switch, 2019</span></a></li><li><a href="#kern-map-2026" data-rd="kern-map-2026"><span class="rd-num">13</span><span class="rd-text">Sync engines: the 2026 map</span></a></li><li><a href="#these-market-took-latency" data-rd="these-market-took-latency"><span class="rd-num">14</span><span class="rd-text">Linear, Figma and Obsidian shipped the UX ideals (no spinners, network optional) and left data ownership and the long now in the essay.</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#conflict-case">The conflict case</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-3" aria-label="Slides in this part: The conflict case"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-3"><li><a href="#fig-sync-conflict" data-rd="fig-sync-conflict"><span class="rd-num">15</span><span class="rd-text">Conflict case: two devices, one record</span></a></li><li><a href="#these-spend-deliberately" data-rd="these-spend-deliberately"><span class="rd-num">16</span><span class="rd-text">Offline capability is bought with conflict risk, one write operation at a time.</span></a></li><li><a href="#tabelle-three-strategies" data-rd="tabelle-three-strategies"><span class="rd-num">17</span><span class="rd-text">Resolution strategies: three characters</span></a></li><li><a href="#quiz-shopping-list" data-rd="quiz-shopping-list"><span class="rd-num">18</span><span class="rd-text">Peer instruction: as the user, which strategy do you want for your shopping list, edited offline on two devices?</span></a></li><li><a href="#these-strategy-follows-datatype" data-rd="these-strategy-follows-datatype"><span class="rd-num">19</span><span class="rd-text">The resolution strategy follows the data type: your vote on the shopping list moved as soon as the record became care documentation.</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#interface">The interface requirement</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-4" aria-label="Slides in this part: The interface requirement"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-4"><li><a href="#vergleich-see-never-see" data-rd="vergleich-see-never-see"><span class="rd-num">20</span><span class="rd-text">Interface requirement: what the human must see and never see</span></a></li><li><a href="#these-interface-lie" data-rd="these-interface-lie"><span class="rd-num">21</span><span class="rd-text">A silent merge that discards data is a lie told by an interface.</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#design">Designing inside the gap</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-5" aria-label="Slides in this part: Designing inside the gap"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-5"><li><a href="#kern-vignette-variants" data-rd="kern-vignette-variants"><span class="rd-num">22</span><span class="rd-text">Vignette: same conflict, three data worlds</span></a></li><li><a href="#challenge-conflict-ui" data-rd="challenge-conflict-ui"><span class="rd-num">23</span><span class="rd-text">Design the conflict UI</span></a></li><li><a href="#arbeit-conflict-ui" data-rd="arbeit-conflict-ui"><span class="rd-num">24</span><span class="rd-text">Conflict UI: 25 minutes</span></a></li><li><a href="#wand-three-variants" data-rd="wand-three-variants"><span class="rd-num">25</span><span class="rd-text">Resolution: three variants, one wall</span></a></li><li><a href="#kern-little-research" data-rd="kern-little-research"><span class="rd-num">26</span><span class="rd-text">Conflict UX: the state of research</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#switch">The switch</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-6" aria-label="Slides in this part: The switch"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-6"><li><a href="#these-role-switch" data-rd="these-role-switch"><span class="rd-num">27</span><span class="rd-text">The switch, as announced: the AI role now flips to object of examination.</span></a></li><li><a href="#challenge-machine-guess" data-rd="challenge-machine-guess"><span class="rd-num">28</span><span class="rd-text">The machine&#39;s confident guess</span></a></li><li><a href="#wand-comparison-findings" data-rd="wand-comparison-findings"><span class="rd-num">29</span><span class="rd-text">Machine comparison: what the audit shows</span></a></li><li><a href="#these-confident-improvisation" data-rd="these-confident-improvisation"><span class="rd-num">30</span><span class="rd-text">On a question the field has not answered between 2024 and 2026, the model still delivered a finished conflict dialog, in the tone it uses for settled ones.</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#closing">Closing</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-7" aria-label="Slides in this part: Closing"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-7"><li><a href="#leitfragen-antwort-t09a" data-rd="leitfragen-antwort-t09a"><span class="rd-num">31</span><span class="rd-text">The three questions for today, answered</span></a></li><li><a href="#these-seminar-offer" data-rd="these-seminar-offer"><span class="rd-num">32</span><span class="rd-text">I offer this gap as a seminar-paper topic.</span></a></li><li><a href="#sicherung-two-things-one-name" data-rd="sicherung-two-things-one-name"><span class="rd-num">33</span><span class="rd-text">Offline states and sync conflicts</span></a></li><li><a href="#frage-unsettled-ideology" data-rd="frage-unsettled-ideology"><span class="rd-num">34</span><span class="rd-text">Did the ideology fail on UX grounds or on business grounds?</span></a></li><li><a href="#challenge-bridge-borderline" data-rd="challenge-bridge-borderline"><span class="rd-num">35</span><span class="rd-text">Until Topic 10: find your borderline case</span></a></li><li><a href="#danke" data-rd="danke"><span class="rd-num">36</span><span class="rd-text">Thank you</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#appendix">Appendix</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-8" aria-label="Slides in this part: Appendix"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-8"><li><a href="#fallback-part-a" data-rd="fallback-part-a"><span class="rd-num">37</span><span class="rd-text">Fallbacks: from the session script</span></a></li><li><a href="#reserve-airplane-cases" data-rd="reserve-airplane-cases"><span class="rd-num">38</span><span class="rd-text">Reserve: two prepared airplane-mode cases</span></a></li><li><a href="#fig-three-screen-template" data-rd="fig-three-screen-template"><span class="rd-num">39</span><span class="rd-text">Reserve: the three-screen template</span></a></li><li><a href="#reserve-model-printout" data-rd="reserve-model-printout"><span class="rd-num">40</span><span class="rd-text">Reserve: the model&#39;s proposal as printout</span></a></li><li><a href="#frage-undo-meets-offline" data-rd="frage-undo-meets-offline"><span class="rd-num">41</span><span class="rd-text">What becomes of &quot;undo instead of confirm&quot; when the server is gone?</span></a></li><li><a href="#challenge-ideals-vs-reality" data-rd="challenge-ideals-vs-reality"><span class="rd-num">42</span><span class="rd-text">Self-study: ideals against reality</span></a></li><li><a href="#reserve-case-for-the-server" data-rd="reserve-case-for-the-server"><span class="rd-num">43</span><span class="rd-text">Reserve: the case for the server</span></a></li><li><a href="#reserve-kleppmann-keynote" data-rd="reserve-kleppmann-keynote"><span class="rd-num">44</span><span class="rd-text">Reserve: Kleppmann&#39;s 2024 keynote on local-first</span></a></li><li><a href="#reserve-zero-fine-print" data-rd="reserve-zero-fine-print"><span class="rd-num">45</span><span class="rd-text">Reserve: the fine print of Zero 1.0 (June 2026)</span></a></li><li><a href="#reserve-pwa-episode" data-rd="reserve-pwa-episode"><span class="rd-num">46</span><span class="rd-text">Reserve: the PWA episode, platform politics as a UX risk</span></a></li><li><a href="#sparring-check-question" data-rd="sparring-check-question"><span class="rd-num">47</span><span class="rd-text">Sparring partner block</span></a></li><li><a href="#sparring-deepening" data-rd="sparring-deepening"><span class="rd-num">48</span><span class="rd-text">Sparring partner block, continued</span></a></li><li><a href="#weiterdenken-part-a" data-rd="weiterdenken-part-a"><span class="rd-num">49</span><span class="rd-text">To think further</span></a></li><li><a href="#lit-sources" data-rd="lit-sources"><span class="rd-num">50</span><span class="rd-text">Sources</span></a></li></ol></li>
   </ol>
   <div class="rd-view"><div class="rd-view-row"><span class="rd-view-label" aria-hidden="true">Page</span><div class="rd-seg" role="group" aria-label="Page"><button type="button" data-set-scheme="auto" aria-pressed="false">Auto</button><button type="button" data-set-scheme="light" aria-pressed="false">Light</button><button type="button" data-set-scheme="dark" aria-pressed="false">Dark</button></div></div><div class="rd-view-row"><span class="rd-view-label" aria-hidden="true">Text</span><div class="rd-seg" role="group" aria-label="Text"><button type="button" data-set-face="serif" aria-pressed="false">Serif</button><button type="button" data-set-face="sans" aria-pressed="false">Sans</button></div></div></div>
   <div class="rd-foot" data-reader-slot="tools"></div>
@@ -1754,11 +1768,16 @@ strong { color: var(--ink); }
 <article class="chunk chunk-title" data-cover="classic" data-chunk-num="1" id="title">
   
   <span class="chunk-num" aria-hidden="true"><i>1</i></span>
-  <div class="thi-etappe">Topic 09 · Offline states and sync conflicts</div><h1 class="title-main">Offline states and sync conflicts</h1>
+  <div class="thi-etappe">Topic 9</div><h1 class="title-main">Offline states and sync conflicts</h1>
     
     
     <p class="title-presenter">Prof. Dr. Simon Nestler</p>
-    <div class="title-info"><p>Topic 9 of 13 · Lecture · Winter term 2026/27</p></div>
+    <div class="script-only">
+
+
+<p>Today the AI has three roles, and each change is announced. During the input it is a sparring partner: a model may explain replicas, CRDTs or the architecture of a sync engine, while the sorting into ideology and pragmatics is your own work. While you design the conflict screens it is excluded. Nobody has a validated answer for conflict UX, and the material a model was trained on has none either. After the announced switch it becomes the object of examination: the same task goes to a model, and you audit what it delivers with full confidence.</p>
+<p>If your term has fewer than 14 usable weeks, as winter term 2026/27 does, Topic 9 has no session of its own. This script then carries the whole topic, and every activity below says how to do it alone.</p>
+</div>
   
 </article>
 </section>
@@ -1789,7 +1808,7 @@ strong { color: var(--ink); }
   <h2 class="chunk-heading">Where we stand</h2>
   <p><figure class="figure-img" data-fig-id="semester-map"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 851" aria-labelledby="t d" id="psiINT-fig-1-root" role="img">
   <title id="psiINT-fig-1-t">The semester at a glance: 13 topics, one 90-minute lecture each, two anchors, five exercise double sessions U1 to U5, graded parts A to C and the seminar paper, week 14 as illness makeup date</title>
-  <desc id="psiINT-fig-1-d">Highlighted (yellow frame, tag TODAY): field 8. Thirteen numbered topic cells in three rows, read left to right: 1 Claims and their sources; 2 Patterns as a language; 3 Severity, formula and rubric; 4 The fidelity decision; 5 Building with the machine; 6 Anchor I, the audit lab; 7 Friction by design; 8 Notifications, designing against the filter; 9 Offline states and sync conflicts, droppable first; 10 Dark patterns, naming and judging; 11 Anchor II, the Brussels hearing; 12 Defending your design, droppable second; 13 Apps and the agent thesis. Topics 6 and 11 are dark anchors. Blue tags below the rows mark the exercise double sessions, each merging two topics: U1 topics 1 and 2, U2 3 and 4, U3 5 and 6, U4 7 and 8, U5 9 and 10. A dashed cell marks week 14, the illness makeup date for the final presentation. Yellow tags mark the milestones: exposé in week 5, interim state in week 10, final presentation (Parts A to C, staged from October to January).</desc>
+  <desc id="psiINT-fig-1-d">Highlighted (yellow frame, tag TODAY): field 8. Thirteen numbered topic cells in three rows, read left to right: 1 Claims and their sources; 2 Patterns as a language; 3 Severity, formula and rubric; 4 The fidelity decision; 5 Building with the machine; 6 The audit lab; 7 Friction by design; 8 Notifications, designing against the filter; 9 Offline states and sync conflicts, droppable first; 10 Dark patterns, naming and judging; 11 Anchor II, the Brussels hearing; 12 Defending your design, droppable second; 13 Apps and the agent thesis. Topics 6 and 11 are dark anchors. Blue tags below the rows mark the exercise double sessions, each merging two topics: U1 topics 1 and 2, U2 3 and 4, U3 5 and 6, U4 7 and 8, U5 9 and 10. A dashed cell marks week 14, the illness makeup date for the final presentation. Yellow tags mark the milestones: exposé in week 5, interim state in week 10, final presentation (Parts A to C, staged from October to January).</desc>
   <style>@scope (svg#psiINT-fig-1-root) {
 text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill: #031121; }
     .num { font-size: 24px; font-weight: 700; }
@@ -1827,8 +1846,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <text class="tt" x="812" y="182">the machine</text>
   <rect x="980" y="95" width="176" height="125" rx="10" fill="#1a2f6e"/>
   <text class="numw" x="1000" y="129">6</text>
-  <text class="ttw" x="1000" y="159">Anchor I:</text>
-  <text class="ttw" x="1000" y="182">the audit lab</text>
+  <text class="ttw" x="1000" y="159">The audit lab</text>
   <rect x="40" y="330" width="176" height="125" rx="10" fill="#e2eefc"/>
   <text class="num" x="60" y="364">7</text>
   <text class="tt" x="60" y="394">Friction</text>
@@ -1901,8 +1919,12 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>Week 9 of 14 · Topic 9 of 13 – third station of the resistance stretch: the dead zone. The most technical topic of the semester, framed here as a UX question. It ends in a research gap, and the gap comes with an offer for your seminar paper. Today: your airplane-mode gallery · two things, one name · the conflict case · conflict UI for three data types, designed inside the gap. LO 8 at Bloom level 4 to 5; the AI role changes twice today, announced each time. Airplane mode goes on in the room in a minute, and whatever came back on the Padlet from Topic 8 goes up beside it. Exercise U5 after Topic 10 combines both topics: offline triage and conflict case, then the dark-pattern filing. Then the semester turns from craft to law, with dark patterns (Topic 10) and the Brussels hearing (Topic 11). Next graded part on the map: the final presentation, Part C (upload Friday, 18 December).</p>
-<p>What you should already know. <em>Sync</em> basics: replicas, eventual consistency, why two offline edits to the same record create a conflict. <em>CRDTs</em> (conflict-free replicated data types) as the mathematics behind automatic merging; for this course the concept is enough. <em>PWA</em> status: iOS capabilities remain limited (push since 16.4, constrained APIs); Apple&#39;s February 2024 near-removal of EU home-screen web apps (reversed after protest) is the platform-politics case study in the reserve slides. The <em>local-first</em> essay: Ink &amp; Switch, 2019, seven ideals. Read it before the session; the ideals come up on the slides, and the self-study task in the appendix tests them against real apps.</p>
+<p>Topic 9 of 13, week 9 of 14 in the 14-week plan. Offline states are the third station of the resistance stretch. After friction in Topic 7 and the attention filter in Topic 8, the force working against your project is now the dead zone. It is the most technical topic of the semester, and we treat it as a UX question. Everything here works towards LO 8 at Bloom levels 4 to 5; the audit of a model&#39;s proposal near the end also trains LO 4.</p>
+<p>The topic starts with airplane mode on your own phone. It then separates two things that share one name, takes the conflict case apart, has you design conflict screens for three data types and ends in a research gap that comes with an offer for your seminar paper. Exercise U5 follows Topic 10 and combines both topics: the offline triage and the conflict case first, then the filing of a dark pattern. After that the semester turns from craft to law, with dark patterns in Topic 10 and the Brussels hearing in Topic 11. The next graded part on the map is the final presentation, Part C (upload Friday, 18 December).</p>
+<p>In a term without a session for Topic 9, work through this script in its order. The learning skill for Topic 9 (mxup-topic9-offline) helps with the offline half of Exercise U5.</p>
+<h3>What you should already know</h3>
+<p>Sync starts with replicas. Each device keeps its own copy of the data, and the copies agree only eventually, once they have exchanged their changes (eventual consistency). If two devices change the same record while both are offline, the copies disagree when they meet again: that is a conflict. CRDTs (conflict-free replicated data types) are the mathematics behind automatic merging; for this course the concept is enough.</p>
+<p>Progressive web apps remain limited on iOS, with push only since iOS 16.4 and several APIs constrained. In February 2024 Apple nearly removed home-screen web apps in the EU and reversed the step after protest; the reserve slides treat the episode as a case of platform politics. Read the local-first essay by Ink &amp; Switch (2019) before the topic. Its seven ideals come up in the input, and a self-study task in the appendix tests them against real apps.</p>
 </div>
   
   
@@ -1918,7 +1940,8 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <div class="script-only">
 
 
-<p>The technical half of the sentence is easy to document: Yjs and Automerge carry collaborative editors, PowerSync and ElectricSQL run in production, Zero reached 1.0 on June 8, 2026. For the other half we searched and came back empty: on how humans understand sync conflicts – which presentation preserves trust, when asking is reasonable, what a lossy merge does to someone&#39;s sense of their own work – we could not find a single empirical UX study from 2024–2026.</p>
+<p>The sentence has a technical half and an empirical half. The technical half is easy to document: production-ready sync engines exist, and one of them, Zero, reached version 1.0 on June 8, 2026. For the empirical half we searched and came back empty. How do people understand a sync conflict? Which presentation keeps their trust, when is it reasonable to ask them, and what does a lossy merge do to their sense of their own work? For 2024–2026 we found no empirical UX study on any of these questions.</p>
+<p>Most topics in this course teach settled knowledge. This one ends at its edge. You will design inside the gap twice: first without a model, then against one.</p>
 </div>
   
   
@@ -1934,7 +1957,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <p><strong>Every app on a phone without a network falls into one of three columns, and the third one stays nearly empty.</strong></p>
 <ul>
 <li><strong>Silently broken:</strong> the screen looks normal and nothing behind it works</li>
-<li><strong>Honestly broken:</strong> Fiverr and Zomato name the lost connection and offer one button, <em>Refresh</em> or <em>Try again</em> – then the task ends (screens from 2023, shown in a moment)</li>
+<li><strong>Honestly broken:</strong> Fiverr and Zomato name the lost connection and offer one button, <em>Refresh</em> or <em>Try again</em>, and then the task ends (screens from 2023)</li>
 <li><strong>Still working:</strong> Klarna and Chase UK come closest, and both are answering a service error, not a dead network</li>
 <li>Airplane mode on, <strong>two minutes</strong>, two apps from your own phone: which column?</li>
 <li>What came back <strong>on the Padlet</strong> goes up beside them, sorted into the same three columns, without names</li>
@@ -1942,7 +1965,8 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>Three columns hold every app on a phone without a network. Silently broken apps show a normal screen that does nothing, honestly broken apps name what is missing, and the third column, apps that kept working, stays nearly empty. Two minutes of airplane mode in the room fill the first two columns from the phones that are here; the screenshots from the Topic 8 collection task go up beside them. Fiverr and Zomato are the prepared cases for the second column, and the next slides show them. Keep your screenshot: Exercise U5 opens with the first break you found, yours or one of the prepared ones.</p>
+<p>Switch your phone to airplane mode, open two apps you use every day and give yourself two minutes. Each app lands in one of three columns. In the first, the app shows its usual screen and nothing behind it responds: the feed stays empty, a button does nothing, and nobody says why. In the second, the app tells you what is missing. In the third, it keeps doing its job without a network. When the topic runs as a session, the whole room sorts its phones at once, and the breaks posted on the Padlet after the Topic 8 bridge join them without names. The first two columns fill within minutes, and the third hardly at all.</p>
+<p>The prepared cases come from the 2025 edition of this course. Fiverr and Zomato are the examples for the second column; their error screens from 2023 follow shortly. Klarna and Chase UK come nearest to the third column, with a caveat: both react to a service error, and neither to a lost connection. Keep a screenshot of your first break. The first assignment of Exercise U5 starts with it, and if you have none, one of the prepared cases will do.</p>
 </div>
   
   
@@ -1955,7 +1979,12 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <span class="chunk-num" aria-hidden="true"><i>5</i></span>
   <span class="chunk-label">question</span>
   <h2 class="chunk-heading has-sub"><span class="hd-main">Why is the third column almost empty?</span> <span class="hd-sub">murmur · 60 seconds</span></h2>
-  
+  <div class="script-only">
+
+
+<p>Question: Why is the third column almost empty?</p>
+<p>In the session everyone talks it over with a neighbour for 60 seconds, and two or three answers are collected without comment. Write down your own guess before you read on. The answer comes with the next thesis, together with a number that seems to speak against it.</p>
+</div>
   
   
   
@@ -1967,11 +1996,13 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <span class="chunk-num" aria-hidden="true"><i>6</i></span>
   <span class="chunk-label">principle</span>
   <h2 class="chunk-heading">Most apps in 2026 still treat offline as an error state</h2>
-  <p><strong>About 97.5 % of Germany&#39;s surface has LTE from at least one operator</strong> (Bundesnetzagentur, Mobilfunk-Monitoring, January 2025). The number is measured outdoors, over area.</p>
+  <p><strong>About 97.5 % of Germany&#39;s surface has LTE from at least one operator.</strong> The number is measured outdoors, over area.</p>
+<p class="thi-quelle">Source: Bundesnetzagentur, Mobilfunk-Monitoring (status January 2025)</p>
 <div class="script-only">
 
 
-<p>Look at where the silently broken apps were opened: on the train, in a basement, in a tunnel, abroad without a data plan. Most 2026 apps treat those moments as an error state, a screen to apologize from. The obvious retort is that Germany is covered, and by area it is: the Bundesnetzagentur&#39;s Mobilfunk-Monitoring puts LTE coverage by at least one operator at around 97.5 % of the country&#39;s surface and 5G at around 93.9 %, status January 2025. Take the number seriously in both directions. It tells you that dead zones are not the normal case, and it says nothing about the carriage you are sitting in, the basement flat, the tunnel, or the building whose walls the signal does not reach. Area coverage is measured outdoors over surface, and your app runs wherever the person is.</p>
+<p>The answer to the murmur question: most apps in 2026 treat the absence of a network as an error state, a screen to apologise from. Nobody designed the third column, so it stays empty. Look at where the silently broken apps were opened: on a train, in a basement, in a tunnel, abroad without a data plan.</p>
+<p>The obvious objection is that Germany is covered, and by area it is. The Mobilfunk-Monitoring of the Bundesnetzagentur puts LTE coverage by at least one operator at around 97.5 % of the country&#39;s surface and 5G at around 93.9 % (status January 2025). Read the number in both directions. Dead zones are not the normal case. And area coverage is measured outdoors, over surface, so it says nothing about the carriage you sit in, the basement flat or the building whose walls the signal does not cross. Your app runs wherever the person happens to be.</p>
 </div>
   
   
@@ -1983,13 +2014,15 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   <span class="chunk-num" aria-hidden="true"><i>7</i></span>
   
-  <h2 class="chunk-heading">Honestly broken, 2023 – three dead ends, two ways out</h2>
+  <h2 class="chunk-heading">Honestly broken, 2023: three dead ends, two ways out</h2>
   <p><p class="bild-link">▣ Image shown in the lecture only: <a href="https://mobbin.com">Error screens: Fiverr, Zomato, Wise, Klarna, Chase UK, via Mobbin</a></p></p>
-<p><strong>Fiverr, Zomato and Wise end the task; Klarna keeps the shop open, Chase UK offers a second path.</strong> Screens via Mobbin, around mid-2023 · MUXP 04 Feedback &amp; Affordance, p. 7–12</p>
+<p><strong>Fiverr, Zomato and Wise end the task; Klarna keeps the shop open, Chase UK offers a second path.</strong></p>
+<p class="thi-quelle">Source: Mobbin (screens around mid-2023) · MUXP 04 Feedback &amp; Affordance, p. 7–12</p>
 <div class="script-only">
 
 
-<p>These five screens come from the 2025 edition of this course, recorded around mid-2023. Fiverr and Zomato name the network and offer one button, Refresh or Try again; Wise shows an exclamation mark and nothing else. All three are honestly broken, and all three end the task. Klarna shows the other answer: a banner reports a service disruption while the shop around it keeps working. Chase UK says &quot;OK, that didn&#39;t work&quot; and offers a second path, Take photo manually. Only Fiverr and Zomato show a lost connection; the other three are service or input errors, and they show the answer an offline state needs just as well. The same course set the rules for error messages: plain language, a precise name for the problem, a constructive next step, shown on the screen rather than in a modal dialog, and preventing the error is better still.</p>
+<p>Five screens from the 2025 edition of this course, recorded around mid-2023. Fiverr and Zomato name the missing network and offer a single button, Refresh or Try again. Wise shows an exclamation mark and a Try again button, nothing more. All three are honest, and all three end the task. Klarna gives the other answer: a banner reports a disruption while the shop around it keeps working. Chase UK says &quot;OK, that didn&#39;t work&quot; and offers a second path, Take photo manually.</p>
+<p>Only Fiverr and Zomato show a lost connection. Klarna, Wise and Chase UK react to a service or input error, yet the shape of their answer carries over to the offline case: stay usable, or open a second way. The same course set the rules for error messages. Use plain language, name the problem precisely, suggest a constructive next step, show the message on the screen rather than in a modal dialog, and where you can, prevent the error in the first place. In Exercise U5 the five screens serve as a grid for your own first break: a dead end with one button, an app that stays usable, or a second way.</p>
 </div>
   
   
@@ -2002,7 +2035,69 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <span class="chunk-num" aria-hidden="true"><i>8</i></span>
   <span class="chunk-label">principle</span>
   <h2 class="chunk-heading">Offline is a place: the train, the basement, the tunnel, the border without a data plan.</h2>
+  <div class="script-only">
+
+
+<p>The five screens apologise for a place. Whoever sees them is sitting in a train, standing in a basement, driving through a tunnel or has just crossed a border without a data plan. An error screen treats that moment as a fault that will pass. Treated as a place, offline becomes a context of use like the commute or the kitchen table: people are there for a while and want to get something done. Designing for it starts with the question of what they want to do there.</p>
+</div>
   
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="lernziele-t09a" data-chunk-num="9">
+  
+  <span class="chunk-num" aria-hidden="true"><i>9</i></span>
+  
+  <h2 class="chunk-heading">Topic 9 · Learning objectives</h2>
+  <p><strong>After this session you can treat a sync conflict as a UX problem and decide what your app must do offline (LO 8).</strong></p>
+<ul>
+<li>Tell <strong>local-first</strong> from a sync engine, and say which half of the seven ideals the market shipped</li>
+<li>Judge which functions must <strong>work offline</strong>, knowing that every offline write buys conflict risk</li>
+<li>Choose a <strong>resolution strategy</strong> by data type, blocking included, and say what the person must see</li>
+<li>Audit a model&#39;s <strong>conflict-UI proposal</strong> for where it sounds plausible and is wrong for the data type (LO 4)</li>
+</ul>
+<div class="script-only">
+
+
+<h3>Learning objectives</h3>
+<p>After this topic you can</p>
+<ul>
+<li>distinguish local-first as an ideology from a sync engine as a component, and explain which of the seven ideals products have adopted,</li>
+<li>decide which functions of your own app have to work offline, and justify the decision with the conflict risk that each offline write adds,</li>
+<li>choose a resolution strategy for a given data type, blocking offline writes included, and specify what the person has to see after a conflict and what they must never see,</li>
+<li>audit a conflict design that a model proposes, and show where it looks plausible and is still wrong for the data type in question.</li>
+</ul>
+<p>The first three belong to LO 8 and come back at the end, on the assessment slide, together with the questions for the final presentation. The fourth belongs to LO 4, which runs through the whole course.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="leitfragen-t09a" data-chunk-num="10">
+  
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>0</i></span>
+  
+  <h2 class="chunk-heading">Three questions for today</h2>
+  <ol>
+<li>Why can a team buy a sync engine and still not build local-first software?</li>
+<li>When is a silent merge defensible, and when is it negligent?</li>
+<li>What does a model deliver on a question that research has not answered?</li>
+</ol>
+<div class="script-only">
+
+
+<h3>Three questions for today</h3>
+<p>Three questions run through this topic. Each is answered where the answer falls, and all three come back, answered, at the end.</p>
+<ol>
+<li>Why can a team buy a sync engine and still not build local-first software?</li>
+<li>When is a silent merge defensible, and when is it negligent?</li>
+<li>What does a model deliver on a question that research has not answered?</li>
+</ol>
+</div>
   
   
   
@@ -2017,26 +2112,30 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-wide" id="vergleich-local-first-vs-sync" data-chunk-num="9">
+<article class="chunk chunk-free width-wide" id="vergleich-local-first-vs-sync" data-chunk-num="11">
   
-  <span class="chunk-num" aria-hidden="true"><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>1</i></span>
   
-  <h2 class="chunk-heading">Two things, one name</h2>
-  <p><strong>local-first – an ideology</strong></p>
+  <h2 class="chunk-heading">Local-first and sync engine: two things, one name</h2>
+  <p><strong>local-first: an ideology</strong></p>
 <ul>
 <li>Ink &amp; Switch, 2019: seven ideals</li>
 <li>core: your data belongs to you, the server is a guest</li>
 </ul>
-<p><strong>sync engine – pragmatics</strong></p>
+<p><strong>sync engine: pragmatics</strong></p>
 <ul>
 <li>latency down, offline possible</li>
 <li>conflicts handled somehow</li>
 </ul>
-<p>Either one works without the other: a sync engine for fast screens with no view on ownership, or data ownership built without any of today&#39;s engines.</p>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 1</strong> Because a sync engine is pragmatics and local-first is an ideology about who owns the data, and either one works without the other.</p>
+</blockquote>
+<p class="thi-quelle">Source: Kleppmann, Wiggins, van Hardenberg, McGranaghan (2019), Local-first software, Ink &amp; Switch · Smashing Magazine (May 2026)</p>
 <div class="script-only">
 
 
-<p>The label &quot;local-first&quot; gets attached to two different things. The first is an ideology, written down in 2019 by Kleppmann, Wiggins, van Hardenberg and McGranaghan in the Ink &amp; Switch essay: seven ideals, with data ownership at the center. Your data belongs to you, and the server is a guest. The second is an engineering component. A sync engine keeps a local replica so the interface does not wait for the network, and it resolves conflicts by some rule. Smashing Magazine&#39;s May 2026 piece on the architecture of local-first web development draws the same line. Mixing them up costs in both directions: a team that needed a cache ends up in a debate about ownership, and a team that wanted ownership buys an engine that is indifferent to who holds the data.</p>
+<p>The label local-first is attached to two different things. The first is an ideology. Kleppmann, Wiggins, van Hardenberg and McGranaghan wrote it down in 2019, in an essay for the research lab Ink &amp; Switch: seven ideals with data ownership at the centre. Your data belongs to you, and the server is a guest. The second is an engineering component. A sync engine keeps a local replica, so the interface does not wait for the network, and it settles conflicts by some rule. Smashing Magazine&#39;s piece on the architecture of local-first web development (May 2026) draws the same line.</p>
+<p>That answers the first question. A team can buy a sync engine and still not build local-first software, because the engine is pragmatics and local-first is an ideology about who owns the data. Each works without the other. A sync engine can make the screens of a product fast while all data stays on the vendor&#39;s servers, and data ownership can be built without any of today&#39;s engines. Mixing the two up is costly in both directions: a team that needed a cache ends up debating ownership, and a team that wanted ownership buys an engine that does not care who holds the data.</p>
 </div>
   
   
@@ -2044,11 +2143,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="vergleich-seven-ideals" data-chunk-num="10">
+<article class="chunk chunk-free width-wide" id="vergleich-seven-ideals" data-chunk-num="12">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>2</i></span>
   
-  <h2 class="chunk-heading">The seven ideals (Ink &amp; Switch, 2019)</h2>
+  <h2 class="chunk-heading">Seven ideals: Ink &amp; Switch, 2019</h2>
   <p><strong>Three UX promises</strong></p>
 <ul>
 <li>no spinners</li>
@@ -2063,10 +2162,13 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>you retain ultimate control</li>
 </ul>
 <p>Ideals 1 to 3 describe the product, ideals 4 to 7 the ownership of the work.</p>
+<p class="thi-quelle">Source: Kleppmann, Wiggins, van Hardenberg, McGranaghan (2019), Local-first software, Ink &amp; Switch</p>
 <div class="script-only">
 
 
-<p>Read the ideals by what they ask of a product team. The first three can be shipped: an app without loading spinners, an app that keeps working when the network drops, collaboration without friction. A product manager can put them on a roadmap without agreeing with anything else in the essay. The other four ask who owns the work, whether it outlives the vendor, who may read it and who decides. Manifestos bundle both kinds of promise, and the 2026 map on the next slide shows which kind got built.</p>
+<p>The essay mixes two kinds of promise, and the slide sorts them. Three can be shipped as product features: no loading spinners, an app that keeps working when the network drops, and collaboration without friction. A product manager can put them on a roadmap without agreeing with anything else in the essay. The other four ask who owns the work, whether it outlives the vendor, who may read it and who has the last word. [PRÜFEN: Die Zählung „Ideals 1 to 3 / 4 to 7“ folgt der Gruppierung der Folie, nicht der Reihenfolge im Essay; laut Dossier T09 steht dort „your work is not trapped“ an zweiter Stelle, und im Essay ist damit „not trapped on one device“ gemeint, während die Folie es den politischen Versprechen zuordnet.]</p>
+<p>The first ideal is older than the essay. The 2025 edition of this course quoted Luke Wroblewski&#39;s &quot;Avoid the Spinner&quot; (lukew.com, 17 September 2013), with the sentence &quot;we had made people watch the clock&quot;, and showed skeleton screens and page transitions as the alternative (MUXP 04 Feedback &amp; Affordance, WS 2025/26, p. 36–37).</p>
+<p>In the session a quick count by show of hands follows. Who has an app in the third column of the gallery that keeps the promise of network optional? And who has one where the data really lies with them and the work would outlive the vendor? Both numbers go on the board without comment. Run the same count on your own phone; the result comes back two steps later.</p>
 </div>
   
   
@@ -2074,37 +2176,42 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="kern-map-2026" data-chunk-num="11">
+<article class="chunk chunk-free width-wide" id="kern-map-2026" data-chunk-num="13">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>1</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>3</i></span>
   
-  <h2 class="chunk-heading">The 2026 map</h2>
+  <h2 class="chunk-heading">Sync engines: the 2026 map</h2>
   <p><strong>Production-ready engines, and three prominent apps that use part of the idea.</strong></p>
 <ul>
-<li>Yjs and Automerge have carried <strong>collaborative editors</strong> for years</li>
-<li>PowerSync and ElectricSQL run <strong>in production</strong></li>
+<li>Yjs and Automerge have carried collaborative editors for years, PowerSync and ElectricSQL run <strong>in production</strong></li>
 <li><strong>Zero 1.0</strong> shipped on June 8, 2026</li>
 <li>Linear built <strong>its own sync engine</strong>: the latency argument in pure form</li>
 <li>Figma runs multiplayer and is <strong>not strictly offline-first</strong></li>
 <li>Obsidian stays <strong>files-first</strong>, the most conservative and most durable variant</li>
 </ul>
 <p>What is missing from this map: a single mass-market product that fully lives the <em>ideology</em>.</p>
+<p class="thi-quelle">Source: InfoQ (June 2026), Zero reaches 1.0</p>
+<div class="script-only">
 
+
+<p>The engines are ready. Yjs and Automerge have been the basis of collaborative editors for years, PowerSync and ElectricSQL are used in production, and Zero, from Rocicorp, reached version 1.0 on June 8, 2026 (InfoQ). Three well-known apps each use a different part of the idea. Linear wrote a sync engine of its own to make the interface fast, which is the latency argument without any ideology attached. Figma lets several people edit the same file at once, and it does not claim to work fully offline. Obsidian keeps notes as plain files on your device; it is the most conservative of the three and the most likely to outlast its vendor. What the map lacks is a mass-market product that lives the whole ideology. [PRÜFEN: Belege für PowerSync und ElectricSQL im Produktiveinsatz, Yjs/Automerge in kollaborativen Editoren, Linears eigene Sync-Engine, Figma „not strictly offline-first“ und Obsidian „files-first“ fehlen im Dossier T09; die Quellenzeile nennt nur InfoQ für Zero 1.0.]</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-principle width-wide" id="these-market-took-latency" data-chunk-num="12">
+<article class="chunk chunk-principle width-wide" id="these-market-took-latency" data-chunk-num="14">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>2</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>4</i></span>
   <span class="chunk-label">principle</span>
-  <h2 class="chunk-heading">Linear, Figma and Obsidian shipped the UX ideals – no spinners, network optional – and left data ownership and the long now in the essay.</h2>
+  <h2 class="chunk-heading">Linear, Figma and Obsidian shipped the UX ideals (no spinners, network optional) and left data ownership and the long now in the essay.</h2>
   <div class="script-only">
 
 
-<p>Held against Linear, Figma and Obsidian, the UX half of the ideals reliably won: no spinners, network optional. The political half did not, and data ownership and the long now fall behind. Whether the ideology failed on UX grounds (people don&#39;t perceive the value) or on business grounds (nobody monetizes data that stays with the user) stays parked, probably for years.</p>
+<p>Held against these three apps, the ideals split along the line the slide drew. The promises you notice while using an app were shipped: no spinners, network optional. The promises about who owns the work stayed in the essay, above all data ownership and the long now. The two counts from the show of hands are a small sample of the same claim, unverified, but taken from your own phones. If the second count was not clearly smaller than the first, say so; the claim has to survive that.</p>
+<p>Why the political half lost is a separate question, and the topic leaves it open. To test the claim itself, take the self-study task &quot;ideals against reality&quot; in the appendix, about 20 minutes.</p>
 </div>
   
   
@@ -2120,11 +2227,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-figure width-wide" id="fig-sync-conflict" data-chunk-num="13">
+<article class="chunk chunk-figure width-wide" id="fig-sync-conflict" data-chunk-num="15">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>5</i></span>
   
-  <h2 class="chunk-heading">The conflict case</h2>
+  <h2 class="chunk-heading">Conflict case: two devices, one record</h2>
   <p><figure class="figure-img" data-fig-id="sync-conflict"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" aria-labelledby="t d" id="psiINT-fig-2-root" role="img">
   <title id="psiINT-fig-2-t">The conflict case: two devices edit the same record offline; at sync, two states meet and one truth is needed</title>
   <desc id="psiINT-fig-2-d">Schema of a sync conflict. On the left, one shared record. Two arrows diverge to Device A and Device B. In a shaded zone labeled offline, each device makes its own edit, producing state A and state B. Both arrows converge on the right into a highlighted sync node marked with a question mark and the caption: two states, one truth needed.</desc>
@@ -2188,22 +2295,27 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <text x="1020" y="424" class="meta" text-anchor="middle">one truth needed</text>
 </svg></figure></p>
 <p><strong>Two devices, both offline, both edit the same record.</strong></p>
+<div class="script-only">
 
+
+<p>The diagram shows the smallest conflict there is. Two devices share the state of one record. Both go offline, and there is no connection between them. Device A edits the record and now holds state A; device B edits the same record and holds state B. When the two sync again, two states meet and only one truth can remain. Some part of the system has to decide which one, and the sync engine offers three ways to do it.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-principle width-wide" id="these-spend-deliberately" data-chunk-num="14">
+<article class="chunk chunk-principle width-wide" id="these-spend-deliberately" data-chunk-num="16">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>6</i></span>
   <span class="chunk-label">principle</span>
   <h2 class="chunk-heading">Offline capability is bought with conflict risk, one write operation at a time.</h2>
   <div class="script-only">
 
 
-<p>A requirement that says &quot;everything must work offline&quot; leaves every one of these decisions open. Every write operation that works offline is a potential conflict, and conflicts are only one of the bills. The device needs storage for the local copy, and the code needs a path for every case where two copies disagree. As in Topic 8, the renunciation sentence is the hardest part to write, and in Exercise U5 it is the fourth line of your triage.</p>
+<p>Every write operation that works offline is a possible conflict like the one in the diagram. A requirement that says &quot;everything must work offline&quot; therefore leaves every one of these decisions open. Conflicts are not the only cost. The device needs storage for its local copy, and the code needs a path for every case in which two copies disagree. Offline capability is something you spend deliberately, function by function.</p>
+<p>As in Topic 8, the sentence about what you give up is the hardest one to write. In Exercise U5 it is the fourth line of your triage: the one function of your app that honestly need not survive offline.</p>
 </div>
   
   
@@ -2211,22 +2323,45 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="kern-three-strategies" data-chunk-num="15">
+<article class="chunk chunk-free width-wide" id="tabelle-three-strategies" data-chunk-num="17">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>5</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>7</i></span>
   
-  <h2 class="chunk-heading">Three resolution strategies, three characters</h2>
+  <h2 class="chunk-heading">Resolution strategies: three characters</h2>
   <p><strong>Three ways a sync engine settles two offline edits to the same record.</strong></p>
-<ul>
-<li>With <strong>last-write-wins</strong> the later edit survives: simple and lossy, someone&#39;s change dies quietly</li>
-<li>A <strong>merge (CRDT)</strong> is automatic and elegant, and occasionally surprising: both changes survive into a result neither author wanted</li>
-<li><strong>Asking the user</strong> is honest and expensive. The human must understand what happened in order to decide</li>
-</ul>
-<p>In the activity you pick one of them for a concrete record.</p>
+<table>
+<thead>
+<tr>
+<th>Strategy</th>
+<th>What happens to the two edits</th>
+<th>Who learns of the conflict</th>
+<th>Character</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Last-write-wins</td>
+<td>the later edit survives, the earlier one dies quietly</td>
+<td>nobody</td>
+<td>simple and lossy</td>
+</tr>
+<tr>
+<td>Merge (CRDT)</td>
+<td>both survive, sometimes into a result neither author wanted</td>
+<td>nobody</td>
+<td>automatic, elegant, occasionally surprising</td>
+</tr>
+<tr>
+<td>Ask the user</td>
+<td>the person decides between the two versions</td>
+<td>the person, who has to understand what happened</td>
+<td>honest and expensive</td>
+</tr>
+</tbody></table>
 <div class="script-only">
 
 
-<p>Last-write-wins needs no interface at all. The later timestamp survives, the earlier edit is gone, and nobody is told. Merging, done properly with CRDTs, keeps both edits, which sounds safer until the merged record turns out to be one that neither author wrote. Asking the user is the only option of the three that admits a conflict happened. It is also the expensive one: the question is useless unless the person can reconstruct what two devices did while they were offline, and every question costs attention.</p>
+<p>Last-write-wins needs no interface at all. The later timestamp survives, the earlier edit is gone, and nobody is told. Merging, done properly with CRDTs, keeps both edits. That sounds safer until the merged record turns out to be one that neither author wrote. Asking the user is the only one of the three that admits a conflict happened, and it is also the most expensive. The question helps only if the person can reconstruct what two devices did while they were offline, and every question costs attention.</p>
+<p>None of the three is right in general. Which one fits depends on what the record holds, and the next question tests that with a shopping list.</p>
 </div>
   
   
@@ -2234,11 +2369,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="quiz-shopping-list" data-chunk-num="16">
+<article class="chunk chunk-free width-wide" id="quiz-shopping-list" data-chunk-num="18">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>6</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>8</i></span>
   
-  <h2 class="chunk-heading">Peer instruction · Your shopping list, edited offline on two devices – as the user, which strategy do you want?</h2>
+  <h2 class="chunk-heading">Peer instruction: as the user, which strategy do you want for your shopping list, edited offline on two devices?</h2>
   <ol>
 <li>last-write-wins</li>
 <li>merge</li>
@@ -2247,7 +2382,8 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>The vote on the shopping list usually splits between merge and ask. Replace &quot;shopping list&quot; with &quot;care documentation&quot; and many votes move; replace it with &quot;money transfer&quot; and they move again.</p>
+<p>Question: Your shopping list was edited offline on two devices. As the user, which strategy do you want: last-write-wins, merge, or ask me?</p>
+<p>In the session everyone votes alone, then talks to a neighbour, then votes again. Cast your own vote before you read on. Then replace the shopping list with care documentation, and after that with a money transfer, and vote once more each time.</p>
 </div>
   
   
@@ -2255,12 +2391,16 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-principle width-wide" id="these-strategy-follows-datatype" data-chunk-num="17">
+<article class="chunk chunk-principle width-wide" id="these-strategy-follows-datatype" data-chunk-num="19">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>7</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>9</i></span>
   <span class="chunk-label">principle</span>
-  <h2 class="chunk-heading">The resolution strategy follows the data type: your vote on the shopping list moved as soon as the record became a care log.</h2>
-  
+  <h2 class="chunk-heading">The resolution strategy follows the data type: your vote on the shopping list moved as soon as the record became care documentation.</h2>
+  <div class="script-only">
+
+
+<p>The vote on the shopping list usually splits between merge and ask. For groceries a merge is charming: two people added items, and the merged list holds both. Replace the shopping list with care documentation, and many votes move towards asking, because a merged entry about a patient that no nurse wrote is no longer harmless. Replace it with a money transfer, and the votes move again. The technical conflict was the same every time. What moved the vote was the data type, and that is the rule: the resolution strategy follows the data type.</p>
+</div>
   
   
   
@@ -2275,11 +2415,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-wide" id="vergleich-see-never-see" data-chunk-num="18">
+<article class="chunk chunk-free width-wide" id="vergleich-see-never-see" data-chunk-num="20">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>8</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>0</i></span>
   
-  <h2 class="chunk-heading">What the human must see – and must never see</h2>
+  <h2 class="chunk-heading">Interface requirement: what the human must see and never see</h2>
   <p><strong>must see</strong></p>
 <ul>
 <li><em>that</em> a conflict happened: <strong>detection</strong></li>
@@ -2296,7 +2436,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>A conflict screen can fail in two opposite directions. It can stay silent, so the person never learns that one of two edits was dropped. Or it can explain itself in the vocabulary of the sync engine, with vector clocks, replica IDs and CRDT state, which is accurate and of no use to someone who wanted their list back. What the person needs is narrower: the fact that a conflict happened, the record and the two versions at stake, and what became of their own work.</p>
+<p>A conflict screen can fail in two opposite directions. It can stay silent, so the person never learns that one of two edits was dropped. Or it can explain itself in the vocabulary of the sync engine, with vector clocks, replica IDs and CRDT state, which is accurate and of no use to someone who wants their list back. What the person needs is narrower. They need to learn that a conflict happened, which record and which two versions are involved, and what became of their own work. The word work is chosen on purpose. Nobody feels they lost a record; they feel they lost something they did.</p>
 </div>
   
   
@@ -2304,16 +2444,16 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-principle width-wide" id="these-interface-lie" data-chunk-num="19">
+<article class="chunk chunk-principle width-wide" id="these-interface-lie" data-chunk-num="21">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>1</i></span>
   <span class="chunk-label">principle</span>
   <h2 class="chunk-heading">A silent merge that discards data is a lie told by an interface.</h2>
-  <p><strong>Choosing last-write-wins is legitimate engineering. But then it is a <em>decision to lie by omission</em>, and someone should have signed it.</strong></p>
+  <p><strong>Choosing last-write-wins is legitimate engineering.</strong></p>
 <div class="script-only">
 
 
-<p>A merge that drops data and says nothing tells the person that nothing happened. Somebody on the team chose that behavior, usually for sound reasons: simplicity, predictability, lower support cost. The course&#39;s habit of logging what the machine did returns here at system level.</p>
+<p>A merge that drops data and says nothing tells the person that nothing happened. The app makes a false statement by staying silent, which is why we call it a lie told by an interface. Choosing last-write-wins can still be sound engineering: it is simple, predictable and cheap to support. Then, however, the team has decided to lie by omission, and that decision belongs on record, with a name under it. This course asks you throughout to log what the machine did and what you decided. Here the same habit applies to the system you build.</p>
 </div>
   
   
@@ -2329,30 +2469,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-exercise width-wide" id="challenge-conflict-ui" data-chunk-num="20">
+<article class="chunk chunk-free width-wide" id="kern-vignette-variants" data-chunk-num="22">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>0</i></span>
-  <span class="chunk-label">exercise</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Design the conflict UI</span> <span class="hd-sub">Activity · 25 minutes</span></h2>
-  <p><strong>Task:</strong> Each group gets one data variant of the same scenario – two devices, two offline edits: (a) shopping list, (b) care documentation, (c) money transfer draft. On paper: the three screens – detection, decision, confirmation.</p>
-<ul>
-<li><strong>Time:</strong> 25 min</li>
-<li><strong>Form:</strong> teams of three (four only if the numbers do not divide), paper</li>
-<li><strong>Result:</strong> three-screen paper flow</li>
-<li><strong>AI role: excluded.</strong> The machine does not know this answer either – yours will be compared against its confident guess afterwards.</li>
-</ul>
-
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>2</i></span>
   
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-free width-wide" id="kern-vignette-variants" data-chunk-num="21">
-  
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>1</i></span>
-  
-  <h2 class="chunk-heading">The vignette – same conflict, three data worlds</h2>
+  <h2 class="chunk-heading">Vignette: same conflict, three data worlds</h2>
   <p><strong>Underneath, the identical technical conflict: two devices, two offline edits, one record.</strong></p>
 <ul>
 <li>Variant (a) is a <strong>shopping list</strong>, with everyday stakes</li>
@@ -2360,48 +2481,10 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>Variant (c), a <strong>money transfer draft</strong>, puts money at stake</li>
 </ul>
 <p>If you get stuck, the three-screen template (detection, decision, confirmation) is in the appendix.</p>
-
-  
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-free width-standard" id="arbeit-conflict-ui" data-chunk-num="22">
-  
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>2</i></span>
-  
-  <h2 class="chunk-heading">Design the conflict UI – 25:00</h2>
-  <p><strong>Your data variant, on paper: detection – decision – confirmation.</strong></p>
-<ul>
-<li>what does the human <strong>see</strong> at each of the three moments?</li>
-<li>and what does the human <strong>never see</strong>?</li>
-<li><strong>AI role: excluded</strong> until the announced switch</li>
-</ul>
-
-  
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-free width-standard" id="wand-three-variants" data-chunk-num="23">
-  
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>3</i></span>
-  
-  <h2 class="chunk-heading">Resolution: three variants, one wall</h2>
-  <p><strong>The paper flows hang side by side, grouped by data variant.</strong></p>
-<ul>
-<li>For the <strong>shopping list</strong>, most groups merged, often silently. Defensible there.</li>
-<li><strong>Care documentation</strong> leaves only asking; a silent merge would be negligent in the literal duty-of-care sense</li>
-<li>Money? Most groups <strong>did not resolve at all</strong>. They blocked.</li>
-<li>A fourth strategy the input had not listed: <strong>prevent the conflict by construction</strong>, with no offline writes for this data type</li>
-<li>Leave <strong>the paper flows</strong> on the wall: the machine&#39;s proposal will hang beside them</li>
-</ul>
 <div class="script-only">
 
 
-<p>One technical conflict in three data variants, and the wall usually sorts itself. Groceries get merged, often without telling anyone, and for a shopping list that is defensible. For a care record the same silent merge would be negligent in the literal duty-of-care sense, so those groups design a question. With money most groups refuse to resolve anything and block offline writes for the transfer draft altogether. The input listed three strategies; that refusal is a fourth one, preventing the conflict by construction.</p>
+<p>The vignette for the activity tells one technical conflict three times. Two devices, two edits made offline, one record. The first version uses a shopping list, where little depends on the outcome. The second uses care documentation, where a nurse&#39;s entry about a patient is professional work. The third uses the draft of a money transfer. For the sync engine the three are the same event; for the people involved they are not. The three-screen template in the appendix breaks a design into detection, decision and confirmation, with the questions each screen has to answer.</p>
 </div>
   
   
@@ -2409,21 +2492,100 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="stat-zero-studies" data-chunk-num="24">
+<article class="chunk chunk-exercise width-wide" id="challenge-conflict-ui" data-chunk-num="23">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>3</i></span>
+  <span class="chunk-label">exercise</span>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Design the conflict UI</span> <span class="hd-sub">Activity · 25 minutes</span></h2>
+  <p><strong>Task:</strong> Each group gets one data variant of the same scenario, two devices with two offline edits: (a) shopping list, (b) care documentation, (c) money transfer draft. On paper, draw the three screens: detection, decision, confirmation.</p>
+<ul>
+<li><strong>Time:</strong> 25 min</li>
+<li><strong>Form:</strong> teams of three (four only if the numbers do not divide), paper</li>
+<li><strong>Result:</strong> three-screen paper flow</li>
+<li><strong>AI role: excluded.</strong> The machine does not know this answer either; yours will be compared against its confident guess afterwards.</li>
+</ul>
+<div class="script-only">
+
+
+<p>The task: take one data variant of the vignette and design the three screens of the conflict case on paper. Detection shows how the person learns that a conflict happened. Decision puts the choice to them in their own words, with both options described honestly. Confirmation tells them what became of their work, the version that lost included. In the session, teams of three, four only if the numbers did not divide, had 25 minutes, one variant per team. AI was excluded: nobody has a validated answer for conflict UX, so a model has none either, and its guess comes afterwards as the object of the audit.</p>
+<p>To catch up alone, pick the variant furthest from your own project and give yourself 25 minutes. Check each screen against the two columns of the interface requirement. The most common problem is a design that stays abstract, three boxes labelled &quot;conflict&quot;, &quot;choose&quot; and &quot;done&quot; without a single sentence the person would actually read. If that happens, take the three-screen template from the appendix and write the sentences.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="arbeit-conflict-ui" data-chunk-num="24">
   
   <span class="chunk-num" aria-hidden="true"><i>2</i><i>4</i></span>
   
-  <h2 class="chunk-heading has-sub"><span class="hd-main">0</span> <span class="hd-sub">empirical UX studies on sync-conflict interfaces, 2024–2026 – we found none</span></h2>
-  <p><strong>Unresearched, concretely – three questions nobody has measured:</strong></p>
+  <h2 class="chunk-heading">Conflict UI: 25 minutes</h2>
+  <p><strong>Your data variant, on paper: detection, decision, confirmation.</strong></p>
 <ul>
-<li>which <strong>presentation preserves trust</strong> when an app admits a conflict</li>
-<li>when <strong>asking the user</strong> is reasonable, and when it offloads a job the system should have done</li>
-<li>what a <strong>lossy merge</strong> does to someone&#39;s sense of their own work</li>
-<li>What exists instead: the <strong>PLF workshops</strong> (ECOOP 2024/25) publish systems research, and the UX side stays open</li>
+<li>what does the human <strong>see</strong> at each of the three moments?</li>
+<li>and what does the human <strong>never see</strong>?</li>
+<li><strong>AI role: excluded</strong> until the announced switch</li>
+</ul>
+<div class="script-only">
+
+
+<p>During the 25 minutes this slide stays on the wall with a timer. Its two questions are the test for every screen you draw: what reaches the person at that moment, and what stays hidden from them.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="wand-three-variants" data-chunk-num="25">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>5</i></span>
+  
+  <h2 class="chunk-heading">Resolution: three variants, one wall</h2>
+  <p><strong>The paper flows hang side by side, grouped by data variant.</strong></p>
+<ul>
+<li><strong>Shopping list:</strong> mostly merged, often silently</li>
+<li><strong>Care documentation:</strong> most groups design a question to the person</li>
+<li><strong>Money:</strong> most groups block offline writes instead of resolving</li>
+<li>A fourth strategy the input had not listed: <strong>prevent the conflict by construction</strong>, with no offline writes for this data type</li>
+<li>Leave <strong>the paper flows</strong> on the wall: the machine&#39;s proposal will hang beside them</li>
+</ul>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 2</strong> Defensible where the stakes are everyday, as on a shopping list; negligent where care or money is at stake, and there asking or blocking offline writes takes its place.</p>
+</blockquote>
+<div class="script-only">
+
+
+<p>One technical conflict in three data variants, and the wall usually sorts itself. Groceries get merged, often without telling anyone, and for a shopping list that is acceptable. For care documentation the same silent merge would be negligent in the literal sense of a duty of care, so those groups design a question. With money most groups refuse to resolve anything and forbid offline edits of the transfer draft altogether. The input named three strategies. That refusal is a fourth: the conflict is prevented by construction.</p>
+<p>That answers the second question. A silent merge is defensible where the stakes are everyday, and negligent where care or money is at stake; there, asking the person or blocking offline writes takes its place. If you designed alone, place your three screens in this pattern and check one thing first: does your confirmation screen say what became of the version that lost?</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="kern-little-research" data-chunk-num="26">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>6</i></span>
+  
+  <h2 class="chunk-heading">Conflict UX: the state of research</h2>
+  <p><strong>The human side of sync conflicts has little scientific research behind it: three questions are open.</strong></p>
+<ul>
+<li>Which <strong>presentation preserves trust</strong> when an app admits a conflict?</li>
+<li>When is <strong>asking the user</strong> reasonable, and when does it offload a job the system should have done?</li>
+<li>What does a <strong>lossy merge</strong> do to someone&#39;s sense of their own work?</li>
+<li>The <strong>PLF workshops</strong> (ECOOP 2024/25) publish systems research; for the UX side our search found no empirical study from 2024–2026</li>
 <li>What follows for your seminar paper: a conflict-UX claim needs an opened source or the honest label <em><strong>design rationale, unvalidated</strong></em></li>
 </ul>
-<p>Search status: 2024–2026, checked 2026</p>
+<p class="thi-quelle">Source: own literature search, publications 2024–2026, checked 2026 · PLF workshops (ECOOP/ISSTA 2024, ECOOP 2025)</p>
+<div class="script-only">
 
+
+<p>On how people experience a sync conflict there is little scientific research. For the years 2024 to 2026 our literature search found no empirical UX study on sync-conflict interfaces. Three questions are open. Does a person keep trusting an app after it admits a conflict, and which presentation helps? When is it fair to ask the user, and when does the question push onto the person a decision the system should have made? What does a merge that loses data do to someone&#39;s sense of their own work? The Programming Local-first workshops (PLF) at ECOOP in 2024 and 2025 publish research on the systems side of sync. On the human side we found nothing.</p>
+<p>Two consequences follow. In your seminar paper, a claim about conflict UX needs a source you have opened yourself, and without one it carries the honest label design rationale, unvalidated. And the wall from the activity is as well founded as any published answer to these questions.</p>
+</div>
   
   
   
@@ -2438,54 +2600,15 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-principle width-wide" id="these-role-switch" data-chunk-num="25">
-  
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>5</i></span>
-  <span class="chunk-label">principle</span>
-  <h2 class="chunk-heading">The switch, as announced: the AI role now flips to object of examination.</h2>
-  
-  
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-exercise width-wide" id="challenge-machine-guess" data-chunk-num="26">
-  
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>6</i></span>
-  <span class="chunk-label">exercise</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">The machine&#39;s confident guess</span> <span class="hd-sub">Activity · 12 minutes</span></h2>
-  <p><strong>Task:</strong> The same vignette goes to a model. Its proposal is hung beside yours. Audit with the Topic 06 toolkit: where is it plausible – and wrong <em>for this data type</em>?</p>
-<ul>
-<li><strong>Time:</strong> 12 min</li>
-<li><strong>Form:</strong> plenary prompt (or prepared printout), then each group audits against its own flow</li>
-<li><strong>Result:</strong> audited findings beside the paper flows</li>
-<li><strong>AI role: object of examination.</strong> The model&#39;s proposal is the material you audit.</li>
-</ul>
-
-  
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-free width-standard" id="wand-comparison-findings" data-chunk-num="27">
+<article class="chunk chunk-principle width-wide" id="these-role-switch" data-chunk-num="27">
   
   <span class="chunk-num" aria-hidden="true"><i>2</i><i>7</i></span>
-  
-  <h2 class="chunk-heading">What the comparison shows</h2>
-  <p><strong>The model&#39;s proposal, held against the three data variants on the wall.</strong></p>
-<ul>
-<li>Expect <strong>a generic conflict dialog</strong>, often a diff view</li>
-<li>Held against the data type, it is oversized for the shopping list, undersized for care and <strong>simply wrong for money</strong></li>
-<li>Look for <strong>any sign of doubt</strong> in the proposal: a caveat, a question back, a hint that the field has no studies</li>
-<li>Each group audits with <strong>the Topic 06 toolkit</strong> against its own flow</li>
-<li><strong>Check anyway.</strong> A surprise would also be a finding</li>
-</ul>
-<div class="script-only">
+  <span class="chunk-label">principle</span>
+  <h2 class="chunk-heading">The switch, as announced: the AI role now flips to object of examination.</h2>
+  <div class="script-only">
 
 
-<p>After the announced switch, the same vignette went to a model, and its proposal was hung next to the paper flows. It tends to look professional: a conflict dialog, often with a diff view of both versions. Against the three data types it is too heavy for groceries, too thin for a care record and wrong for a money transfer. The search behind the zero on the earlier slide found no validated answer to conflict UX anywhere in 2024–2026. Read the proposal for any trace of that. The audit uses the Topic 06 toolkit.</p>
+<p>From here on the AI is the object of examination, as announced at the start. Until now a model was kept out of the design work, because it would have delivered an answer that nobody can validate. Now it delivers that answer on purpose, and you audit it.</p>
 </div>
   
   
@@ -2493,27 +2616,66 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-principle width-wide" id="these-confident-improvisation" data-chunk-num="28">
+<article class="chunk chunk-exercise width-wide" id="challenge-machine-guess" data-chunk-num="28">
   
   <span class="chunk-num" aria-hidden="true"><i>2</i><i>8</i></span>
-  <span class="chunk-label">principle</span>
-  <h2 class="chunk-heading">On a question the field has not answered between 2024 and 2026, the model still delivered a finished conflict dialog, in the tone it uses for settled ones.</h2>
-  
+  <span class="chunk-label">exercise</span>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">The machine&#39;s confident guess</span> <span class="hd-sub">Activity · 12 minutes</span></h2>
+  <p><strong>Task:</strong> The same vignette goes to a model. Its proposal is hung beside yours. Audit it with the Topic 6 toolkit: where is it plausible and still wrong <em>for this data type</em>?</p>
+<ul>
+<li><strong>Time:</strong> 12 min</li>
+<li><strong>Form:</strong> plenary prompt (or prepared printout), then each group audits against its own flow</li>
+<li><strong>Result:</strong> audited findings beside the paper flows</li>
+<li><strong>AI role: object of examination.</strong> The model&#39;s proposal is the material you audit.</li>
+</ul>
+<div class="script-only">
+
+
+<p>The task: give the same vignette to a model, hang its proposal next to the paper flows and audit it with the toolkit from Topic 6. For each screen of the proposal, ask where it is plausible and still wrong for this data type. In the session the prompt ran live in the plenary, or from a prepared printout if the technology failed. Two minutes went to the prompt, six to each group auditing the proposal against its own flow, four to the findings in the plenary.</p>
+<p>Alone, give a model of your choice the vignette for your data variant and ask it for a conflict UI with three screens. Note tool, version and date, as for every generated UI in this course. Then hold its answer against your own three screens and against the two columns of the interface requirement. The usual slip is to judge the proposal by how professional it looks. Ask instead what it does to the person&#39;s work in your data variant.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-principle width-wide" id="these-seminar-offer" data-chunk-num="29">
+<article class="chunk chunk-free width-standard" id="wand-comparison-findings" data-chunk-num="29">
   
   <span class="chunk-num" aria-hidden="true"><i>2</i><i>9</i></span>
+  
+  <h2 class="chunk-heading">Machine comparison: what the audit shows</h2>
+  <p><strong>The model&#39;s proposal, held against the three data variants on the wall.</strong></p>
+<ul>
+<li>Check whether it is <strong>a generic conflict dialog</strong>, often a diff view, and whether it shows any sign of doubt: a caveat, a question back, a hint that the field has no studies</li>
+<li>Held against the data type, it is oversized for the shopping list, undersized for care and <strong>simply wrong for money</strong></li>
+<li>Each group audits with <strong>the Topic 6 toolkit</strong> against its own flow</li>
+<li><strong>Check anyway</strong>: a surprise would also be a finding</li>
+</ul>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 3</strong> Usually a finished, generic conflict dialog in the tone it uses for settled questions, with no sign of doubt; your audit checks whether yours is the exception.</p>
+</blockquote>
+<div class="script-only">
+
+
+<p>The proposal tends to look professional: a conflict dialog, often with a diff view that shows both versions side by side. Measured against the three data types, that is too much machinery for groceries, too little care for care documentation and the wrong idea entirely for a money transfer. Then read the proposal for doubt. Does it add a caveat, ask a question back, mention that nobody has studied this? Our literature search found no validated answer for 2024–2026.</p>
+<p>That answers the third question. Asked something research has not answered, a model usually delivers a finished, generic conflict dialog in the tone it uses for settled questions, with no sign of doubt. Your audit checks whether your run is the exception; if it produced something better, record it as a finding. The audit is there to check, and a result that contradicts our expectation counts as much as one that confirms it.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-principle width-wide" id="these-confident-improvisation" data-chunk-num="30">
+  
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>0</i></span>
   <span class="chunk-label">principle</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">I offer this gap as a seminar-paper topic.</span> <span class="hd-sub">A clean small experiment on one of the three open conflict-UX questions would be publishable.</span></h2>
+  <h2 class="chunk-heading">On a question the field has not answered between 2024 and 2026, the model still delivered a finished conflict dialog, in the tone it uses for settled ones.</h2>
   <div class="script-only">
 
 
-<p>The Programming Local-first workshops at ECOOP publish systems research on sync. We found no study from 2024–2026 on how humans understand the conflicts. The three open questions from the zero slide are each small enough for one experiment: trust after an admitted conflict, when asking is reasonable, what a lossy merge does to someone&#39;s sense of their work.</p>
+<p>Put the two findings of the last half hour next to each other. The field has not answered the question, and the model answered it anyway, in the voice it uses where the answer is settled. I consider this the most dangerous combination this course can show you: no validated solution in the field, and a tone that sounds certain all the same. You will meet it again whenever you ask a model about something close to a research gap, and your seminar paper may be such a place.</p>
 </div>
   
   
@@ -2529,23 +2691,24 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-standard" id="sicherung-two-things-one-name" data-chunk-num="30">
+<article class="chunk chunk-free width-wide" id="leitfragen-antwort-t09a" data-chunk-num="31">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>1</i></span>
   
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Offline states and sync conflicts</span> <span class="hd-sub">what counts in the assessment today</span></h2>
-  <p><strong>Graded (LO 8, confident-improvisation hazard also LO 4):</strong></p>
-<ul>
-<li><strong>local-first</strong> (ideology) vs. sync engine (pragmatics); the seven ideals and the market&#39;s selective adoption</li>
-<li>the three resolution strategies and <strong>the fourth</strong>: prevent the conflict by blocking offline writes</li>
-<li><strong>What the human must see</strong> and must never see, and who signs off a silent last-write-wins</li>
-<li><strong>question pool, verbatim:</strong> <em>&quot;Same conflict, three data types – which resolution is negligent where?&quot;</em> · <em>&quot;Name the one function of your app that honestly need not survive offline – and whose interests decided that.&quot;</em></li>
-<li>In the <strong>SA</strong>, every concept checks its <strong>offline capability</strong> carefully, measured against Exercise U5</li>
-</ul>
+  <h2 class="chunk-heading">The three questions for today, answered</h2>
+  <ol>
+<li><strong>Why can a team buy a sync engine and still not build local-first software?</strong> Because a sync engine is pragmatics and local-first is an ideology about who owns the data, and either one works without the other.</li>
+<li><strong>When is a silent merge defensible, and when is it negligent?</strong> Defensible where the stakes are everyday, as on a shopping list; negligent where care or money is at stake, and there asking or blocking offline writes takes its place.</li>
+<li><strong>What does a model deliver on a question that research has not answered?</strong> Usually a finished, generic conflict dialog in the tone it uses for settled questions, with no sign of doubt; your audit checks whether yours is the exception.</li>
+</ol>
 <div class="script-only">
 
 
-<p>In the room: two minutes of airplane mode, the three columns with their empty third one, and five error screens from 2023; the peer-instruction vote that flipped with the data type; three-screen paper designs in three data variants; the announced AI-role switch and the audit of the machine&#39;s generic proposal. If you were absent: switch on airplane mode yourself, read the seven ideals, then design the three screens for your own most critical data type cold. Exercise U5 after Topic 10 starts from exactly this, with the triage of three surviving functions and the honest fourth. The gap stays open. In Topic 13 it returns as a card on the honest wall, in the column &quot;more open than before&quot;.</p>
+<h3>The three questions for today, answered</h3>
+<p><strong>1. Why can a team buy a sync engine and still not build local-first software?</strong> The engine solves a technical problem: the interface no longer waits for the network, and offline edits are reconciled later. Local-first makes a claim about ownership, that the data belongs to the person and the server is only a guest. A product can have the first without the second, and the market mostly does.</p>
+<p><strong>2. When is a silent merge defensible, and when is it negligent?</strong> It depends on what a lost or garbled edit costs. On a shopping list it costs little, and a quiet merge is acceptable. In care documentation or a money transfer it can harm someone, and then the person has to be asked, or offline edits are not allowed for that record at all.</p>
+<p><strong>3. What does a model deliver on a question that research has not answered?</strong> A complete, professional-looking conflict dialog, usually generic, in the same confident voice it uses for settled questions. Nothing in the answer tells you that the field has no studies; you have to know it yourself.</p>
+<p>Compare these answers with what you guessed at the start.</p>
 </div>
   
   
@@ -2553,25 +2716,93 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-question width-wide" id="frage-unsettled-ideology" data-chunk-num="31">
+<article class="chunk chunk-principle width-wide" id="these-seminar-offer" data-chunk-num="32">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>1</i></span>
-  <span class="chunk-label">question</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Did the ideology fail on UX grounds – or on business grounds?</span> <span class="hd-sub">what we did not settle today</span></h2>
-  <p><strong>Two candidate answers, and no evidence for either yet.</strong></p>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>2</i></span>
+  <span class="chunk-label">principle</span>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">I offer this gap as a seminar-paper topic.</span> <span class="hd-sub">A clean small experiment on one of the three open conflict-UX questions would be publishable.</span></h2>
+  <div class="script-only">
 
+
+<p>The gap is open, and I offer it as a topic for your seminar paper. Each of the three open questions is small enough for one clean experiment: whether people still trust an app after it admits a conflict, when asking them is reasonable, and what a lossy merge does to their sense of their own work. The PLF workshops at ECOOP cover the systems side of sync; for the human side we found no study from 2024–2026. A small, careful experiment on one of these questions would be publishable, and I do not say that about many student projects.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-exercise width-wide" id="challenge-bridge-borderline" data-chunk-num="32">
+<article class="chunk chunk-free width-standard" id="sicherung-two-things-one-name" data-chunk-num="33">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>2</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>3</i></span>
+  
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Offline states and sync conflicts</span> <span class="hd-sub">what counts in the assessment today</span></h2>
+  <p><strong>Graded today (LO 8): a resolution that follows the data type, an honest fourth function, and offline capability checked in every concept.</strong></p>
+<ul>
+<li><strong>LO 8 · Part C:</strong> final-presentation question, verbatim in the pool: <em>&quot;Same conflict, three data types – which resolution is negligent where?&quot;</em> The strategy follows <strong>the data type</strong>, a silent lossy merge is an interface lie, blocking is the fourth strategy (K09-1)</li>
+<li><strong>LO 8 · Part C:</strong> final-presentation question, verbatim in the pool: <em>&quot;Name the one function of your app that honestly need not survive offline – and whose interests decided that.&quot;</em> The triage is <strong>a decision</strong>, and every offline function buys conflict risk (K09-2)</li>
+<li><strong>LO 8 · seminar paper:</strong> every concept chapter checks its <strong>offline capability</strong> against Exercise U5: what survives, what breaks, what the person sees (K09-3)</li>
+<li><strong>LO 8 · seminar paper:</strong> a conflict-UX claim without an opened source carries the label <em><strong>design rationale, unvalidated</strong></em> (K09-3)</li>
+</ul>
+<div class="script-only">
+
+
+<h3>What we did today</h3>
+<p>When the topic runs as a session, it moves through these steps. Everyone switches on airplane mode for two minutes and sorts two apps into three columns, and the third stays nearly empty. Five error screens from 2023 show what honestly broken looks like. Local-first and sync engine are separated, the seven ideals sorted into product promises and ownership promises and held against Linear, Figma and Obsidian. The conflict case is taken apart, with three strategies and a peer-instruction vote that moves with the data type. Teams design three conflict screens on paper for a shopping list, care documentation or a money transfer, and the wall adds a fourth strategy, blocking. After the announced switch a model gets the same vignette, and the teams audit its proposal.</p>
+<p>In a term without a session for this topic, do the same alone and in this order: airplane mode on two apps, the seven ideals against one app you use, your vote on the shopping list and then on care documentation, three conflict screens for one data variant in 25 minutes, then a model&#39;s proposal for the same variant, audited against your own. Exercise U5 after Topic 10 builds on this, with the triage of three functions that must survive offline plus the honest fourth, and a conflict design for your most critical data type.</p>
+<h3>Balance of the topic</h3>
+<p>What holds: the engines are ready, the resolution strategy follows the data type, and a silent merge that loses data is a decision somebody should sign. What does not hold: &quot;everything must work offline&quot; as a requirement, and the assumption that someone has already studied how people experience sync conflicts. What stays open: why the ideology of local-first did not reach the mass market.</p>
+<h3>What you should know</h3>
+<ul>
+<li>the difference between local-first as an ideology and a sync engine as a component, and which half of the seven ideals products adopted (learning objective 1)</li>
+<li>why every offline write adds conflict risk, and how to name the one function of your app that need not survive offline (learning objective 2)</li>
+<li>the three resolution strategies and their characters, blocking offline writes as the fourth, and why the strategy follows the data type (learning objective 3)</li>
+<li>what a person has to see after a conflict and must never see, and why a silent merge that loses data is an interface lie (learning objective 3)</li>
+<li>why a model&#39;s conflict dialog needs an audit on a question that research has not answered (learning objective 4)</li>
+</ul>
+<h3>What you do not need to know</h3>
+<ul>
+<li>the names on the 2026 map (Yjs, Automerge, PowerSync, ElectricSQL, Zero) beyond the fact that production-ready engines exist</li>
+<li>the coverage figures of the Bundesnetzagentur in detail, and which app shows which of the five error screens</li>
+<li>the history of the no-spinners ideal</li>
+<li>the reserve material in the appendix: the fine print of Zero, the PWA episode, the Kleppmann keynote, the case for the server and the undo question</li>
+</ul>
+<h3>Questions from the pool, with what a good answer names</h3>
+<p>All of them belong to LO 8. The first two are in the pool for the final presentation, verbatim, and count in Part C. Any team can get them, because every concept is checked for its offline capability, also in a term without a session for this topic.</p>
+<p><em>&quot;Same conflict, three data types – which resolution is negligent where?&quot;</em> (K09-1, oral, 5 to 8 minutes). A good answer lets the strategy follow the data type, calls a silent merge that loses data an interface lie, and knows blocking offline writes as the fourth strategy.</p>
+<p><em>&quot;Name the one function of your app that honestly need not survive offline – and whose interests decided that.&quot;</em> (K09-2, oral, about 3 minutes). A good answer presents the triage as a decision and shows what it costs: every function that works offline brings conflict risk with it.</p>
+<p>For the seminar paper (K09-3), every concept chapter checks its offline capability carefully, measured against the offline half of Exercise U5: what survives offline, what breaks, and what the person sees. A claim about conflict UX without a source you have opened carries the label <em>design rationale, unvalidated</em>, and the research gap itself is open as a seminar-paper topic.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-question width-wide" id="frage-unsettled-ideology" data-chunk-num="34">
+  
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>4</i></span>
+  <span class="chunk-label">question</span>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Did the ideology fail on UX grounds or on business grounds?</span> <span class="hd-sub">what we did not settle today</span></h2>
+  <p><strong>Two candidate answers, and no evidence for either yet.</strong></p>
+<div class="script-only">
+
+
+<p>Question: Did the ideology fail on UX grounds or on business grounds?</p>
+<p>Two answers compete. On the UX reading, people do not perceive the value of owning their data. On the business reading, nobody earns money with data that stays with the user. We have no evidence for either, and the question stays parked, probably for years. The research gap from this topic stays open as well: in Topic 13 it comes back as a card on the wall, in the column &quot;more open than before&quot;. Which of the two readings would you test first, and what data would convince you? <em>Food for thought, not assessed.</em></p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-exercise width-wide" id="challenge-bridge-borderline" data-chunk-num="35">
+  
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>5</i></span>
   <span class="chunk-label">exercise</span>
   <h2 class="chunk-heading has-sub"><span class="hd-main">Until Topic 10: find your borderline case</span> <span class="hd-sub">collection task · voluntary · ≤ 15 minutes</span></h2>
-  <p><strong>Task:</strong> In your own apps, find one pattern where you are honestly <em>unsure</em> – persuasion or manipulation – and put it on the Padlet as a screenshot plus one sentence of your uncertainty.</p>
+  <p><strong>Task:</strong> In your own apps, find one pattern where you are honestly <em>unsure</em> (persuasion or manipulation?) and put it on the Padlet as a screenshot plus one sentence of your uncertainty.</p>
 <ul>
 <li><strong>Where:</strong> the Padlet for Topic 10, without names</li>
 <li><strong>Effort:</strong> ≤ 15 minutes; a clear-cut case would be easier to find and worth less</li>
@@ -2581,7 +2812,8 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>Before Topic 10, look through the apps on your own phone for one pattern where you honestly cannot say whether it persuades or manipulates. Screenshot it, write one sentence about why you are unsure, and put both on the Padlet. A clear-cut case would be easier and worth less. Keep your own copy after Topic 10: the third assignment of Exercise U5 files exactly this case, and the six prepared cases of Topic 10 serve whoever has none.</p>
+<p>Before Topic 10, look through the apps on your own phone for one pattern where you honestly cannot tell whether it persuades or manipulates. Take a screenshot, write one sentence about why you are unsure, and put both on the Padlet without names (<a href="https://padlet.com/padlets/s023p1nb3no9c3pgbs2s" target="_blank" rel="noopener noreferrer">https://padlet.com/padlets/s023p1nb3no9c3pgbs2s</a><button type="button" class="link-code" data-link-code="https://padlet.com/padlets/s023p1nb3no9c3pgbs2s" aria-label="Show this address large, with a code to scan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1 1h5.4v5.4H1V1zm1.3 1.3v2.8h2.8V2.3H2.3zM9.6 1H15v5.4H9.6V1zm1.3 1.3v2.8h2.8V2.3h-2.8zM1 9.6h5.4V15H1V9.6zm1.3 1.3v2.8h2.8v-2.8H2.3z"/><path d="M8 1h1.2v3.1H8V1zm0 4.3h1.2v2.4h2.3v1.2H8V5.3zm5.5 2.4H15v1.2h-1.5V7.7zM8 10.1h1.2v1.4H8v-1.4zm2.4 0H15v1.2h-1.9v1.4H15V15h-1.2v-2.1h-2.2v-1.4h-1.2v-1.4zM8 12.6h1.2V15H8v-2.4z"/></svg></button>, column &quot;T10&quot;). The task is voluntary, has no deadline and takes at most a quarter of an hour. An obvious case is quicker to find and gives Topic 10 less to work on.</p>
+<p>Keep the model out of it. It would settle your doubt, and the doubt is what Topic 10 works with. Keep your own copy as well: the third assignment of Exercise U5 files exactly this case on three levels, and whoever has none takes one of the two 2023 candidates from the Topic 10 slides. In a term without a session for Topic 9, the same invitation goes out at the end of Topic 8.</p>
 </div>
   
   
@@ -2589,15 +2821,19 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="danke" data-chunk-num="33">
+<article class="chunk chunk-free width-wide" id="danke" data-chunk-num="36">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>6</i></span>
   
   <h2 class="chunk-heading">Thank you</h2>
   <p>Prof. Dr. Simon Nestler</p>
 <p><a href="mailto:simon.nestler@thi.de">simon.nestler@thi.de</a></p>
 <p>© Technische Hochschule Ingolstadt – Fakultät Informatik. Alle Rechte vorbehalten.</p>
+<div class="script-only">
 
+
+<p>Exercise U5 follows Topic 10 and starts with your offline triage. In Moodle you find the local-first essay, the three-screen template and the vignette, and after a session the photos of the wall. Your borderline case goes on the Padlet for Topic 10 if you like. Questions go to <a href="mailto:simon.nestler@thi.de">simon.nestler@thi.de</a>.</p>
+</div>
   
   
   
@@ -2612,11 +2848,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-standard" id="fallback-part-a" data-chunk-num="34">
+<article class="chunk chunk-free width-standard" id="fallback-part-a" data-chunk-num="37">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>7</i></span>
   
-  <h2 class="chunk-heading">Fallbacks</h2>
+  <h2 class="chunk-heading">Fallbacks: from the session script</h2>
   <ul>
 <li><strong>Few airplane-mode finds:</strong> the two minutes of airplane mode in the room fill the first two columns; for column 2 the five 2023 screens of <code class="nb">#fig-offline-error-states</code> carry, plus the two prepared reserve cases (next slide)</li>
 <li>If <strong>the reading is unread</strong>, work from the seven ideals on the slide. The input loses depth; announce that rather than hiding it</li>
@@ -2631,31 +2867,35 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-airplane-cases" data-chunk-num="35">
+<article class="chunk chunk-free width-standard" id="reserve-airplane-cases" data-chunk-num="38">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>5</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>8</i></span>
   
   <h2 class="chunk-heading">Reserve: two prepared airplane-mode cases</h2>
-  <p><strong>Case 1 – silently broken · Case 2 – honestly broken.</strong></p>
+  <p><strong>Case 1: silently broken · case 2: honestly broken.</strong></p>
 <ul>
 <li>Case 1, <strong>silently broken</strong>: the app pretends everything works, and nothing does</li>
 <li>In case 2 the app <strong>says what is missing</strong> and what still works</li>
 </ul>
+<div class="script-only">
 
+
+<p>Two prepared cases stand in when the room finds few breaks of its own. In the first, the app behaves as if it were online and nothing reacts. In the second, it names the part that needs the network and lets you go on with the rest. For the second case the five error screens from 2023 serve as well. For the first there is no prepared screenshot, and in the session it is shown live on the projector.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-figure width-wide" id="fig-three-screen-template" data-chunk-num="36">
+<article class="chunk chunk-figure width-wide" id="fig-three-screen-template" data-chunk-num="39">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>6</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>9</i></span>
   
   <h2 class="chunk-heading">Reserve: the three-screen template</h2>
-  <p><figure class="figure-img" data-fig-id="three-screen-template"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" aria-labelledby="t d" id="psiINT-fig-3-root" role="img">
+  <p><figure class="figure-img" data-fig-id="three-screen-template"><svg xmlns="http://www.w3.org/2000/svg" viewBox="70 62 1060 432" aria-labelledby="t d" id="psiINT-fig-3-root" role="img">
   <title id="psiINT-fig-3-t">The three-screen template for the conflict flow: detection, decision, confirmation</title>
-  <desc id="psiINT-fig-3-d">Three phone frames side by side, connected by arrows. Screen 1, detection: says that a conflict happened and what is at stake. Screen 2, decision: the choice, in the user's words, never in machine terms. Screen 3, confirmation: what happened to the user's work. Each screen carries a numbered badge.</desc>
+  <desc id="psiINT-fig-3-d">Three phone frames side by side, connected by arrows. Screen 1, detection: says that a conflict happened and what is at stake. Screen 2, decision: the choice, in the user's words, and both options described honestly. Screen 3, confirmation: what happened to the user's work. Each screen carries a numbered badge.</desc>
   <style>@scope (svg#psiINT-fig-3-root) {
 text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill: #031121; }
     .h { font-size: 25px; font-weight: 700; }
@@ -2666,7 +2906,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
     .flow { stroke: #031121; stroke-width: 2.5; fill: none; }
     .badge { font-size: 24px; font-weight: 700; }
 }</style>
-  <rect width="1200" height="560" fill="#ffffff"/>
+  <rect x="70" y="62" width="1060" height="432" fill="#ffffff"/>
 
   <defs>
     <marker id="psiINT-fig-3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -2679,12 +2919,12 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <circle cx="110" cy="102" r="20" fill="#fcd430" stroke="#031121" stroke-width="2"/>
   <text x="110" y="111" class="badge" text-anchor="middle">1</text>
   <text x="145" y="110" class="h">Detection</text>
-  <rect x="105" y="140" width="230" height="90" rx="8" class="card"/>
-  <text x="120" y="175" class="line">a conflict happened</text>
-  <text x="120" y="203" class="meta">say it – do not hide it</text>
-  <rect x="105" y="245" width="230" height="90" rx="8" class="card"/>
-  <text x="120" y="280" class="line">what is at stake</text>
-  <text x="120" y="308" class="meta">whose work, which record</text>
+  <rect x="95" y="140" width="250" height="90" rx="8" class="card"/>
+  <text x="110" y="175" class="line">a conflict happened</text>
+  <text x="110" y="203" class="meta">say it: do not hide it</text>
+  <rect x="95" y="245" width="250" height="90" rx="8" class="card"/>
+  <text x="110" y="280" class="line">what is at stake</text>
+  <text x="110" y="308" class="meta">whose work, which record</text>
   <text x="105" y="455" class="meta">never: vector clocks,</text>
   <text x="105" y="477" class="meta">replica IDs, CRDT internals</text>
 
@@ -2695,12 +2935,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <circle cx="480" cy="102" r="20" fill="#fcd430" stroke="#031121" stroke-width="2"/>
   <text x="480" y="111" class="badge" text-anchor="middle">2</text>
   <text x="515" y="110" class="h">Decision</text>
-  <rect x="475" y="140" width="230" height="70" rx="8" class="card"/>
-  <text x="490" y="182" class="line">the choice, in the</text>
-  <rect x="475" y="225" width="230" height="70" rx="8" class="card"/>
-  <text x="490" y="267" class="line">user's words</text>
-  <rect x="475" y="310" width="230" height="70" rx="8" class="card"/>
-  <text x="490" y="352" class="line">both options honest</text>
+  <rect x="465" y="140" width="250" height="90" rx="8" class="card"/>
+  <text x="480" y="175" class="line">the choice,</text>
+  <text x="480" y="203" class="line">in the user's words</text>
+  <rect x="465" y="245" width="250" height="90" rx="8" class="card"/>
+  <text x="480" y="294" class="line">both options honest</text>
   <text x="475" y="455" class="meta">what does each choice</text>
   <text x="475" y="477" class="meta">do to whose work?</text>
 
@@ -2711,29 +2950,34 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <circle cx="850" cy="102" r="20" fill="#fcd430" stroke="#031121" stroke-width="2"/>
   <text x="850" y="111" class="badge" text-anchor="middle">3</text>
   <text x="885" y="110" class="h">Confirmation</text>
-  <rect x="845" y="140" width="230" height="90" rx="8" class="card"/>
-  <text x="860" y="175" class="line">what happened</text>
-  <text x="860" y="203" class="line">to their work</text>
-  <rect x="845" y="245" width="230" height="90" rx="8" class="card"/>
-  <text x="860" y="280" class="line">kept · replaced · merged</text>
-  <text x="860" y="308" class="meta">named, not implied</text>
-  <text x="845" y="455" class="meta">"work" is the emotional</text>
-  <text x="845" y="477" class="meta">word – and the right one</text>
+  <rect x="835" y="140" width="250" height="90" rx="8" class="card"/>
+  <text x="850" y="175" class="line">what happened</text>
+  <text x="850" y="203" class="line">to their work</text>
+  <rect x="835" y="245" width="250" height="90" rx="8" class="card"/>
+  <text x="850" y="280" class="line">kept · replaced · merged</text>
+  <text x="850" y="308" class="meta">named, not implied</text>
+  <text x="845" y="455" class="meta">"work": the emotional word,</text>
+  <text x="845" y="477" class="meta">and the right one</text>
 </svg></figure></p>
-<p><strong>Detection – decision – confirmation.</strong> Hand out only if the paper designs stay abstract.</p>
+<p><strong>Detection, decision, confirmation.</strong></p>
+<p>Hand out only if the paper designs stay abstract.</p>
+<div class="script-only">
 
+
+<p>The template gives each of the three screens its questions. Detection: say that a conflict happened rather than hiding it, and show what is at stake, whose work and which record; never vector clocks, replica IDs or CRDT internals. Decision: put the choice in the user&#39;s words, describe both options honestly, and make clear what each choice does to whose work. Confirmation: say what happened to the person&#39;s work, whether it was kept, replaced or merged, named and not implied.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-model-printout" data-chunk-num="37">
+<article class="chunk chunk-free width-standard" id="reserve-model-printout" data-chunk-num="40">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>7</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>0</i></span>
   
   <h2 class="chunk-heading">Reserve: the model&#39;s proposal as printout</h2>
-  <p><strong>Backup if the live prompt fails: the prepared model proposal on paper – the comparison works identically.</strong></p>
+  <p><strong>Backup if the live prompt fails: the prepared model proposal on paper; the comparison works identically.</strong></p>
 
   
   
@@ -2741,40 +2985,49 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-question width-wide" id="frage-undo-meets-offline" data-chunk-num="38">
+<article class="chunk chunk-question width-wide" id="frage-undo-meets-offline" data-chunk-num="41">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>8</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>1</i></span>
   <span class="chunk-label">question</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">What becomes of &quot;undo instead of confirm&quot; when the server is gone?</span> <span class="hd-sub">reserve deepening – the Topic 02 condition meets offline</span></h2>
-  
+  <h2 class="chunk-heading has-sub"><span class="hd-main">What becomes of &quot;undo instead of confirm&quot; when the server is gone?</span> <span class="hd-sub">reserve deepening: the Topic 2 condition meets offline</span></h2>
+  <div class="script-only">
+
+
+<p>Question: What becomes of &quot;undo instead of confirm&quot; when the server is gone?</p>
+<p>Topic 2 set the condition that an undo is often better than a confirmation dialog. The 2025 edition of this course showed it with the short-lived undo toast in Gmail and Boxer (MUXP 04 Feedback &amp; Affordance, WS 2025/26, p. 66, a legacy example from Neil 2014; Boxer no longer exists). Offline, the question shifts: what happens to the undo if the mail had not even reached the server yet? A good answer separates two moments. Before the change has synced, the undo can stay on the device and discard the queued change. Once it has synced, the undo is a new write of its own, and made offline it can meet an edit from another device, which is the conflict case again.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-exercise width-wide" id="challenge-ideals-vs-reality" data-chunk-num="39">
+<article class="chunk chunk-exercise width-wide" id="challenge-ideals-vs-reality" data-chunk-num="42">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>2</i></span>
   <span class="chunk-label">exercise</span>
   <h2 class="chunk-heading has-sub"><span class="hd-main">Self-study: ideals against reality</span> <span class="hd-sub">Activity · 20 minutes</span></h2>
-  <p><strong>Task:</strong> Take one of the seven ideals and test it against one real app (Linear, Figma, Obsidian): fulfilled, violated – or is the ideal itself questionable?</p>
+  <p><strong>Task:</strong> Take one of the seven ideals and test it against one real app (Linear, Figma, Obsidian): fulfilled, violated, or is the ideal itself questionable?</p>
 <ul>
 <li><strong>Time:</strong> 20 min</li>
 <li><strong>Form:</strong> alone or in pairs, one ideal each</li>
 <li><strong>Result:</strong> verdict + one sentence of evidence</li>
-<li><strong>AI role: sparring partner</strong> – documentation lookups allowed.</li>
+<li><strong>AI role: sparring partner.</strong> Documentation lookups allowed.</li>
 </ul>
+<div class="script-only">
 
+
+<p>A self-study task of about 20 minutes, alone or in pairs. Pick one ideal and one of the three apps from the 2026 map, and reach one of three verdicts: the app fulfils the ideal, the app violates it, or the ideal itself is questionable. Back your verdict with one sentence of evidence; a model may help you search the documentation. The third verdict is welcome when you can argue it, since a manifesto is not a sacred text. If you want to argue it against &quot;security &amp; privacy by default&quot; and lack material, the reserve slide on the case for the server gives you a starting position.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-case-for-the-server" data-chunk-num="40">
+<article class="chunk chunk-free width-standard" id="reserve-case-for-the-server" data-chunk-num="43">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>3</i></span>
   
   <h2 class="chunk-heading has-sub"><span class="hd-main">Reserve: the case for the server</span> <span class="hd-sub">ammunition for the third verdict</span></h2>
   <p><strong>Ideal 6 promises &quot;security &amp; privacy by default&quot;. The opposite architecture claims the same words.</strong></p>
@@ -2785,95 +3038,121 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>Server-authoritative is <strong>cheaper to operate</strong>, which is why most teams choose it without ever arguing about ideology</li>
 <li>A pair that argues <strong>the ideal itself is questionable</strong> can start from these four points</li>
 </ul>
+<p class="thi-quelle">Source: Regulation (EU) 2016/679 (GDPR), Art. 17</p>
+<div class="script-only">
 
+
+<p>The server architecture claims privacy and security for itself too, and it has arguments. Data that lives on many devices can be lost with any of them, copied onto a shared computer or left in an old backup. A person&#39;s right to have their data erased, set out in Article 17 of the GDPR, is harder to honour when the operator cannot reach the devices that hold it. When something goes wrong, the support team sees only what reached the server. And keeping the authoritative copy on the server costs less to run, so most teams pick it for that reason alone. Whoever wants to argue that ideal 6 is itself questionable can start here.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-kleppmann-keynote" data-chunk-num="41">
+<article class="chunk chunk-free width-standard" id="reserve-kleppmann-keynote" data-chunk-num="44">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>1</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>4</i></span>
   
-  <h2 class="chunk-heading">Reserve: Kleppmann keynote – past, present, and future of local-first (2024)</h2>
-  <p><strong>Martin Kleppmann, Local-First Conf 2024 – a co-author of the seven ideals takes stock.</strong></p>
+  <h2 class="chunk-heading">Reserve: Kleppmann&#39;s 2024 keynote on local-first</h2>
+  <p><strong>Martin Kleppmann, Local-First Conf 2024: a co-author of the seven ideals takes stock.</strong></p>
 <ul>
 <li>Keynote: &quot;Past, present, and future of local-first&quot; · martin.kleppmann.com</li>
 </ul>
+<div class="script-only">
 
+
+<p>Martin Kleppmann, one of the four authors of the 2019 essay, took stock five years later in a keynote at Local-First Conf 2024 (martin.kleppmann.com). It is the obvious next step if the selective adoption of the ideals interests you. Its theses are not summarised here; go to the original.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-zero-fine-print" data-chunk-num="42">
+<article class="chunk chunk-free width-standard" id="reserve-zero-fine-print" data-chunk-num="45">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>2</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>5</i></span>
   
-  <h2 class="chunk-heading">Reserve: Zero 1.0 – the fine print (June 2026)</h2>
-  <p><strong>Production-ready comes with fine print – both halves dated.</strong></p>
+  <h2 class="chunk-heading">Reserve: the fine print of Zero 1.0 (June 2026)</h2>
+  <p><strong>Production-ready comes with fine print, and both halves are dated.</strong></p>
 <ul>
 <li>Zero (Rocicorp) reached 1.0 on June 8, 2026</li>
 <li>community criticism (InfoQ, June 2026): Postgres-only · 718-KB bundle</li>
 </ul>
+<div class="script-only">
 
+
+<p>Production-ready has its fine print. Zero, made by Rocicorp, reached version 1.0 on June 8, 2026. In the same month InfoQ reported criticism from the community: Zero works only with a Postgres database, and its bundle weighs 718 KB. Both statements carry a date, and both can change with the next release.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-pwa-episode" data-chunk-num="43">
+<article class="chunk chunk-free width-standard" id="reserve-pwa-episode" data-chunk-num="46">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>6</i></span>
   
-  <h2 class="chunk-heading">Reserve: platform politics as a UX risk – the PWA episode</h2>
-  <p><strong>February 2024: Apple nearly removed EU home-screen web apps – reversed after protest.</strong></p>
+  <h2 class="chunk-heading">Reserve: the PWA episode, platform politics as a UX risk</h2>
+  <p><strong>February 2024: Apple nearly removed EU home-screen web apps and reversed it after protest.</strong></p>
 <ul>
 <li>iOS PWA capabilities remain limited: push since iOS 16.4, constrained APIs (status 2026)</li>
 <li>the case-study value: an offline strategy can end with a platform decision that no user made</li>
 </ul>
+<p class="thi-quelle">Source: The Register (Feb. 2024); MobiLoud / MagicBell (2026)</p>
+<div class="script-only">
 
+
+<p>In February 2024 Apple nearly removed home-screen web apps in the EU and took the step back after protest. For an offline strategy built on a progressive web app, that is a risk no user chose: a platform decision can end it. On iOS such apps remain limited in 2026, with push only since iOS 16.4 and several interfaces constrained. The 2025 edition of this course promised on its PWA slide that &quot;users can install the app, use it offline and get push notifications&quot; (MUXP 01 Billion Dollar App, WS 2025/26, p. 24, after itcraftapps.com). Hold that promise against the iOS status: on iOS it never held without restrictions.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="sparring-check-question" data-chunk-num="44">
+<article class="chunk chunk-free width-standard" id="sparring-check-question" data-chunk-num="47">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>7</i></span>
   
   <h2 class="chunk-heading has-sub"><span class="hd-main">Sparring partner block</span> <span class="hd-sub">for self-study, copy-ready</span></h2>
   <p><strong>Check question:</strong> Ask the model for empirical UX studies (2024–2026) on sync-conflict interfaces, with venues and DOIs. Open every citation it gives you. In our runs, they do not exist. Do this once on a topic where you <em>know</em> the literature is empty, and you will recognize a fabricated bibliography the next time.</p>
-<p><strong>Warning:</strong> This field triggers fabricated citations – the gap invites them. Any conflict-UX claim in your seminar paper needs either a real, opened source or the honest label: <em>design rationale, unvalidated; the literature is empty as of 2026.</em> For this topic, the label describes the field accurately.</p>
+<p><strong>Warning:</strong> This field triggers fabricated citations, because the gap invites them. Any conflict-UX claim in your seminar paper needs either a real, opened source or the honest label: <em>design rationale, unvalidated; the literature is empty as of 2026.</em> For this topic, the label describes the field accurately.</p>
+<div class="script-only">
 
+
+<p>Use these blocks after the topic, in a language model of your choice. The check question tests a model in a field whose literature you know. Ask it for empirical UX studies on sync-conflict interfaces from 2024–2026, with venues and DOIs, and open every reference it gives. In our runs the references did not exist. Once you have watched a model invent a bibliography for a topic you know to be empty, you will spot the next invented one faster. For your seminar paper the rule follows directly: a claim about conflict UX needs a real source you have opened, or the label design rationale, unvalidated.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="sparring-deepening" data-chunk-num="45">
+<article class="chunk chunk-free width-standard" id="sparring-deepening" data-chunk-num="48">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>5</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>8</i></span>
   
   <h2 class="chunk-heading has-sub"><span class="hd-main">Sparring partner block, continued</span> <span class="hd-sub">for self-study, copy-ready</span></h2>
-  <p><strong>Deepening prompt 1 (refutation):</strong> &quot;Refute as strongly as you can: &#39;A silent merge that discards user data is a lie told by an interface, so last-write-wins is only acceptable with explicit disclosure.&#39; Steelman the engineering case for silent LWW – simplicity, predictability, support costs – with real product examples.&quot;</p>
+  <p><strong>Deepening prompt 1 (refutation):</strong> &quot;Refute as strongly as you can: &#39;A silent merge that discards user data is a lie told by an interface, so last-write-wins is only acceptable with explicit disclosure.&#39; Steelman the engineering case for silent LWW (simplicity, predictability, support costs) with real product examples.&quot;</p>
 <p><strong>Deepening prompt 2 (design sparring):</strong> &quot;Here is my conflict-UI design for [data type]: [describe the three screens]. Attack it on three fronts: where does it show machinery the user should never see, where does it hide stakes the user must see, and what is the failure mode of my chosen resolution strategy for exactly this data type?&quot;</p>
 <p><strong>Warning:</strong> This field triggers two reliable model failures. The first is fabricated citations (the check question is on the previous slide). The second is confident generic conflict dialogs presented as best practice on a problem that has no validated best practice.</p>
+<div class="script-only">
 
+
+<p>The first prompt makes a model argue against the honesty principle of this topic. Keep the engineering reasons it gives for silent last-write-wins, and check every product example it names. The second prompt attacks your own conflict design from three sides: machinery the person should never see, stakes the person must see, and the failure mode of your strategy for exactly your data type. Of the two failures in the warning, the second matters more here. A model will offer a generic conflict dialog as best practice, although nobody has validated one.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="weiterdenken-part-a" data-chunk-num="46">
+<article class="chunk chunk-free width-standard" id="weiterdenken-part-a" data-chunk-num="49">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>6</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>9</i></span>
   
   <h2 class="chunk-heading">To think further</h2>
   <ul>
@@ -2882,26 +3161,37 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>Is &quot;ask the user&quot; respectful, <strong>or a delegation of responsibility</strong> the system should have carried?</li>
 <li>What does the honesty principle imply for <em>AI-mediated</em> conflict resolution, where <strong>a model merges your two drafts</strong> and summarizes what it kept?</li>
 </ul>
+<div class="script-only">
 
+
+<p>These questions are not answered in this topic, and none of them is assessed. The first takes the market&#39;s choice seriously: speed was adopted and ownership was not, so what would have to change for ownership to get a second chance? The second turns to your own project and asks who chose the function you let go offline. The third doubts the option that looks most honest, since asking the user can also hand over a decision the system should have made. The last carries the honesty principle over to AI, to a model that combines two of your drafts and then tells you in a summary what it kept.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="lit-sources" data-chunk-num="47">
+<article class="chunk chunk-free width-wide" id="lit-sources" data-chunk-num="50">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>7</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>5</i><i>0</i></span>
   
   <h2 class="chunk-heading">Sources</h2>
-  <p>Kleppmann, M., Wiggins, A., van Hardenberg, P., McGranaghan, M. (2019). Local-first software. Ink &amp; Switch essay – the seven ideals. inkandswitch.com/local-first.</p>
+  <p>Kleppmann, M., Wiggins, A., van Hardenberg, P., McGranaghan, M. (2019). Local-first software. Ink &amp; Switch essay, the seven ideals. inkandswitch.com/local-first.</p>
 <p>Kleppmann, M. (2024). Past, present, and future of local-first. Keynote, Local-First Conf. martin.kleppmann.com.</p>
-<p>InfoQ (June 2026). Zero reaches 1.0 – Rocicorp; community criticism (Postgres-only, bundle size). · Smashing Magazine (May 2026). The architecture of local-first web development.</p>
-<p>Dassanayake (Feb. 2026). Offline sync &amp; conflict resolution patterns · LeanCode: Offline mobile app design · AppMaster: background sync, conflicts, retries, UX – practice sources for the three-screen template.</p>
+<p>InfoQ (June 2026). Zero reaches 1.0 (Rocicorp); community criticism (Postgres-only, bundle size). · Smashing Magazine (May 2026). The architecture of local-first web development.</p>
+<p>Dassanayake (Feb. 2026). Offline sync &amp; conflict resolution patterns · LeanCode: Offline mobile app design · AppMaster: background sync, conflicts, retries, UX: practice sources for the three-screen template.</p>
 <p>MUXP 04 Feedback &amp; Affordance (WS 2025/26): error-message rules (p. 4), error screens via Mobbin, recorded around mid-2023 (p. 7–12), Wroblewski, L.: Avoid the Spinner, lukew.com (p. 36–37).</p>
-<p>PLF workshops (ECOOP/ISSTA 2024, ECOOP 2025) – systems research, not UX. · Bundesnetzagentur, Mobilfunk-Monitoring (status January 2025). · MobiLoud / MagicBell (2026): PWA iOS status · The Register (Feb. 2024).</p>
-<p>MISSING SOURCE – constitutive: no empirical conflict-UX original work 2024–2026 findable; finds go to the lecturer – they would be a small sensation.</p>
+<p>PLF workshops (ECOOP/ISSTA 2024, ECOOP 2025): systems research, not UX. · Bundesnetzagentur, Mobilfunk-Monitoring (status January 2025). · MobiLoud / MagicBell (2026): PWA iOS status · The Register (Feb. 2024).</p>
+<p>MISSING SOURCE, constitutive: no empirical conflict-UX original work 2024–2026 findable; finds go to the lecturer, they would be a small sensation.</p>
+<div class="script-only">
 
+
+<h3>Glossary</h3>
+<p>A <em>replica</em> is the copy of the data that one device holds. <em>Eventual consistency</em> means the replicas agree only after they have exchanged their changes. A <em>sync conflict</em> arises when two replicas changed the same record independently. A <em>sync engine</em> is the component that keeps replicas in step and settles conflicts by a rule. <em>Local-first</em> is the ideology of the Ink &amp; Switch essay: seven ideals with data ownership at the centre. <em>CRDTs</em> (conflict-free replicated data types) are data structures that merge concurrent edits automatically. <em>Last-write-wins</em> keeps the edit with the later timestamp and drops the other. <em>Blocking offline writes</em> prevents the conflict by allowing no offline edits for a data type. A <em>vector clock</em> records which replica has seen which change, so a system can tell concurrent edits from consecutive ones; a <em>replica ID</em> names the device a version came from. An <em>interface lie</em> is a silent merge that discards data and so tells the person that nothing happened. <em>Design rationale, unvalidated</em> is the label for a conflict-UX claim without an opened source.</p>
+<h3>Sources</h3>
+<p>The ideals come from Kleppmann, Wiggins, van Hardenberg and McGranaghan, Local-first software (Ink &amp; Switch, 2019), and Kleppmann looked back on them in his keynote at Local-First Conf 2024. The separation of local-first and sync engine follows Smashing Magazine (May 2026); Zero 1.0 and the criticism of it come from InfoQ (June 2026). The error screens of 2023, the rules for error messages, the Wroblewski reference and the undo toast come from MUXP 04 Feedback &amp; Affordance (WS 2025/26); the PWA promise of the same course from MUXP 01 Billion Dollar App (WS 2025/26). Coverage figures: Bundesnetzagentur, Mobilfunk-Monitoring (status January 2025). Platform politics: The Register (February 2024), MobiLoud and MagicBell (2026). Practice sources for the three-screen template: Dassanayake (February 2026), LeanCode and AppMaster. The research gap rests on our own search for 2024–2026 and on the PLF workshops (ECOOP/ISSTA 2024, ECOOP 2025), which cover the systems side. The source this topic most needs is missing: an empirical study on how people experience sync conflicts. If you find one from 2024–2026, send it to me.</p>
+</div>
   
   
   

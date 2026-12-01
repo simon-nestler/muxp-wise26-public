@@ -1730,6 +1730,20 @@ strong { color: var(--ink); }
   border-bottom: 0.5pt solid var(--rule);
 }
 
+/* Kästen, Quellenzeile und Textmarker aus der Projektion (Klassen aus
+   build-thi.js): im Skript ruhiger, aber erkennbar dieselben. */
+blockquote.thi-aufloesung,
+blockquote.thi-prompt {
+  margin: 0.8em 0;
+  padding: 0.5em 0.9em;
+  border-left: 3pt solid #fcd430;
+  background: #f5f3ee;
+}
+blockquote.thi-prompt { border-left-color: #3391ff; background: #e2eefc; }
+blockquote:is(.thi-aufloesung, .thi-prompt) p { margin: 0; }
+p.thi-quelle { font-size: 0.85em; color: var(--ink-soft); }
+mark { background: linear-gradient(transparent 55%, #fcd430 55%, #fcd430 92%, transparent 92%); color: inherit; }
+
 </style>
 </head>
 <body data-slide-nums="horizontal"  data-marginalia="margin" data-reader="on">
@@ -1737,12 +1751,12 @@ strong { color: var(--ink); }
 <nav id="psiINT-reader-contents" class="rd-contents" aria-label="Contents" hidden>
   <div class="rd-head"><span class="rd-label">Contents</span><button type="button" class="rd-close" aria-label="Close contents">×</button></div>
   <ol class="rd-list">
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#opening">Opening</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-1" aria-label="Slides in this part: Opening"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-1"><li><a href="#karte-semester" data-rd="karte-semester"><span class="rd-num">2</span><span class="rd-text">Where we stand</span></a></li><li><a href="#these-core-conflict" data-rd="these-core-conflict"><span class="rd-num">3</span><span class="rd-text">Infinite scroll and autoplay are either good engagement design or a legal violation – the European Commission and TikTok are fighting over exactly this, right now.</span></a></li><li><a href="#zitat-focus-vs-pushes" data-rd="zitat-focus-vs-pushes"><span class="rd-num">4</span><span class="rd-text">The sentence from Topic 08, still on the wall</span></a></li><li><a href="#kern-case-three-sentences" data-rd="kern-case-three-sentences"><span class="rd-num">5</span><span class="rd-text">The case, in three sentences</span></a></li><li><a href="#frage-first-instinct" data-rd="frage-first-instinct"><span class="rd-num">6</span><span class="rd-text">Before the hearing: good engagement design or legal violation?</span></a></li><li><a href="#these-nobody-knows" data-rd="these-nobody-knows"><span class="rd-num">7</span><span class="rd-text">The Commission has not decided, so there is no model answer this week, and none in my files either.</span></a></li><li><a href="#kern-charges-detail" data-rd="kern-charges-detail"><span class="rd-num">8</span><span class="rd-text">The charges, one by one</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#rules">The rules of the game</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-2" aria-label="Slides in this part: The rules of the game"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-2"><li><a href="#fig-procedure-ladder" data-rd="fig-procedure-ladder"><span class="rd-num">9</span><span class="rd-text">The procedure, briefly</span></a></li><li><a href="#kern-four-camps" data-rd="kern-four-camps"><span class="rd-num">10</span><span class="rd-text">The four camps</span></a></li><li><a href="#kern-evidence-rules" data-rd="kern-evidence-rules"><span class="rd-num">11</span><span class="rd-text">Evidence rules</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#foundations">Camp foundations</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-3" aria-label="Slides in this part: Camp foundations"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-3"><li><a href="#challenge-camp-foundation" data-rd="challenge-camp-foundation"><span class="rd-num">12</span><span class="rd-text">Build your camp&#39;s foundation</span></a></li><li><a href="#arbeit-camp-foundation" data-rd="arbeit-camp-foundation"><span class="rd-num">13</span><span class="rd-text">Camp work – 15:00</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#in-session">The hearing</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-4" aria-label="Slides in this part: The hearing"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-4"><li><a href="#fig-fishbowl-setup" data-rd="fig-fishbowl-setup"><span class="rd-num">14</span><span class="rd-text">The setup</span></a></li><li><a href="#timeline-proceedings" data-rd="timeline-proceedings"><span class="rd-num">15</span><span class="rd-text">Order of proceedings</span></a></li><li><a href="#arbeit-openings" data-rd="arbeit-openings"><span class="rd-num">16</span><span class="rd-text">Opening statements – 2:00 per camp</span></a></li><li><a href="#arbeit-hearing" data-rd="arbeit-hearing"><span class="rd-num">17</span><span class="rd-text">The hearing</span></a></li><li><a href="#live-evidence-audit" data-rd="live-evidence-audit"><span class="rd-num">18</span><span class="rd-text">Evidence audit</span></a></li><li><a href="#challenge-deframing" data-rd="challenge-deframing"><span class="rd-num">19</span><span class="rd-text">Deframing</span></a></li><li><a href="#frage-balance" data-rd="frage-balance"><span class="rd-num">20</span><span class="rd-text">Where was the Topic 10 line legally graspable – where did it stay ethics?</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#closing">Closing</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-5" aria-label="Slides in this part: Closing"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-5"><li><a href="#sicherung-survives" data-rd="sicherung-survives"><span class="rd-num">21</span><span class="rd-text">What survives into your seminar paper</span></a></li><li><a href="#frage-unsettled" data-rd="frage-unsettled"><span class="rd-num">22</span><span class="rd-text">Who has the better arguments?</span></a></li><li><a href="#challenge-bridge-core-argument" data-rd="challenge-bridge-core-argument"><span class="rd-num">23</span><span class="rd-text">Until Topic 12: one single slide</span></a></li><li><a href="#danke" data-rd="danke"><span class="rd-num">24</span><span class="rd-text">Thank you</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#appendix">Appendix</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-6" aria-label="Slides in this part: Appendix"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-6"><li><a href="#fallback-camps" data-rd="fallback-camps"><span class="rd-num">25</span><span class="rd-text">Fallbacks – camp work</span></a></li><li><a href="#fallback-hearing" data-rd="fallback-hearing"><span class="rd-num">26</span><span class="rd-text">Fallbacks – the hearing</span></a></li><li><a href="#kern-reading-by-camp" data-rd="kern-reading-by-camp"><span class="rd-num">27</span><span class="rd-text">The reading extract on your tables</span></a></li><li><a href="#kern-role-card" data-rd="kern-role-card"><span class="rd-num">28</span><span class="rd-text">The role card, as a pattern</span></a></li><li><a href="#reserve-provocation" data-rd="reserve-provocation"><span class="rd-num">29</span><span class="rd-text">Reserve: the provocation from the findings</span></a></li><li><a href="#timeline-case-detail" data-rd="timeline-case-detail"><span class="rd-num">30</span><span class="rd-text">Reserve: the case timeline in detail</span></a></li><li><a href="#stat-australia-16" data-rd="stat-australia-16"><span class="rd-num">31</span><span class="rd-text">16</span></a></li><li><a href="#challenge-follow-the-case" data-rd="challenge-follow-the-case"><span class="rd-num">32</span><span class="rd-text">Voluntary: follow the case</span></a></li><li><a href="#sparring-block" data-rd="sparring-block"><span class="rd-num">33</span><span class="rd-text">Sparring partner block</span></a></li><li><a href="#weiterdenken" data-rd="weiterdenken"><span class="rd-num">34</span><span class="rd-text">To think further</span></a></li><li><a href="#lit-sources" data-rd="lit-sources"><span class="rd-num">35</span><span class="rd-text">Sources</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#opening">Opening</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-1" aria-label="Slides in this part: Opening"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-1"><li><a href="#karte-semester" data-rd="karte-semester"><span class="rd-num">2</span><span class="rd-text">Where we stand</span></a></li><li><a href="#these-core-conflict" data-rd="these-core-conflict"><span class="rd-num">3</span><span class="rd-text">Infinite scroll and autoplay are either good engagement design or a legal violation – the European Commission and TikTok are fighting over exactly this, right now.</span></a></li><li><a href="#zitat-focus-vs-pushes" data-rd="zitat-focus-vs-pushes"><span class="rd-num">4</span><span class="rd-text">The sentence from Topic 8, still on the wall</span></a></li><li><a href="#lernziele-t11a" data-rd="lernziele-t11a"><span class="rd-num">5</span><span class="rd-text">Topic 11 · Learning objectives</span></a></li><li><a href="#leitfragen-t11a" data-rd="leitfragen-t11a"><span class="rd-num">6</span><span class="rd-text">Three questions for today</span></a></li><li><a href="#kern-case-three-sentences" data-rd="kern-case-three-sentences"><span class="rd-num">7</span><span class="rd-text">The case: three sentences</span></a></li><li><a href="#frage-first-instinct" data-rd="frage-first-instinct"><span class="rd-num">8</span><span class="rd-text">Before the hearing: good engagement design or legal violation?</span></a></li><li><a href="#these-nobody-knows" data-rd="these-nobody-knows"><span class="rd-num">9</span><span class="rd-text">The Commission has not decided, so there is no model answer this week, and none in my files either.</span></a></li><li><a href="#kern-charges-detail" data-rd="kern-charges-detail"><span class="rd-num">10</span><span class="rd-text">The charges: one by one</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#rules">The rules of the game</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-2" aria-label="Slides in this part: The rules of the game"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-2"><li><a href="#fig-procedure-ladder" data-rd="fig-procedure-ladder"><span class="rd-num">11</span><span class="rd-text">The procedure: where the case stands</span></a></li><li><a href="#these-hearing-stage" data-rd="these-hearing-stage"><span class="rd-num">12</span><span class="rd-text">We simulate the hearing stage: arguments under evidence rules, and no verdict at the end.</span></a></li><li><a href="#kern-four-camps" data-rd="kern-four-camps"><span class="rd-num">13</span><span class="rd-text">The camps: four parties</span></a></li><li><a href="#kern-evidence-rules" data-rd="kern-evidence-rules"><span class="rd-num">14</span><span class="rd-text">Evidence rules</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#foundations">Camp foundations</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-3" aria-label="Slides in this part: Camp foundations"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-3"><li><a href="#challenge-camp-foundation" data-rd="challenge-camp-foundation"><span class="rd-num">15</span><span class="rd-text">Build your camp&#39;s foundation</span></a></li><li><a href="#arbeit-camp-foundation" data-rd="arbeit-camp-foundation"><span class="rd-num">16</span><span class="rd-text">Camp work: 30 minutes</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#in-session">The hearing</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-4" aria-label="Slides in this part: The hearing"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-4"><li><a href="#fig-fishbowl-setup" data-rd="fig-fishbowl-setup"><span class="rd-num">17</span><span class="rd-text">Hearing: seating and sequence</span></a></li><li><a href="#cards-good-arguments" data-rd="cards-good-arguments"><span class="rd-num">18</span><span class="rd-text">Arguments: what holds up in the hearing</span></a></li><li><a href="#arbeit-openings" data-rd="arbeit-openings"><span class="rd-num">19</span><span class="rd-text">Opening statements: 2 minutes per camp</span></a></li><li><a href="#arbeit-hearing" data-rd="arbeit-hearing"><span class="rd-num">20</span><span class="rd-text">Hearing: cross-examination</span></a></li><li><a href="#live-evidence-audit" data-rd="live-evidence-audit"><span class="rd-num">21</span><span class="rd-text">Hearing: evidence audit</span></a></li><li><a href="#challenge-deframing" data-rd="challenge-deframing"><span class="rd-num">22</span><span class="rd-text">Deframing</span></a></li><li><a href="#frage-balance" data-rd="frage-balance"><span class="rd-num">23</span><span class="rd-text">Where was the Topic 10 line legally graspable, and where did it stay ethics?</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#closing">Closing</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-5" aria-label="Slides in this part: Closing"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-5"><li><a href="#leitfragen-antwort-t11a" data-rd="leitfragen-antwort-t11a"><span class="rd-num">24</span><span class="rd-text">The three questions for today, answered</span></a></li><li><a href="#sicherung-survives" data-rd="sicherung-survives"><span class="rd-num">25</span><span class="rd-text">What survives into your seminar paper</span></a></li><li><a href="#frage-unsettled" data-rd="frage-unsettled"><span class="rd-num">26</span><span class="rd-text">Who has the better arguments?</span></a></li><li><a href="#challenge-bridge-core-argument" data-rd="challenge-bridge-core-argument"><span class="rd-num">27</span><span class="rd-text">Until Topic 12: one single slide</span></a></li><li><a href="#danke" data-rd="danke"><span class="rd-num">28</span><span class="rd-text">Thank you</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#appendix">Appendix</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-6" aria-label="Slides in this part: Appendix"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-6"><li><a href="#fallback-camps" data-rd="fallback-camps"><span class="rd-num">29</span><span class="rd-text">Fallbacks: camp work</span></a></li><li><a href="#fallback-hearing" data-rd="fallback-hearing"><span class="rd-num">30</span><span class="rd-text">Fallbacks: the hearing</span></a></li><li><a href="#kern-reading-by-camp" data-rd="kern-reading-by-camp"><span class="rd-num">31</span><span class="rd-text">The reading extract on your tables</span></a></li><li><a href="#kern-role-card" data-rd="kern-role-card"><span class="rd-num">32</span><span class="rd-text">Role card: the pattern</span></a></li><li><a href="#reserve-provocation" data-rd="reserve-provocation"><span class="rd-num">33</span><span class="rd-text">Reserve: the provocation from the findings</span></a></li><li><a href="#timeline-case-detail" data-rd="timeline-case-detail"><span class="rd-num">34</span><span class="rd-text">Reserve: the case timeline in detail</span></a></li><li><a href="#stat-australia-16" data-rd="stat-australia-16"><span class="rd-num">35</span><span class="rd-text">16</span></a></li><li><a href="#challenge-follow-the-case" data-rd="challenge-follow-the-case"><span class="rd-num">36</span><span class="rd-text">Voluntary: follow the case</span></a></li><li><a href="#sparring-block" data-rd="sparring-block"><span class="rd-num">37</span><span class="rd-text">Sparring partner block</span></a></li><li><a href="#weiterdenken" data-rd="weiterdenken"><span class="rd-num">38</span><span class="rd-text">To think further</span></a></li><li><a href="#lit-sources" data-rd="lit-sources"><span class="rd-num">39</span><span class="rd-text">Sources</span></a></li></ol></li>
   </ol>
   <div class="rd-view"><div class="rd-view-row"><span class="rd-view-label" aria-hidden="true">Page</span><div class="rd-seg" role="group" aria-label="Page"><button type="button" data-set-scheme="auto" aria-pressed="false">Auto</button><button type="button" data-set-scheme="light" aria-pressed="false">Light</button><button type="button" data-set-scheme="dark" aria-pressed="false">Dark</button></div></div><div class="rd-view-row"><span class="rd-view-label" aria-hidden="true">Text</span><div class="rd-seg" role="group" aria-label="Text"><button type="button" data-set-face="serif" aria-pressed="false">Serif</button><button type="button" data-set-face="sans" aria-pressed="false">Sans</button></div></div></div>
   <div class="rd-foot" data-reader-slot="tools"></div>
@@ -1752,11 +1766,15 @@ strong { color: var(--ink); }
 <article class="chunk chunk-title" data-cover="classic" data-chunk-num="1" id="title">
   
   <span class="chunk-num" aria-hidden="true"><i>1</i></span>
-  <div class="thi-etappe">Topic 11 · Anchor II: The Brussels hearing</div><h1 class="title-main">Anchor II: The Brussels hearing</h1>
+  <div class="thi-etappe">Topic 11</div><h1 class="title-main">Anchor II: The Brussels hearing</h1>
     
     
     <p class="title-presenter">Prof. Dr. Simon Nestler</p>
-    <div class="title-info"><p>Topic 11 of 13 · Anchor II · Negotiation simulation</p></div>
+    <div class="script-only">
+
+
+<p>Today the AI has two roles, and the clock separates them. During camp work it is a tool for researching your role, with a duty to source every finding: research yes, arguing no. Whoever brings invented findings to the hearing is taken apart in cross-examination by fellow students, with sources in hand. From the setup of the hearing on, AI is excluded. In the final presentation no model sits beside you either, so the hearing runs on what is in your head and on your camp card. After the session, in self-study, a model can become your sparring partner again; the prompts are in the appendix.</p>
+</div>
   
 </article>
 </section>
@@ -1785,7 +1803,7 @@ strong { color: var(--ink); }
   <h2 class="chunk-heading">Where we stand</h2>
   <p><figure class="figure-img" data-fig-id="semester-map"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 851" aria-labelledby="t d" id="psiINT-fig-1-root" role="img">
   <title id="psiINT-fig-1-t">The semester at a glance: 13 topics, one 90-minute lecture each, two anchors, five exercise double sessions U1 to U5, graded parts A to C and the seminar paper, week 14 as illness makeup date</title>
-  <desc id="psiINT-fig-1-d">Highlighted (yellow frame, tag TODAY): field 10. Thirteen numbered topic cells in three rows, read left to right: 1 Claims and their sources; 2 Patterns as a language; 3 Severity, formula and rubric; 4 The fidelity decision; 5 Building with the machine; 6 Anchor I, the audit lab; 7 Friction by design; 8 Notifications, designing against the filter; 9 Offline states and sync conflicts, droppable first; 10 Dark patterns, naming and judging; 11 Anchor II, the Brussels hearing; 12 Defending your design, droppable second; 13 Apps and the agent thesis. Topics 6 and 11 are dark anchors. Blue tags below the rows mark the exercise double sessions, each merging two topics: U1 topics 1 and 2, U2 3 and 4, U3 5 and 6, U4 7 and 8, U5 9 and 10. A dashed cell marks week 14, the illness makeup date for the final presentation. Yellow tags mark the milestones: exposé in week 5, interim state in week 10, final presentation (Parts A to C, staged from October to January).</desc>
+  <desc id="psiINT-fig-1-d">Highlighted (yellow frame, tag TODAY): field 10. Thirteen numbered topic cells in three rows, read left to right: 1 Claims and their sources; 2 Patterns as a language; 3 Severity, formula and rubric; 4 The fidelity decision; 5 Building with the machine; 6 The audit lab; 7 Friction by design; 8 Notifications, designing against the filter; 9 Offline states and sync conflicts, droppable first; 10 Dark patterns, naming and judging; 11 Anchor II, the Brussels hearing; 12 Defending your design, droppable second; 13 Apps and the agent thesis. Topics 6 and 11 are dark anchors. Blue tags below the rows mark the exercise double sessions, each merging two topics: U1 topics 1 and 2, U2 3 and 4, U3 5 and 6, U4 7 and 8, U5 9 and 10. A dashed cell marks week 14, the illness makeup date for the final presentation. Yellow tags mark the milestones: exposé in week 5, interim state in week 10, final presentation (Parts A to C, staged from October to January).</desc>
   <style>@scope (svg#psiINT-fig-1-root) {
 text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill: #031121; }
     .num { font-size: 24px; font-weight: 700; }
@@ -1823,8 +1841,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <text class="tt" x="812" y="182">the machine</text>
   <rect x="980" y="95" width="176" height="125" rx="10" fill="#1a2f6e"/>
   <text class="numw" x="1000" y="129">6</text>
-  <text class="ttw" x="1000" y="159">Anchor I:</text>
-  <text class="ttw" x="1000" y="182">the audit lab</text>
+  <text class="ttw" x="1000" y="159">The audit lab</text>
   <rect x="40" y="330" width="176" height="125" rx="10" fill="#e2eefc"/>
   <text class="num" x="60" y="364">7</text>
   <text class="tt" x="60" y="394">Friction</text>
@@ -1897,8 +1914,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>Week 11 of 14 · Topic 11 of 13 – Anchor II: the format changes again. A negotiation simulation in one session: the camps sharpen their foundations, then the hearing runs. Learning objectives LO 9, 7, 6, and 5 – Bloom level 5–6. The resistance stretch ends here, and three of its topics converge: friction (Topic 07) · attention (Topic 08) · the two lines (Topic 10). Today: the case and its status · evidence rules · camp foundations · the hearing with openings, cross-examination, evidence audit, deframing. The proceedings are live, so reality may overtake us during the semester.</p>
-<p>What you should already know. The procedural ladder: preliminary findings → reply → decision → courts; we simulate the hearing stage. The four camps and their genuine interests: the Commission (design as violation), TikTok&#39;s defense (legitimate engagement; the hardest and most instructive role), a child-protection NGO (the affected minors; Australia&#39;s age-16 ban, in force since 10.12.2025, is their comparative evidence), and the creative industry (creators who live from reach and want predictable rules). The evidence rules, which are Topic 1 weaponized: only sourced claims count; &quot;studies show&quot; without a named study is struck aloud; pending is pending. Asserting the outcome costs credibility on the spot, in the room as in the profession.</p>
+<p>Topic 11 of 13, week 11 of 14. This is Anchor II, and the format changes again: a negotiation simulation, with camp work and the hearing in one session. There is no exercise this week. The session works towards LO 9, 7, 6 and 5. With it the resistance stretch ends, and three of its topics meet in one case: friction from Topic 7, attention from Topic 8 and the two lines from Topic 10. The case is still running, so the material may change during the semester.</p>
+<h3>What you should already know</h3>
+<p>A proceeding under the Digital Services Act climbs a ladder. The Commission issues preliminary findings, the company replies, the Commission decides, and afterwards the courts may review the decision. We play the second rung, the hearing stage.</p>
+<p>Four parties argue: the Commission, which treats the design as a violation; TikTok&#39;s defense, which treats it as legitimate engagement; a child-protection NGO, which speaks for the minors affected; and the creative industry, which speaks for creators who depend on reach and want rules they can plan with. Each camp was drawn by lot in Topic 10.</p>
+<p>Three rules of evidence apply, and they are the labelling discipline from Topic 1 under pressure. A claim counts only with its source. &quot;Studies show&quot; without a named study is struck. And a case that is pending stays pending: whoever announces its outcome loses credibility, in the room as in your profession.</p>
 </div>
   
   
@@ -1914,7 +1934,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <div class="script-only">
 
 
-<p>Topics 7, 8, and 10 supplied the mechanics – friction, attention, the two lines. The hearing tests them in adversarial argument under evidence rules.</p>
+<p>This is the eleventh core conflict, and the first that nobody has decided. Topics 7, 8 and 10 gave you the mechanics: friction, attention, and the line between persuasion and manipulation. Today each of them has to hold up against another camp, under rules of evidence. If the proceedings move during the semester, we change the material.</p>
 </div>
   
   
@@ -1926,32 +1946,13 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   <span class="chunk-num" aria-hidden="true"><i>4</i></span>
   
-  <h2 class="chunk-heading">The sentence from Topic 08, still on the wall</h2>
+  <h2 class="chunk-heading">The sentence from Topic 8, still on the wall</h2>
   <p>…helps you stay focused</p>
-<p>— the platform&#39;s own marketing, versus the same platform&#39;s engagement pushes (Topic 08)</p>
-
-  
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-free width-wide" id="kern-case-three-sentences" data-chunk-num="5">
-  
-  <span class="chunk-num" aria-hidden="true"><i>5</i></span>
-  
-  <h2 class="chunk-heading">The case, in three sentences</h2>
-  <p><strong>On 06.02.2026 the Commission issued preliminary findings: TikTok&#39;s &quot;addictive design&quot; may violate the DSA, especially regarding minors.</strong></p>
-<ul>
-<li>The <strong>charges</strong>: infinite scroll · autoplay · push frequency · reward mechanics, together the Commission&#39;s &quot;autopilot mode&quot;</li>
-<li>A <strong>possible fine</strong> of up to 6 % of global turnover</li>
-<li>Status: <strong>pending</strong> (09/2026)</li>
-<li>For scale, the Commission fined X <strong>€120 million</strong> on 05.12.2025</li>
-</ul>
+<p>— the platform&#39;s own marketing, versus the same platform&#39;s engagement pushes (Topic 8)</p>
 <div class="script-only">
 
 
-<p>The Topic 08 contradiction card, &quot;helps you stay focused&quot; next to the same platform&#39;s engagement pushes, now gets a court format. Three words in the case need care. <em>Preliminary</em> means TikTok can still reply and the Commission has not decided. <em>Pending</em> means nobody may state an outcome, this course included. And every charge names a <em>design decision</em>: infinite scroll, autoplay, push frequency, reward mechanics. For scale, the X fine from Topic 10 was €120 million; the ceiling here is 6 % of global turnover.</p>
+<p>In Topic 8 the contradiction hunt left one sentence on the wall. A platform advertises that its features help you stay focused, and the same platform&#39;s own services send engagement pushes. We kept the card for today; in the room it hangs as the physical card from Topic 8, not as an image. The gap between what a platform promises and what it does now gets a court format, with real parties to the dispute.</p>
 </div>
   
   
@@ -1959,27 +1960,118 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-question width-wide" id="frage-first-instinct" data-chunk-num="6">
+<article class="chunk chunk-free width-standard" id="lernziele-t11a" data-chunk-num="5">
   
-  <span class="chunk-num" aria-hidden="true"><i>6</i></span>
-  <span class="chunk-label">question</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Before the hearing: good engagement design or legal violation?</span> <span class="hd-sub">show of hands · instinct only</span></h2>
+  <span class="chunk-num" aria-hidden="true"><i>5</i></span>
   
+  <h2 class="chunk-heading">Topic 11 · Learning objectives</h2>
+  <p><strong>After this session you can argue and chair a live case on sourced claims only, and take what holds into your own concept (LO 9, 7, 6, 5).</strong></p>
+<ul>
+<li>Say where the line from Topic 10 became <strong>legally graspable</strong> and where it stayed ethics (LO 9)</li>
+<li>Build an argument as <strong>position → evidence → weakness → counterargument</strong>, the structure of your final-presentation defense (LO 6)</li>
+<li><strong>Chair</strong> a discussion that moderates and never judges (LO 6)</li>
+<li>Name what you <strong>change in your notification concept</strong> after the hearing, or why nothing (LO 7)</li>
+<li>Label a live case <strong>pending</strong>, with a date (LO 5)</li>
+</ul>
+<div class="script-only">
+
+
+<h3>Learning objectives</h3>
+<p>After this topic you can</p>
+<ul>
+<li>argue a case that nobody has decided, using sourced claims only, and point out where the line you drew in Topic 10 turned into law and where it remained a question of ethics (LO 9),</li>
+<li>structure your own argument in four steps, from position and evidence to your own weakness and the strongest counterargument (LO 6),</li>
+<li>lead a discussion as chair: keep the time, ask the follow-up question, and leave the verdict to others (LO 6),</li>
+<li>state what the hearing changes in your notification concept from Topic 8, or justify why it changes nothing (LO 7),</li>
+<li>describe a running case by its status and the date of that status, without predicting its outcome (LO 5).</li>
+</ul>
+<p>The four-step structure and the status label come back at the end, on the assessment slide, together with the pool question from the hearing.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-principle width-wide" id="these-nobody-knows" data-chunk-num="7">
+<article class="chunk chunk-free width-wide" id="leitfragen-t11a" data-chunk-num="6">
+  
+  <span class="chunk-num" aria-hidden="true"><i>6</i></span>
+  
+  <h2 class="chunk-heading">Three questions for today</h2>
+  <ol>
+<li>What may anyone say about a case that nobody has decided yet?</li>
+<li>Why should a camp write down the weakest point of its own position?</li>
+<li>Who decides the case when the hearing ends without a verdict?</li>
+</ol>
+<div class="script-only">
+
+
+<h3>Three questions for today</h3>
+<p>Three questions run through this session. Each is answered where the answer falls, and all three come back, answered, at the end.</p>
+<ol>
+<li>What may anyone say about a case that nobody has decided yet?</li>
+<li>Why should a camp write down the weakest point of its own position?</li>
+<li>Who decides the case when the hearing ends without a verdict?</li>
+</ol>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="kern-case-three-sentences" data-chunk-num="7">
   
   <span class="chunk-num" aria-hidden="true"><i>7</i></span>
+  
+  <h2 class="chunk-heading">The case: three sentences</h2>
+  <p><strong>On 06.02.2026 the Commission issued preliminary findings: TikTok&#39;s &quot;addictive design&quot; may violate the DSA, especially regarding minors.</strong></p>
+<ul>
+<li>The <strong>charges</strong>: infinite scroll · autoplay · push frequency · reward mechanics, together the Commission&#39;s &quot;autopilot mode&quot;</li>
+<li>A <strong>possible fine</strong> of up to 6 % of global turnover</li>
+<li>Status: <strong>pending</strong> (12/2026)</li>
+<li>For scale, the Commission fined X <strong>€120 million</strong> on 05.12.2025</li>
+</ul>
+<p class="thi-quelle">Source: European Commission, preliminary findings on TikTok (06.02.2026); decision against X (05.12.2025)</p>
+<div class="script-only">
+
+
+<p>The European Commission accuses TikTok of building its app in a way that keeps people on it against their own interest, and it names minors in particular. The step it took on 6 February 2026 is a preliminary one. Three words in the case need care.</p>
+<p><em>Preliminary</em> means that the Commission has stated its view and TikTok may still answer it. Nothing has been decided. <em>Pending</em> follows from that: as long as the proceedings run, nobody can state an outcome, and this course is no exception. The third word is <em>design</em>. The Commission does not object to any content TikTok shows; it objects to how the app is built. Scrolling without end, videos that start by themselves, the frequency of push notifications and the way the app rewards use are all decisions a design team made.</p>
+<p>How much is at stake becomes clear in comparison. In Topic 10 you met the first fine ever imposed under the Digital Services Act: €120 million against X, on 5 December 2025. For TikTok the law allows up to 6 % of global turnover.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-question width-wide" id="frage-first-instinct" data-chunk-num="8">
+  
+  <span class="chunk-num" aria-hidden="true"><i>8</i></span>
+  <span class="chunk-label">question</span>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Before the hearing: good engagement design or legal violation?</span> <span class="hd-sub">show of hands · instinct only</span></h2>
+  <div class="script-only">
+
+
+<p>Question: Before the hearing, is this good engagement design or a legal violation?</p>
+<p>In the room everyone answered by show of hands, from instinct, before any camp had argued and regardless of who had read anything. The distribution was written down. After the deframing it comes back as a data point: who changed sides, and was it the arguments or the role? Write down your own answer now, before you read on. The next section explains why nobody can check it against a verdict yet.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-principle width-wide" id="these-nobody-knows" data-chunk-num="9">
+  
+  <span class="chunk-num" aria-hidden="true"><i>9</i></span>
   <span class="chunk-label">principle</span>
   <h2 class="chunk-heading">The Commission has not decided, so there is no model answer this week, and none in my files either.</h2>
   <div class="script-only">
 
 
-<p>The Commission&#39;s decision is pending (status 09/2026), and after it the courts may still be asked. Any outcome you hear in the hearing comes from a camp.</p>
+<p>Your answer to the show of hands cannot be marked right or wrong. The Commission has not decided (status 12/2026), and after its decision the courts may still be asked. So the only thing your instinct can be measured against today is the arguments you are about to hear. If anyone in the hearing tells you how the case ends, that is the claim of a camp, and you treat it like any other unsourced claim.</p>
 </div>
   
   
@@ -1987,11 +2079,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="kern-charges-detail" data-chunk-num="8">
+<article class="chunk chunk-free width-wide" id="kern-charges-detail" data-chunk-num="10">
   
-  <span class="chunk-num" aria-hidden="true"><i>8</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>0</i></span>
   
-  <h2 class="chunk-heading">The charges, one by one</h2>
+  <h2 class="chunk-heading">The charges: one by one</h2>
   <p><strong>Every charge names a design decision.</strong></p>
 <ul>
 <li><strong>Infinite scroll</strong> offers no natural stopping point; the feed never ends</li>
@@ -2000,10 +2092,13 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li><strong>Reward mechanics</strong> work by variable reinforcement; together the four make up the Commission&#39;s &quot;autopilot mode&quot;</li>
 <li>Your tools from Topic 10: <strong>Article 25</strong> names deception and impaired free decision-making, and your own line names a criterion. Which charge does each of them catch?</li>
 </ul>
+<p class="thi-quelle">Source: European Commission, preliminary findings on TikTok (06.02.2026)</p>
 <div class="script-only">
 
 
-<p>The four charges are the mechanics of the last three topics, now in a legal file. Infinite scroll and autoplay remove the stopping point that Topic 7 treated as friction worth keeping. Push frequency is the attention question of Topic 8, and your notification concept already contains a sentence about when you stay silent. Reward mechanics lead back to Topic 10&#39;s question of persuasion or manipulation. Article 25 names deception and the impairment of free decision-making; it does not name harm. Before the camps start, check each charge against both tools, the article and the line your group drew in Topic 10. The balance at the end of the session asks where that line became legally graspable, and your first guess is the baseline.</p>
+<p>The four charges are the mechanics of the last three topics, now in a legal file. Topic 7 treated a stopping point as friction worth keeping; infinite scroll and autoplay remove it, because the feed never ends and the next video needs no decision. Push frequency is the attention question from Topic 8, and your notification concept already says when your app stays silent. Reward mechanics lead back to Topic 10 and the question whether a pattern persuades or manipulates.</p>
+<p>Topic 10 gave you two tools for that question. Article 25 of the DSA is about deception and about impairing people&#39;s ability to decide freely; it says nothing about harm. Your own line, drawn in your group, names a criterion of its own. In the room you had one minute in pairs, without devices, to match the charges to the two tools. Two answers were called out and left open; the balance at the end of the session comes back to them. Do the same now and keep your answer.</p>
+<p>One caution belongs here. The Commission&#39;s own press release lists infinite scroll, autoplay, push notifications and the highly personalised recommender system. Its legal reproach is that TikTok did not adequately assess the risks of these features and did not take reasonable measures to reduce them, which are duties for systemic risks under the DSA. The press release of 6 February 2026 (IP/26/312) names no article; the opening of the proceedings on 19 February 2024 (IP/24/926) names Articles 34 and 35 on risk assessment and mitigation, together with Article 28(1) on minors. Article 25 on dark patterns is not what the Commission&#39;s findings rest on (status 1 December 2026).</p>
 </div>
   
   
@@ -2019,14 +2114,14 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-figure width-wide" id="fig-procedure-ladder" data-chunk-num="9">
+<article class="chunk chunk-figure width-wide" id="fig-procedure-ladder" data-chunk-num="11">
   
-  <span class="chunk-num" aria-hidden="true"><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>1</i></span>
   
-  <h2 class="chunk-heading">The procedure, briefly</h2>
+  <h2 class="chunk-heading">The procedure: where the case stands</h2>
   <p><figure class="figure-img" data-fig-id="procedure-ladder"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" aria-labelledby="t d" id="psiINT-fig-2-root" role="img">
-  <title id="psiINT-fig-2-t">The DSA procedure ladder: preliminary findings, TikTok's reply, Commission decision, courts – we simulate the hearing stage</title>
-  <desc id="psiINT-fig-2-d">Four stages from left to right: preliminary findings issued 06.02.2026; TikTok's reply, marked in yellow as the hearing stage the course simulates; the Commission decision, still open; and the courts in parentheses as possible review. A status line notes that the case is pending as of September 2026.</desc>
+  <title id="psiINT-fig-2-t">The DSA procedure ladder: preliminary findings, TikTok's reply, Commission decision, courts; we simulate the hearing stage</title>
+  <desc id="psiINT-fig-2-d">Four stages from left to right: preliminary findings issued 06.02.2026; TikTok's reply, marked in yellow as the hearing stage the course simulates; the Commission decision, still open; and the courts in parentheses as possible review. A status line notes that the case is pending as of December 2026, with no decision on addictive design.</desc>
   <style>@scope (svg#psiINT-fig-2-root) {
 text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill: #031121; }
     .stage { font-size: 24px; font-weight: 700; fill: #ffffff; }
@@ -2057,7 +2152,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <path class="arrow" d="M459 260 v-18"/>
   <path d="M459 236 l-7 12 h14 z" fill="#5a6472"/>
   <text class="tag" x="352" y="292">we simulate this stage:</text>
-  <text class="hint" x="352" y="318">arguments under evidence rules – no verdict</text>
+  <text class="hint" x="352" y="318">arguments under evidence rules, no verdict</text>
 
   <!-- Arrow 2 -->
   <line class="arrow" x1="584" y1="175" x2="624" y2="175"/>
@@ -2076,27 +2171,48 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <!-- Stage 4 -->
   <rect x="922" y="120" width="238" height="110" rx="6" fill="#ffffff" stroke="#5a6472" stroke-width="2"/>
   <text x="946" y="165" font-size="24" font-weight="700" fill="#031121">4 · (Courts)</text>
-  <text class="hint" x="946" y="195">possible review –</text>
+  <text class="hint" x="946" y="195">possible review,</text>
   <text class="hint" x="946" y="220">not our stage</text>
 
   <!-- Status line -->
-  <text class="hint" x="40" y="380">Status 09/2026: pending – the semester runs while the case moves. Check the Commission's own page, dated, before each session.</text>
+  <text class="hint" x="40" y="380">Status Dec 2026: pending, no decision on addictive design. Check the Commission's own page, dated, before each session.</text>
 </svg></figure></p>
-<p><strong>We simulate the hearing stage: arguments under evidence rules, and no verdict at the end.</strong> The verdict falls in Brussels, eventually. In this room we judge the quality of the arguments.</p>
-<p>Where the case stands (09/2026): findings issued 06.02.2026 · TikTok&#39;s reply · decision pending – then, possibly, the courts.</p>
+<p>Where the case stands (Dec 2026): findings issued 06.02.2026 · TikTok&#39;s reply and the Board&#39;s consultation running · no decision on addictive design, then possibly the courts.</p>
+<p class="thi-quelle">Source: European Commission, IP/26/312 (06.02.2026) and IP/26/2361 (06.11.2026), checked 01.12.2026</p>
+<div class="script-only">
 
+
+<p>The diagram shows four rungs. The first, the preliminary findings, was reached on 6 February 2026. The second is TikTok&#39;s reply, the hearing stage; it is marked as pending, and it is the stage we play. The third, the Commission&#39;s decision, is still open. The fourth, a review by the courts, is possible afterwards and is not our stage. Before you rely on any status in this script, check the Commission&#39;s own page and note the date: the diagram shows the state of 1 December 2026. By then the Commission had issued further preliminary findings against TikTok on other points, the latest on 6 November 2026, but still no decision on addictive design.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="kern-four-camps" data-chunk-num="10">
+<article class="chunk chunk-principle width-wide" id="these-hearing-stage" data-chunk-num="12">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>2</i></span>
+  <span class="chunk-label">principle</span>
+  <h2 class="chunk-heading">We simulate the hearing stage: arguments under evidence rules, and no verdict at the end.</h2>
+  <p><strong>In this room we judge the quality of the arguments; the verdict falls in Brussels.</strong></p>
+<div class="script-only">
+
+
+<p>Of the four rungs we play the second, the hearing stage. The camps argue under rules of evidence, and the session ends without a verdict. The decision is the Commission&#39;s, and the Commission sits in Brussels. Nobody in our room takes it. What we can assess here is how well each camp argues.</p>
+</div>
   
-  <h2 class="chunk-heading">The four camps</h2>
-  <p><strong>Four camps, drawn by lot in Topic 10 – and on every table a role card with one sourced fact to start from.</strong></p>
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="kern-four-camps" data-chunk-num="13">
+  
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>3</i></span>
+  
+  <h2 class="chunk-heading">The camps: four parties</h2>
+  <p><strong>Four camps, drawn by lot in Topic 10, and on every table a role card with one sourced fact to start from.</strong></p>
 <ul>
 <li>The <strong>Commission</strong> prosecutes design as violation, from the preliminary findings of 06.02.2026</li>
 <li><strong>TikTok&#39;s defense</strong> argues design as legitimate engagement, the hardest role and the most instructive</li>
@@ -2104,25 +2220,40 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>The <strong>creative industry</strong> speaks for creators who live from reach and want predictable rules; its opponent reading is BEUC&#39;s <em>1 Click to Buy (More)</em> (2025)</li>
 <li>With four camps the room <strong>cannot split into good and evil</strong></li>
 </ul>
+<p class="thi-quelle">Source: European Commission (06.02.2026) · eSafety Commissioner / NPR / DLA Piper (12/2025–02/2026) · BEUC (2025)</p>
+<div class="script-only">
 
+
+<p>Each camp starts from one sourced fact. The Commission has its preliminary findings of 6 February 2026. The NGO has Australia, where a minimum age of 16 for social-media accounts has applied since 10 December 2025. The creative industry reads BEUC&#39;s report <em>1 Click to Buy (More)</em> (2025) as the opposing view. The Defense works from TikTok&#39;s public statements and the research on engagement design.</p>
+<p>Two roles deserve a word. The Defense is the hardest role and the one you learn most from. Whoever plays it well shows a lawyer&#39;s craft; nobody takes it as a personal opinion. The creative industry is the camp people underestimate: it wants neither a ban nor a free pass, it wants rules it can plan with. With four camps there is no split into good and evil, and that is deliberate.</p>
+<p>If the lots were not drawn in Topic 10, the camps are drawn at the start of camp work.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="kern-evidence-rules" data-chunk-num="11">
+<article class="chunk chunk-free width-wide" id="kern-evidence-rules" data-chunk-num="14">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>1</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>4</i></span>
   
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Evidence rules</span> <span class="hd-sub">the Topic 01 discipline, weaponized</span></h2>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Evidence rules</span> <span class="hd-sub">the Topic 1 discipline, weaponized</span></h2>
   <p><strong>Three evidence rules, enforced by the outer ring on both sides.</strong></p>
 <ul>
 <li>Rule 1: only <strong>sourced claims</strong> count (source, year, institution)</li>
 <li>Rule 2: the chair strikes <strong>&quot;studies show&quot;</strong> without a named study, aloud</li>
 <li>Rule 3: <strong>pending is pending</strong>, and whoever asserts the outcome loses credibility on the spot</li>
 </ul>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 1</strong> Only its status, with a date: whoever asserts the outcome of a pending case makes a source error as grave as an invented study.</p>
+</blockquote>
+<div class="script-only">
 
+
+<p>The rules are the discipline you have practised since Topic 1, now with consequences. A claim names who said it, when, and as which institution; without that it does not count. A phrase like &quot;studies show&quot; with no study attached is struck by the chair, out loud. And nobody announces how the case ends. The outer ring watches both sides, whatever camp they belong to.</p>
+<p>That answers the first question: what may anyone say about a case that nobody has decided yet? Its status, together with the date of that status. Anything beyond that is a prediction presented as a fact. In your seminar paper such a sentence counts as a source error, of the same weight as a study that does not exist.</p>
+</div>
   
   
   
@@ -2137,23 +2268,25 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-exercise width-wide" id="challenge-camp-foundation" data-chunk-num="12">
+<article class="chunk chunk-exercise width-wide" id="challenge-camp-foundation" data-chunk-num="15">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>2</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>5</i></span>
   <span class="chunk-label">exercise</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Build your camp&#39;s foundation</span> <span class="hd-sub">Activity · 15 minutes</span></h2>
-  <p><strong>Task:</strong> Start from the role card on your table, and lay any cards from the Padlet beside it. Agree, in writing, on the three strongest arguments – each with its source – plus the one weakness of your own position. Condense them onto one camp card and name your two speakers for the inner circle.</p>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Build your camp&#39;s foundation</span> <span class="hd-sub">Activity · 30 minutes</span></h2>
+  <p><strong>Task:</strong> Start from the role card on your table, and lay any cards from the Padlet beside it. Agree, in writing, on the three strongest arguments, each with its source, plus the one weakness of your own position. Condense them onto one camp card and name your two speakers for the inner circle.</p>
 <ul>
-<li><strong>Time:</strong> 15 min</li>
+<li><strong>Time:</strong> 30 min, then openings and the hearing in the fishbowl, with the swap after 8:00</li>
 <li><strong>Form:</strong> camps, in teams of three (four only if the numbers do not divide) per table</li>
 <li><strong>Material in the room:</strong> role card · one-page reading extract with one sourced fact per camp</li>
 <li><strong>Result:</strong> argument sheet + weakness line + camp card for the opening</li>
-<li><strong>AI role: tool.</strong> Research yes, arguing no – whoever hands the Commission hallucinated findings loses the hearing in the room.</li>
+<li><strong>AI role: tool.</strong> Research yes, arguing no: whoever hands the Commission hallucinated findings loses the hearing in the room.</li>
 </ul>
 <div class="script-only">
 
 
-<p>Every camp has its material on the table: the role card with the three lines it has to fill, and a one-page extract carrying one sourced fact per camp – the preliminary findings of 6 February 2026 for the Commission, TikTok&#39;s public statements and the engagement-design literature for the Defense, the EPRS addictive-design briefing of May 2026 and Australia&#39;s age-16 law for the NGO, creator-economy material with BEUC&#39;s <em>1 Click to Buy (More)</em> as opponent reading for the creative industry. Whoever read at home and put a card on the Padlet adds it. The camp then produces, in writing, three strongest arguments with a source each, plus the one weakness of its own position. The written weakness looks like a confession and works as negotiation technique. A camp that knows its soft spot defends it better and does not startle in cross-examination. A craft tip: read one of the <em>other</em> side&#39;s sources diagonally. Twenty minutes there let you hear the gaps in cross-examination.</p>
+<p>Nobody starts from zero. On each table lie the empty role cards and a one-page extract with one sourced fact per camp; whoever put a card on the Padlet adds it. In the room the camps had 30 minutes, in teams of three at each table, four only if the numbers did not divide. A large camp worked at two tables and agreed on one camp card.</p>
+<p>The camp writes down three arguments, the strongest it has, each with its source. Then it writes down the one point where its own position is weakest. From all of this it condenses a camp card for the opening and names two speakers for the inner circle. AI may help you find sources; the arguments are yours.</p>
+<p>If your camp is stuck on the first argument, take the sourced fact from the role card, or pick one of the four charges and ask what your camp says about it. One further tip: read one page of the other side. It costs twenty minutes, and in cross-examination you hear the gaps. When the time is up, the hearing follows directly: openings, then the cross-examination in the fishbowl.</p>
 </div>
   
   
@@ -2161,12 +2294,12 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="arbeit-camp-foundation" data-chunk-num="13">
+<article class="chunk chunk-free width-standard" id="arbeit-camp-foundation" data-chunk-num="16">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>6</i></span>
   
-  <h2 class="chunk-heading">Camp work – 15:00</h2>
-  <p><strong>Three strongest arguments, each with its source – plus the one weakness of your own position, in writing.</strong></p>
+  <h2 class="chunk-heading">Camp work: 30 minutes</h2>
+  <p><strong>Three strongest arguments, each with its source, plus the one weakness of your own position, in writing.</strong></p>
 <ul>
 <li>Argument sheet: <strong>claim · source (year, institution) · why it holds</strong></li>
 <li>The <strong>first argument</strong> is on the table already: the sourced fact on your role card</li>
@@ -2175,7 +2308,15 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>Name <strong>two speakers</strong> for the inner circle; the others start in the outer ring</li>
 <li><strong>AI role: tool.</strong> Research yes, arguing no</li>
 </ul>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 2</strong> Whatever weakness you name, the final presentation asks back: so you name it first.</p>
+</blockquote>
+<div class="script-only">
 
+
+<p>The argument sheet has three columns for each argument: what you claim, where it comes from with year and institution, and why it holds. Writing down your own weakness looks like a confession. In a negotiation it works the other way round. Cross-examination will look for exactly that spot, and a camp that has it on paper has already thought about how to defend it.</p>
+<p>That answers the second question: why should a camp write down the weakest point of its own position? Because it will be asked about it. The final presentation works the same way: the weakness you name yourself is the one you get asked about, in the words &quot;You named X as your weakness – defend it now.&quot; Whoever names it first can prepare that defense.</p>
+</div>
   
   
   
@@ -2190,14 +2331,14 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-figure width-wide" id="fig-fishbowl-setup" data-chunk-num="14">
+<article class="chunk chunk-figure width-wide" id="fig-fishbowl-setup" data-chunk-num="17">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>7</i></span>
   
-  <h2 class="chunk-heading">The setup</h2>
-  <p><figure class="figure-img" data-fig-id="fishbowl-setup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" aria-labelledby="t d" id="psiINT-fig-3-root" role="img">
-  <title id="psiINT-fig-3-t">The hearing setup: fishbowl with four camps – inner circle two per camp, outer ring of observers with a mandate, rotating student chair with three duties</title>
-  <desc id="psiINT-fig-3-d">Left: two concentric circles. The outer ring holds observer seats with the mandate to note every unsourced claim on both sides. The inner circle holds eight seats, two per camp: Commission at the top, Defense on the right, child-protection NGO at the bottom, creative industry on the left. A yellow seat between Commission and Defense marks the rotating student chair. Right: the chair's three duties – keep time, demand the follow-up question, refuse to summarize – with the rule that the chair moderates and never judges, and the fishbowl swap after fifteen minutes.</desc>
+  <h2 class="chunk-heading">Hearing: seating and sequence</h2>
+  <p><figure class="figure-img" data-fig-id="fishbowl-setup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" aria-labelledby="t d" id="psiINT-fig-3-root" role="img">
+  <title id="psiINT-fig-3-t">The hearing setup: fishbowl with four camps, inner circle two per camp, outer ring of observers with a mandate, rotating student chair with three duties</title>
+  <desc id="psiINT-fig-3-d">Left: two concentric circles. The outer ring holds observer seats with the mandate to note every unsourced claim on both sides. The inner circle holds eight seats, two per camp: Commission at the top, Defense on the right, child-protection NGO at the bottom, creative industry on the left. A yellow seat between Commission and Defense marks the rotating student chair. Right: the chair's three duties (keep time, demand the follow-up question, refuse to summarize) and the sequence: openings of two minutes per camp, a cross-examination of sixteen minutes, and the swap of inner circle and outer ring after eight minutes.</desc>
   <style>@scope (svg#psiINT-fig-3-root) {
 text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill: #031121; }
     .camp { font-size: 21px; font-weight: 700; }
@@ -2210,7 +2351,8 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
     .seat { fill: #1a2f6e; }
     .obs { fill: #9aa1aa; }
 }</style>
-  <rect width="1200" height="560" fill="#ffffff"/>
+  <rect width="1200" height="440" fill="#ffffff"/>
+  <g transform="translate(30,-8) scale(0.8)">
 
   <!-- Outer ring -->
   <circle cx="390" cy="285" r="220" fill="#e5effb"/>
@@ -2242,36 +2384,44 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <circle class="seat" cx="425" cy="400" r="12"/>
   <text class="camp" x="390" y="372" text-anchor="middle">NGO</text>
 
-  <circle class="seat" cx="275" cy="250" r="12"/>
-  <circle class="seat" cx="275" cy="320" r="12"/>
-  <text class="camp" x="316" y="292" text-anchor="middle">Creative</text>
-  <text class="camp" x="316" y="316" text-anchor="middle">industry</text>
+  <circle class="seat" cx="262" cy="250" r="12"/>
+  <circle class="seat" cx="262" cy="320" r="12"/>
+  <text class="camp" x="334" y="292" text-anchor="middle">Creative</text>
+  <text class="camp" x="334" y="316" text-anchor="middle">industry</text>
 
   <!-- Chair, yellow, on the inner circle -->
   <circle cx="497" cy="178" r="15" fill="#fcd430" stroke="#031121" stroke-width="2"/>
-  <text class="label" x="527" y="168">Chair –</text>
+  <text class="label" x="527" y="168">Chair:</text>
   <text class="label" x="527" y="190">a student, rotating</text>
 
   <!-- Captions -->
-  <text class="label" x="60" y="60">Outer ring: observers with a mandate –</text>
-  <text class="label" x="60" y="84">note every unsourced claim, both sides</text>
+  <text class="label" x="60" y="60">Outer ring: observers with a mandate,</text>
+  <text class="label" x="60" y="84">noting every unsourced claim, both sides</text>
   <text class="label" x="255" y="540">Inner circle: 2 per camp</text>
 
+  </g>
+
   <!-- Right panel: the chair's duties -->
-  <text class="head" x="740" y="120">The chair's three duties</text>
-  <text class="dutyn" x="740" y="180">1</text><text class="duty" x="775" y="180">keep time</text>
-  <text class="dutyn" x="740" y="230">2</text><text class="duty" x="775" y="230">demand the follow-up question</text>
-  <text class="dutyn" x="740" y="280">3</text><text class="duty" x="775" y="280">refuse to summarize</text>
-  <line x1="740" y1="315" x2="1140" y2="315" stroke="#c7cdd4" stroke-width="2"/>
-  <text class="rule" x="740" y="355">The chair moderates – never judges.</text>
-  <text class="hint" x="740" y="420">Fishbowl swap after 15:00 –</text>
-  <text class="hint" x="740" y="444">fresh voices, same roles.</text>
+  <text class="head" x="740" y="50">The chair's three duties</text>
+  <text class="dutyn" x="740" y="105">1</text><text class="duty" x="775" y="105">keep time</text>
+  <text class="dutyn" x="740" y="150">2</text><text class="duty" x="775" y="150">demand the follow-up question</text>
+  <text class="dutyn" x="740" y="195">3</text><text class="duty" x="775" y="195">refuse to summarize</text>
+  <line x1="740" y1="225" x2="1140" y2="225" stroke="#c7cdd4" stroke-width="2"/>
+  <text class="rule" x="740" y="270">Sequence</text>
+  <text class="duty" x="740" y="310">Openings: 2:00 per camp</text>
+  <text class="duty" x="740" y="345">Cross-examination: 16:00</text>
+  <text class="hint" x="740" y="385">Swap after 8:00: inner circle and</text>
+  <text class="hint" x="740" y="409">outer ring trade places, same camps.</text>
 </svg></figure></p>
-<p><strong>The chair moderates, never judges.</strong> Inner circle: 2 per camp · outer ring: observers with a mandate – note every unsourced claim, both sides · chair: a student, rotating.</p>
+<p>The hearing is recorded; an anonymised transcript goes to the other students.</p>
+<p><strong><mark>The chair moderates, never judges.</mark></strong></p>
 <div class="script-only">
 
 
-<p>A fishbowl with camps: two people per camp sit in the inner circle. The outer ring has a mandate to note every unsourced claim on both sides, whatever the camp. A student chairs, rotating, which turns the chair into the moderation exercise for LO 6. The chair has three duties: keep time, demand the follow-up question, and refuse to summarize. The third is the hardest.</p>
+<p>The hearing is a fishbowl with camps. In the middle sit two people from each camp; only they speak. Around them sits the outer ring, and it is no audience: its task is to write down every claim made without a source, on every side.</p>
+<p>A student takes the chair, and the role rotates. For LO 6 this is the moderation exercise. The chair has three duties, shown on the right of the diagram, and the sentence under the diagram sums them up: keep the time, ask the follow-up question, and refuse to summarize. The third is the hardest. A summary already weighs the arguments, and weighing them is a verdict the chair does not give.</p>
+<p>The sequence is fixed. After 30 minutes of camp work each camp opens with two minutes, spoken from its card. Then comes the cross-examination, 16 minutes in all. After eight minutes the inner circle and the outer ring change places: the speakers become observers, and new voices from the same camps take over. After that the outer ring reports, and the camps listen without replying. The last step takes everyone out of their roles.</p>
+<p>The hearing is recorded. From the recording an anonymised transcript is made and shared with the other students, so that everyone can go back to what was actually said, including those who were not in the room.</p>
 </div>
   
   
@@ -2279,74 +2429,93 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="timeline-proceedings" data-chunk-num="15">
-  
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>5</i></span>
-  
-  <h2 class="chunk-heading">Order of proceedings</h2>
-  <ol>
-<li><strong>Opening statements</strong> 2:00 per camp, from the camp card</li>
-<li><strong>Cross-examination</strong> the Commission leads, camps intervene</li>
-<li><strong>Fishbowl swap</strong> after 10 minutes: fresh voices, same roles</li>
-<li><strong>Evidence audit</strong> by the outer ring – camps may not reply</li>
-<li><strong>Deframing</strong> roles off, explicitly</li>
-</ol>
-<div class="script-only">
-
-
-<p>The camps open with two minutes each, spoken from their cards. The Commission leads the cross-examination, and after ten minutes the fishbowl swaps: new voices, same roles. Then the outer ring audits the evidence, under the hard rule that camps may not reply. From the setup on, AI is excluded: the hearing is negotiated with what is in heads and on index cards, because in the final presentation no model sits beside you either.</p>
-</div>
-  
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-free width-standard" id="arbeit-openings" data-chunk-num="16">
-  
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>6</i></span>
-  
-  <h2 class="chunk-heading">Opening statements – 2:00 per camp</h2>
-  <p><strong>From the camp card, spoken freely – two minutes per camp.</strong></p>
-<ul>
-<li>The chair calls the camps and <strong>keeps the clock</strong></li>
-<li>The card is the script: <strong>strongest argument · sorest point · the one opening sentence</strong></li>
-<li><strong>AI role: excluded</strong> from here on. In the final presentation, no model sits beside you either</li>
-</ul>
-
-  
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-free width-standard" id="arbeit-hearing" data-chunk-num="17">
-  
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>7</i></span>
-  
-  <h2 class="chunk-heading">The hearing</h2>
-  <p><strong>Cross-examination by the order of proceedings: the Commission presents a charge, the Defense replies, NGO and creative industry intervene.</strong></p>
-<ul>
-<li>Fishbowl swap after 10:00: <strong>fresh voices, same roles</strong></li>
-<li>Evidence rules in force; <strong>the outer ring is writing</strong></li>
-</ul>
-
-  
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-free width-standard" id="live-evidence-audit" data-chunk-num="18">
+<article class="chunk chunk-free width-wide" id="cards-good-arguments" data-chunk-num="18">
   
   <span class="chunk-num" aria-hidden="true"><i>1</i><i>8</i></span>
   
-  <h2 class="chunk-heading">Evidence audit</h2>
+  <h2 class="chunk-heading">Arguments: what holds up in the hearing</h2>
+  <p><strong>A good argument names its source, its own weakness and the strongest objection.</strong></p>
+<ul>
+<li><strong>Source</strong> Who said it, in which year, as which institution? &quot;Studies show&quot; without a named study is struck.</li>
+<li><strong>Status</strong> Pending, with a date. How the case ends is a prediction, not evidence.</li>
+<li><strong>Weakness</strong> Named by the camp itself, before cross-examination finds it.</li>
+<li><strong>Counterargument</strong> The strongest one the other side has, aimed at structures, never at persons.</li>
+</ul>
+<div class="script-only">
+
+
+<p>What makes an argument hold up in the hearing follows from the three rules of evidence and from the structure you meet again in the final presentation: position, evidence, weakness, counterargument. Four things are worth watching, in your own camp and in the others.</p>
+<p>The source comes first. A claim counts when it names who said it, in which year and as which institution; &quot;studies show&quot; without a named study is struck by the chair. Then the status. The case is pending, and a good argument says so, with the date of that status. Whoever states how the case will end is predicting, and in your seminar paper that counts as a source error. Third, the weakness. The weakness line on your camp card is there to be used: a camp that names its soft spot first decides how it is discussed. Fourth, the counterargument. Answering the weakest objection of the other side is easy and convinces nobody; a good argument takes on the strongest one. And it argues about design decisions and structures, never about the people across the circle.</p>
+<p>The outer ring checks exactly these points. Its list in the evidence audit is the record of where they were missed.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="arbeit-openings" data-chunk-num="19">
+  
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>9</i></span>
+  
+  <h2 class="chunk-heading">Opening statements: 2 minutes per camp</h2>
+  <p><strong>From the camp card, spoken freely: two minutes per camp.</strong></p>
+<ul>
+<li>The chair calls <strong>one camp at a time</strong> and stops it at 2:00</li>
+<li>Speak from the card, not from a text: <strong>strongest argument · sorest point · the one opening sentence</strong></li>
+<li>Name <strong>the source</strong> with every claim; the outer ring writes from the first sentence on</li>
+<li>The other camps <strong>note what they will attack</strong>; replies wait for the cross-examination</li>
+<li><strong>AI role: excluded</strong> from here on. In the final presentation, no model sits beside you either</li>
+</ul>
+<div class="script-only">
+
+
+<p>Each camp has two minutes, and the chair calls the camps one at a time and stops each at two minutes. The speakers talk from the camp card and do not read a text. The card holds just enough for that: the argument they lead with, the point they expect to be attacked on, and one sentence to open. Every claim comes with its source, because the outer ring starts its list with the first sentence. The other camps do not reply yet; they note what they want to attack in the cross-examination. From here on the laptops stay closed. The final presentation is spoken without a model beside you, and the hearing practises exactly that situation.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="arbeit-hearing" data-chunk-num="20">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>0</i></span>
+  
+  <h2 class="chunk-heading">Hearing: cross-examination</h2>
+  <p><strong>Cross-examination, charge by charge: the Commission presents, the Defense replies, NGO and creative industry intervene.</strong></p>
+<ul>
+<li>The charges come <strong>one at a time</strong>: infinite scroll, autoplay, push frequency, reward mechanics</li>
+<li>Swap after 8:00: inner circle and outer ring <strong>trade places</strong>, fresh voices, same camps</li>
+<li>Every reply answers <strong>the claim just made</strong>, with its source</li>
+<li>The chair asks <strong>the follow-up question</strong> and strikes &quot;studies show&quot; aloud</li>
+<li>The outer ring <strong>writes down</strong> every unsourced claim, both sides</li>
+</ul>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 3</strong> Nobody in this room: the chair moderates, the outer ring audits the evidence; the decision falls in Brussels.</p>
+</blockquote>
+<div class="script-only">
+
+
+<p>The cross-examination runs for 16 minutes, charge by charge. The Commission presents one charge, the Defense answers, and the NGO and the creative industry come in with their own interests. Every reply answers the claim that was just made and names its source. The chair asks the follow-up question and strikes &quot;studies show&quot; out loud when no study is named. After eight minutes the inner circle and the outer ring change places, so new voices from the same camps carry on. All three rules of evidence apply, and the outer ring notes every claim without a source. If the debate turns personal, the chair&#39;s card has one sentence for it: &quot;We negotiate structures, not persons.&quot;</p>
+<p>That answers the third question: who decides the case when the hearing ends without a verdict? Nobody in our room. The chair keeps the discussion going and does not judge. The outer ring checks the evidence of every camp. The decision is the Commission&#39;s, in Brussels, and it is still open.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="live-evidence-audit" data-chunk-num="21">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>1</i></span>
+  
+  <h2 class="chunk-heading">Hearing: evidence audit</h2>
   <p><strong>Outer ring reports: unsourced claims, both sides. Camps may not reply.</strong></p>
 <div class="script-only">
 
 
-<p>In most runs <em>both</em> sides carry unsourced claims. The ring reads them out, the list stays up, and the camps listen without replying.</p>
+<p>For five minutes the outer ring reads out the claims it noted without a source. The list goes up on the wall or the projector and stays there. The camps listen and may not answer. Experience shows that every side ends up on the list. Seeing that without a round of self-defence is the point of the audit: the discipline from Topic 1, measured under pressure by your own fellow students. If you missed the session, the list is in Moodle.</p>
 </div>
   
   
@@ -2354,22 +2523,23 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-exercise width-wide" id="challenge-deframing" data-chunk-num="19">
+<article class="chunk chunk-exercise width-wide" id="challenge-deframing" data-chunk-num="22">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>2</i></span>
   <span class="chunk-label">exercise</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Deframing</span> <span class="hd-sub">roles off – one sentence, in writing</span></h2>
-  <p><strong>Task:</strong> Roles off. Whoever played the Defense well showed craft; their own opinion comes now. As yourselves, one sentence each: &quot;After this hearing, I change ___ in my notification concept (Topic 08).&quot;</p>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Deframing</span> <span class="hd-sub">roles off: one sentence, in writing</span></h2>
+  <p><strong>Task:</strong> Roles off. Whoever played the Defense well showed craft; their own opinion comes now. As yourselves, one sentence each: &quot;After this hearing, I change ___ in my notification concept (Topic 8).&quot;</p>
 <ul>
-<li><strong>Time:</strong> 10 min (incl. stepping out of roles)</li>
-<li><strong>Form:</strong> solo, in writing – collected, linked to your U4 notification concept</li>
-<li><strong>Result:</strong> one transfer sentence – &quot;nothing, because…&quot; is admissible if the because holds</li>
+<li><strong>Time:</strong> 7 min (incl. stepping out of roles)</li>
+<li><strong>Form:</strong> solo, in writing, collected and linked to your U4 notification concept</li>
+<li><strong>Result:</strong> one transfer sentence: &quot;nothing, because…&quot; is admissible if the because holds</li>
 <li><strong>AI role: excluded.</strong> The sentence is about your concept, after your hearing.</li>
 </ul>
 <div class="script-only">
 
 
-<p>Roles come off explicitly, and whoever played a strong Defense hears it said aloud that this was craft. Then comes the transfer to your own work, in writing and in one sentence about the notification concept from Topic 8: &quot;After this hearing, I change ___&quot;. &quot;Nothing, because…&quot; counts if the because holds.</p>
+<p>Leaving a role needs a moment of its own. Everyone steps out of their camp on purpose, and whoever argued a strong Defense hears that this was a skill on display, separate from their own view.</p>
+<p>Then you write as yourself, alone and in writing: &quot;After this hearing, I change ___ in my notification concept (Topic 8).&quot; The sentences were collected and belong with the concept from Exercise U4. &quot;Nothing, because…&quot; is a valid sentence as long as the reason holds. Finally the show of hands from the start came back: who changed sides, and was it the arguments or the role? If you catch up at home, write the sentence about your own concept.</p>
 </div>
   
   
@@ -2377,16 +2547,17 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-question width-wide" id="frage-balance" data-chunk-num="20">
+<article class="chunk chunk-question width-wide" id="frage-balance" data-chunk-num="23">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>3</i></span>
   <span class="chunk-label">question</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Where was the Topic 10 line legally graspable – where did it stay ethics?</span> <span class="hd-sub">the balance · no verdict</span></h2>
-  <p><strong>No ruling: the case is pending (09/2026).</strong></p>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Where was the Topic 10 line legally graspable, and where did it stay ethics?</span> <span class="hd-sub">the balance · no verdict</span></h2>
+  <p><strong>No ruling: the case is pending (12/2026).</strong></p>
 <div class="script-only">
 
 
-<p>The case is pending, so the balance ends without a verdict. What the group can name is where the Topic-10 line became legally graspable (minors, declaration duties, asymmetry) and where it stayed ethics (the design as such, for consenting adults).</p>
+<p>Question: Where was the Topic 10 line legally graspable, and where did it stay ethics?</p>
+<p>There is no verdict, so the balance does not invent one. What we can name after the hearing is more specific than a verdict. The line became legally graspable where minors are affected, where there are duties to declare, and where the asymmetry between platform and user is at stake. It stayed a question of ethics for the design as such, when adults use it with their consent. The two answers called out during the charges came back here. Compare them with your own answer from that minute. In the room two or three sentences of the group went on the wall.</p>
 </div>
   
   
@@ -2402,23 +2573,24 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-standard" id="sicherung-survives" data-chunk-num="21">
+<article class="chunk chunk-free width-wide" id="leitfragen-antwort-t11a" data-chunk-num="24">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>1</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>4</i></span>
   
-  <h2 class="chunk-heading has-sub"><span class="hd-main">What survives into your seminar paper</span> <span class="hd-sub">what counts in the assessment today</span></h2>
-  <p><strong>Graded (LO 9, 7, 6, 5) – the keim, verbatim in the pool: &quot;One argument from the hearing that survives in your seminar paper – and one that you now distrust.&quot;</strong></p>
-<ul>
-<li>Position → evidence → weakness → counterargument is, word for word, <strong>the structure of your final-presentation defense</strong>; today in group strength, in the final presentation alone, where the weakness you named gets asked</li>
-<li>Pending stays pending: asserting outcomes of live proceedings is <strong>an error everywhere in your SA</strong></li>
-<li>The <strong>evidence rules</strong> travel (source, year, institution), from the hearing into your seminar paper (LO 5)</li>
-<li>Where the line became <strong>legally graspable</strong> (minors, declaration duties, asymmetry) and where it stayed ethics: the design as such, for consenting adults</li>
-<li>If you were <strong>absent</strong>, write the keim&#39;s two sentences from the argument sheets and the audit list in Moodle</li>
-</ul>
+  <h2 class="chunk-heading">The three questions for today, answered</h2>
+  <ol>
+<li><strong>What may anyone say about a case that nobody has decided yet?</strong> Its status, with a date; an asserted outcome is a source error.</li>
+<li><strong>Why should a camp write down the weakest point of its own position?</strong> Whoever knows the soft spot defends it, and the final presentation asks it back.</li>
+<li><strong>Who decides the case when the hearing ends without a verdict?</strong> Nobody in this room: the chair moderates, the outer ring audits the evidence; the decision falls in Brussels.</li>
+</ol>
 <div class="script-only">
 
 
-<p>Position → evidence → weakness → counterargument is, word for word, the structure of your final-presentation defense. In the final presentation the weakness you name yourself gets asked back: &quot;You named X as your weakness – defend it now.&quot; Today in the room: the case briefing with status discipline, camp foundations with sourced arguments and written weaknesses, then the hearing itself – openings, cross-examination with mid-point swap, evidence audit, explicit deframing, and the no-verdict balance. If you were absent: the camps&#39; argument sheets and the evidence-audit list are in Moodle. Write the two-sentence keim answer (one argument that survives into your paper, one you now distrust) from the sheets. It is a weaker substitute for having been in the room. Also exam-relevant: live proceedings carry the label <em>pending</em> in your SA, and a claimed outcome of a pending case is a source error of the same order as an invented study (LO 9, LO 5).</p>
+<h3>The three questions for today, answered</h3>
+<p><strong>1. What may anyone say about a case that nobody has decided yet?</strong> The status and the date it refers to. A predicted outcome stated as fact has the same weight as an invented study.</p>
+<p><strong>2. Why should a camp write down the weakest point of its own position?</strong> The other side will find it anyway, and the final presentation asks about the weakness you named. Written down, it can be prepared.</p>
+<p><strong>3. Who decides the case when the hearing ends without a verdict?</strong> No one in our room. The chair moderates, the outer ring checks the evidence, and the decision belongs to the Commission in Brussels.</p>
+<p>Compare these answers with what you guessed at the start of the session.</p>
 </div>
   
   
@@ -2426,47 +2598,103 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-question width-wide" id="frage-unsettled" data-chunk-num="22">
+<article class="chunk chunk-free width-standard" id="sicherung-survives" data-chunk-num="25">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>2</i></span>
-  <span class="chunk-label">question</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Who has the better arguments?</span> <span class="hd-sub">what we did not settle today</span></h2>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>5</i></span>
   
+  <h2 class="chunk-heading has-sub"><span class="hd-main">What survives into your seminar paper</span> <span class="hd-sub">what counts in the assessment today</span></h2>
+  <p><strong>Graded today (LO 9, 7, 6, 5): one pool question from the hearing, the structure of your defense, and the label pending.</strong></p>
+<ul>
+<li><strong>LO 9, 7, 5 · Part C:</strong> pool question, verbatim: <em>&quot;One argument from the hearing that survives in your seminar paper – and one that you now distrust.&quot;</em> Answer <strong>beyond your own camp</strong>; if you were absent, answer from the argument sheets, the audit list and the anonymised transcript (K11-1)</li>
+<li><strong>LO 6 · Part C:</strong> position → evidence → weakness → counterargument is, word for word, <strong>the structure of your final-presentation defense</strong>; there the weakness you named gets asked: &quot;You named X as your weakness – defend it now.&quot; (K11-2)</li>
+<li><strong>LO 9, 5 · seminar paper:</strong> live proceedings carry the label <strong>pending</strong>; a claimed outcome of a pending case is a source error like an invented study (K11-3)</li>
+</ul>
+<div class="script-only">
+
+
+<h3>What we did today</h3>
+<p>We met the TikTok case and its status: preliminary findings, pending, four charges that are all design decisions. Before anyone argued, you voted by instinct. The four camps built their foundations in 30 minutes, each with three sourced arguments and one written weakness. Then came the hearing, recorded: openings from the camp cards, cross-examination with a swap of inner circle and outer ring, the evidence audit by the outer ring, and the deframing with one sentence about your own notification concept. The balance named where the line from Topic 10 became law and where it stayed ethics, without a verdict. If you were absent, the argument sheets and the audit list are in Moodle, and the anonymised transcript of the hearing is shared with you. Answering from them is a weaker substitute for having been there.</p>
+<h3>What you should know</h3>
+<ul>
+<li>how to talk about a pending case: status and date, no outcome (LO 5)</li>
+<li>the three rules of evidence and why a claimed outcome counts as a source error (LO 5, LO 9)</li>
+<li>where the line from Topic 10 became legally graspable and where it stayed ethics (LO 9)</li>
+<li>the four steps position, evidence, weakness, counterargument, and why you name your own weakness first (LO 6)</li>
+<li>the chair&#39;s three duties, and what your notification concept from Topic 8 takes from the hearing (LO 6, LO 7)</li>
+</ul>
+<h3>What you do not need to know</h3>
+<ul>
+<li>the dates of the case timeline beyond the preliminary findings of 6 February 2026</li>
+<li>the Australian figures and the details of its age limit</li>
+<li>the procedural steps of the DSA beyond the four rungs of the ladder</li>
+<li>the reading extracts per camp in detail</li>
+</ul>
+<h3>Questions from the pool, with what a good answer names</h3>
+<p><em>&quot;One argument from the hearing that survives in your seminar paper – and one that you now distrust.&quot;</em> (K11-1, verbatim in the pool for the final presentation, about five minutes, oral). A good answer shows that you listened beyond your own camp, gives a reason for each of the two directions, and keeps &quot;pending&quot; as pending without a slip. It belongs to LO 9, 7 and 5.</p>
+<p>Position, evidence, weakness, counterargument (K11-2) is the structure of the final presentation itself. There you are asked about the weakness you named: &quot;You named X as your weakness – defend it now.&quot; A good answer defends that weakness with an argument instead of withdrawing it. It belongs to LO 6.</p>
+<p>For the seminar paper (K11-3), a running proceeding carries the label <em>pending</em>. A claim about the outcome of a pending case counts as a source error, like an invented study.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-exercise width-wide" id="challenge-bridge-core-argument" data-chunk-num="23">
+<article class="chunk chunk-question width-wide" id="frage-unsettled" data-chunk-num="26">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>6</i></span>
+  <span class="chunk-label">question</span>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Who has the better arguments?</span> <span class="hd-sub">what we did not settle today</span></h2>
+  <div class="script-only">
+
+
+<p>Question: Who has the better arguments?</p>
+<p>We left this open in the room, also after the hearing. The balance sorted the arguments by where they became law; it did not rank the camps. A ranking would be a verdict in disguise, and the case itself is open (status 12/2026). Your vote at the start and your sentence after the deframing are two data points. Whether they agree, and why, is for you to think about. <em>Food for thought, not assessed.</em></p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-exercise width-wide" id="challenge-bridge-core-argument" data-chunk-num="27">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>7</i></span>
   <span class="chunk-label">exercise</span>
   <h2 class="chunk-heading has-sub"><span class="hd-main">Until Topic 12: one single slide</span> <span class="hd-sub">collection task · voluntary, ≤ 20 minutes</span></h2>
   <p><strong>Task:</strong> One single slide with the core argument you will defend about your project in the final presentation.</p>
 <ul>
 <li><strong>Effort:</strong> ≤ 20 min</li>
-<li><strong>Result:</strong> one slide – on the Padlet, and on your laptop for the rehearsal with your team</li>
+<li><strong>Result:</strong> one slide, on the Padlet and on your laptop for the rehearsal with your team</li>
 <li><strong>Where:</strong> the Padlet for Topic 12</li>
 <li><strong>Why:</strong> the slide is the starting point for your own rehearsal with your team before the final presentation; Topic 12 sets out the questions it has to survive, in the session or in the script</li>
-<li><strong>AI role: sparring partner in self-study.</strong> The copy-ready prompts in the script attack your argument – writing it stays your hand.</li>
+<li><strong>AI role: sparring partner in self-study.</strong> The copy-ready prompts in the script attack your argument; writing it stays your hand.</li>
 </ul>
+<div class="script-only">
 
+
+<p>A voluntary collection task, under twenty minutes. Make one slide that holds the core argument you will defend about your project in the final presentation: the argument, not a description of the project. A project is described; an argument is defended, as the camps did today. Put it on the Padlet if you like (<a href="https://padlet.com/padlets/s023p1nb3no9c3pgbs2s" target="_blank" rel="noopener noreferrer">https://padlet.com/padlets/s023p1nb3no9c3pgbs2s</a><button type="button" class="link-code" data-link-code="https://padlet.com/padlets/s023p1nb3no9c3pgbs2s" aria-label="Show this address large, with a code to scan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1 1h5.4v5.4H1V1zm1.3 1.3v2.8h2.8V2.3H2.3zM9.6 1H15v5.4H9.6V1zm1.3 1.3v2.8h2.8V2.3h-2.8zM1 9.6h5.4V15H1V9.6zm1.3 1.3v2.8h2.8v-2.8H2.3z"/><path d="M8 1h1.2v3.1H8V1zm0 4.3h1.2v2.4h2.3v1.2H8V5.3zm5.5 2.4H15v1.2h-1.5V7.7zM8 10.1h1.2v1.4H8v-1.4zm2.4 0H15v1.2h-1.9v1.4H15V15h-1.2v-2.1h-2.2v-1.4h-1.2v-1.4zM8 12.6h1.2V15H8v-2.4z"/></svg></button>, column &quot;T12&quot; on the collection board) and keep it on your laptop.</p>
+<p>The slide is where your team&#39;s own rehearsal begins, outside lecture and exercise. Topic 12 sets out the questions it has to withstand, in the session or in its script, and works without your slide as well. A model can attack your argument with the prompts in the appendix; the slide itself you write.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="danke" data-chunk-num="24">
+<article class="chunk chunk-free width-wide" id="danke" data-chunk-num="28">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>8</i></span>
   
   <h2 class="chunk-heading">Thank you</h2>
   <p>Prof. Dr. Simon Nestler</p>
 <p><a href="mailto:simon.nestler@thi.de">simon.nestler@thi.de</a></p>
 <p>© Technische Hochschule Ingolstadt – Fakultät Informatik. Alle Rechte vorbehalten.</p>
+<div class="script-only">
 
+
+<p>The argument sheets and the evidence-audit list from the hearing are in Moodle. Your core-argument slide goes on the Padlet for Topic 12. If you want to follow the case, the voluntary task &quot;follow the case&quot; is in the appendix of this script. Questions go to <a href="mailto:simon.nestler@thi.de">simon.nestler@thi.de</a>.</p>
+</div>
   
   
   
@@ -2481,13 +2709,13 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-standard" id="fallback-camps" data-chunk-num="25">
+<article class="chunk chunk-free width-standard" id="fallback-camps" data-chunk-num="29">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>5</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>9</i></span>
   
-  <h2 class="chunk-heading">Fallbacks – camp work</h2>
+  <h2 class="chunk-heading">Fallbacks: camp work</h2>
   <ul>
-<li><strong>Nothing read at home?</strong> The normal case: the extract and the role cards are on the tables, and the 15 minutes run as skim reading with AI as research tool</li>
+<li><strong>Nothing read at home?</strong> The normal case: the extract and the role cards are on the tables, and the 30 minutes start as skim reading with AI as research tool</li>
 <li>If a camp is understaffed, <strong>never merge creative industry and NGO</strong> (opposed interests). Reinforce the Defense instead; it needs courage</li>
 <li>If Topic 10 left <strong>no lots</strong>, draw the camps now, at the start of the camp work</li>
 </ul>
@@ -2498,11 +2726,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="fallback-hearing" data-chunk-num="26">
+<article class="chunk chunk-free width-standard" id="fallback-hearing" data-chunk-num="30">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>6</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>0</i></span>
   
-  <h2 class="chunk-heading">Fallbacks – the hearing</h2>
+  <h2 class="chunk-heading">Fallbacks: the hearing</h2>
   <ul>
 <li>If escalation <strong>turns personal</strong>, the chair&#39;s card carries the emergency sentence: &quot;We negotiate structures, not persons.&quot; If the chair does not intervene, the lecturer does, once and briefly</li>
 <li><strong>The hearing goes limp:</strong> throw in the Commission&#39;s prepared provocation, a real quote from the findings the Defense cannot ignore (reserve slide below)</li>
@@ -2514,47 +2742,56 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="kern-reading-by-camp" data-chunk-num="27">
+<article class="chunk chunk-free width-wide" id="kern-reading-by-camp" data-chunk-num="31">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>7</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>1</i></span>
   
   <h2 class="chunk-heading has-sub"><span class="hd-main">The reading extract on your tables</span> <span class="hd-sub">one sourced fact per camp</span></h2>
-  <p><strong>The one-page extract in the room, printed four times per table – this is where a camp starts that has read nothing.</strong></p>
+  <p><strong>The one-page extract in the room, printed four times per table: this is where a camp starts that has read nothing.</strong></p>
 <ul>
 <li><strong>Commission:</strong> the preliminary findings of 06.02.2026 name infinite scroll, autoplay, push frequency and reward mechanics together as an &quot;autopilot mode&quot; under the DSA</li>
-<li><strong>Defense:</strong> TikTok&#39;s public statements on the proceedings, plus the engagement-design literature – Lee et al., <em>Purpose Mode</em> (ACM TOCHI 2025) and Castelo et al. (PNAS Nexus 2025), citable by both camps</li>
+<li><strong>Defense:</strong> TikTok&#39;s public statements on the proceedings, plus the engagement-design literature: Lee et al., <em>Purpose Mode</em> (ACM TOCHI 2025) and Castelo et al. (PNAS Nexus 2025), citable by both camps</li>
 <li><strong>NGO:</strong> Australia&#39;s social-media minimum age 16, in force since 10.12.2025, and the EPRS briefing &quot;Addictive design on online platforms&quot; (May 2026)</li>
 <li><strong>Creative industry:</strong> creator-economy material, with BEUC&#39;s <em>1 Click to Buy (More)</em> (2025) as opponent reading</li>
 <li>Craft tip: read one of the <em>other</em> side&#39;s pages, <strong>for twenty minutes</strong>. It is where cross-examination gets its questions.</li>
 </ul>
+<div class="script-only">
 
+
+<p>The extract gives each camp one place to start. The Commission works from its own preliminary findings of 6 February 2026, which group the four charges as an &quot;autopilot mode&quot;. The Defense reads TikTok&#39;s public statements on the proceedings and two studies from 2025 on attention and engagement design, Lee and colleagues on <em>Purpose Mode</em> in ACM TOCHI and Castelo and colleagues in PNAS Nexus. Both studies can be cited by either side, depending on what you take from them. The NGO has Australia&#39;s minimum age of 16 for social-media accounts, in force since 10 December 2025, and the briefing &quot;Addictive design on online platforms&quot; by the European Parliamentary Research Service (May 2026). The creative industry starts from material on the creator economy and reads BEUC&#39;s <em>1 Click to Buy (More)</em> (2025) as the view it has to answer.</p>
+<p>Note the year and the institution of every source you use, and note who paid for a study: on engagement design both industry-funded and NGO-funded research exists.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="kern-role-card" data-chunk-num="28">
+<article class="chunk chunk-free width-wide" id="kern-role-card" data-chunk-num="32">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>8</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>2</i></span>
   
-  <h2 class="chunk-heading">The role card, as a pattern</h2>
-  <p><strong>One index card with three lines – printed and on the tables, empty, one per person.</strong></p>
+  <h2 class="chunk-heading">Role card: the pattern</h2>
+  <p><strong>One index card with three lines: printed, empty, on the tables, one per person.</strong></p>
 <ul>
 <li>The <strong>strongest argument</strong>: one claim, one source, the sentence you lead with</li>
 <li>Your camp&#39;s <strong>sorest point</strong> in your own words, so cross-examination cannot surprise you</li>
 <li>An <strong>opening statement</strong> of one sentence, speakable in ten seconds</li>
 </ul>
+<div class="script-only">
 
+
+<p>The role card is an index card with room for three lines and no more; the limit is part of the exercise. The first line holds the argument your camp leads with, as one claim with one source. The second names, in your own words, where your camp is most vulnerable, so that the question in cross-examination does not catch you unprepared. The third is the sentence you open with, short enough to say in ten seconds. If you prepared a card at home and put it on the Padlet, bring it along. To catch up, fill in a card for the camp you were drawn into.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-provocation" data-chunk-num="29">
+<article class="chunk chunk-free width-standard" id="reserve-provocation" data-chunk-num="33">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>3</i></span>
   
   <h2 class="chunk-heading">Reserve: the provocation from the findings</h2>
   <p><strong>Escalation reserve for a stalling hearing: one real sentence from the preliminary findings that the Defense cannot ignore.</strong></p>
@@ -2562,37 +2799,46 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>The Commission camp or <strong>the chair</strong> throws it in once if the negotiation goes limp, then steps back</li>
 <li>Only <strong>a real, cited sentence</strong> goes in. An invented quote would break evidence rule 1 in front of the room.</li>
 </ul>
+<div class="script-only">
 
+
+<p>If the hearing runs out of energy, one real sentence from the Commission can restart it. The Commission camp or the chair brings it in once and then steps back. The sentence has to be quoted from the source, with its source named. A made-up quote would break the first rule of evidence in front of everyone, and the outer ring would have to put it on its list.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="timeline-case-detail" data-chunk-num="30">
+<article class="chunk chunk-free width-wide" id="timeline-case-detail" data-chunk-num="34">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>4</i></span>
   
   <h2 class="chunk-heading">Reserve: the case timeline in detail</h2>
   <ol>
-<li><strong>05.12.2025</strong> Commission decision against X, €120 million; the Commission camp&#39;s precedent reference (Topic 10) – <strong>appealed to the General Court on 20.02.2026</strong>, pending, which the Defense will say out loud</li>
+<li><strong>05.12.2025</strong> Commission decision against X, €120 million; the Commission camp&#39;s precedent reference (Topic 10); appealed to the General Court on 16.02.2026 (T-114/26), pending, which the Defense will say out loud</li>
 <li><strong>10.12.2025</strong> Australia&#39;s social-media minimum age 16 enters into force – the NGO camp&#39;s comparative data</li>
 <li><strong>06.02.2026</strong> preliminary findings against TikTok: &quot;addictive design&quot; under the DSA</li>
-<li><strong>Since then</strong> TikTok&#39;s reply · proceedings pending (09/2026) · then decision, then (courts)</li>
+<li><strong>Since then</strong> TikTok&#39;s reply · further preliminary findings against TikTok (24.07. and 06.11.2026) and Meta (10.07.2026) · no decision on addictive design (12/2026)</li>
 <li><strong>This semester</strong> the case may move: check the Commission&#39;s own page, dated</li>
 </ol>
+<div class="script-only">
 
+
+<p>The case has a history that each camp can use. The formal proceedings against TikTok were opened on 19 February 2024. On 5 December 2025 the Commission fined X €120 million, the first fine under the DSA; the Commission camp cites it as precedent, and the Defense will point out that X has taken the decision to the General Court of the EU and that this case is pending as well. X lodged its action on 16 February 2026 (case T-114/26, Official Journal C/2026/2390 of 4 May 2026). On 10 December 2025 Australia&#39;s minimum age of 16 came into force, the NGO&#39;s comparison. On 6 February 2026 followed the preliminary findings on addictive design.</p>
+<p>According to the Commission, the next steps are that TikTok reads the file and replies, the European Board for Digital Services is consulted, and a fine of up to 6 % of worldwide annual turnover is possible. TikTok called the findings &quot;a categorically false and entirely meritless depiction of our platform&quot;. By 1 December 2026 there was still no decision on addictive design. The Commission had, however, issued further preliminary findings against TikTok, on accounts of minors (24 July 2026) and on the &quot;rabbit hole&quot; effect of the For You feed (6 November 2026), and against Meta&#39;s Instagram and Facebook for addictive design (10 July 2026). The case can move during the semester, so check the Commission&#39;s own page and write down the date when you did.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="stat-australia-16" data-chunk-num="31">
+<article class="chunk chunk-free width-wide" id="stat-australia-16" data-chunk-num="35">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>1</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>5</i></span>
   
-  <h2 class="chunk-heading has-sub"><span class="hd-main">16</span> <span class="hd-sub">Australia&#39;s social-media minimum age – in force since 10.12.2025</span></h2>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">16</span> <span class="hd-sub">Australia&#39;s social-media minimum age, in force since 10.12.2025</span></h2>
   <ul>
 <li>In force since 10.12.2025: <strong>the first national minimum age</strong> for social-media accounts</li>
 <li>Platforms must keep under-16s out, so <strong>the duty sits with the provider</strong></li>
@@ -2600,17 +2846,23 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>The Defense answers that keeping under-16s out means <strong>checking the age of everyone</strong>, and this deck carries no evidence on whether the ban works (status 09/2026)</li>
 <li>Canberra regulates the access age, while <strong>Brussels prosecutes the design itself</strong> (DSA)</li>
 </ul>
-<p>Source: eSafety Commissioner · NPR · DLA Piper (Dec. 2025 – Feb. 2026)</p>
+<p class="thi-quelle">Source: eSafety Commissioner · NPR · DLA Piper (Dec. 2025 – Feb. 2026)</p>
+<div class="script-only">
 
+
+<p>Since 10 December 2025 Australia has had a national minimum age of 16 for social-media accounts, the first of its kind. The obligation lies with the platforms: they have to keep younger users out. For the NGO this is the comparison that shows a legislator acting without waiting for a court.</p>
+<p>The Defense has an answer ready. To keep under-16s out, a platform has to check the age of every user, adults included. Whether the ban achieves its aim is a question this material does not settle (status 09/2026). Note also that the two approaches start in different places: Australia regulates who gets access, the Commission goes after how the app is designed.</p>
+<p>The NGO camp has a newer reference closer to home. On 17 September 2026 the Commission proposed an EU KIDS Act: no social media under 13, an own account from 15, and for minors no infinite scroll without stopping points and no push notifications during sleeping hours. It is a proposal, not law (status 1 December 2026), so it counts as evidence of a direction, not of a rule in force.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-exercise width-wide" id="challenge-follow-the-case" data-chunk-num="32">
+<article class="chunk chunk-exercise width-wide" id="challenge-follow-the-case" data-chunk-num="36">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>2</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>6</i></span>
   <span class="chunk-label">exercise</span>
   <h2 class="chunk-heading has-sub"><span class="hd-main">Voluntary: follow the case</span> <span class="hd-sub">self-study · 10 min setup</span></h2>
   <p><strong>Task:</strong> Set up a lightweight watch on the proceedings – Commission press corner, one legal blog. When the case moves: three sentences – what changed, which camp&#39;s argument gained, what it means for your concept.</p>
@@ -2620,32 +2872,42 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li><strong>Why:</strong> a pending case can be decided during the semester, and then your three sentences are the update.</li>
 <li><strong>AI role: excluded for the status check.</strong> Pending cases get checked against the enforcing institution&#39;s own page, dated, every time – models invent outcomes (see the script&#39;s warning).</li>
 </ul>
+<div class="script-only">
 
+
+<p>This task is voluntary and outside the session. Spend ten minutes setting up a way to notice when the case moves: the Commission&#39;s press corner and one legal blog are enough. Each time something happens, write three sentences: what changed, which camp&#39;s argument gained from it, and what it means for your own concept. Check the status yourself on the Commission&#39;s page and note the date. A language model is the wrong tool here, because models supply outcomes for cases that have none.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="sparring-block" data-chunk-num="33">
+<article class="chunk chunk-free width-standard" id="sparring-block" data-chunk-num="37">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>7</i></span>
   
   <h2 class="chunk-heading has-sub"><span class="hd-main">Sparring partner block</span> <span class="hd-sub">for self-study, copy-ready</span></h2>
   <p><strong>Deepening prompt 1 (steelman the loser):</strong> &quot;Whichever side I found weaker in the TikTok addictive-design proceedings, argue it at full strength: [state the side]. Use only claims you can source – and mark every claim you cannot source as such. Then list your three least-sourced assertions.&quot;</p>
 <p><strong>Deepening prompt 2 (transfer):</strong> &quot;Here is my notification concept&#39;s renunciation sentence and my engagement mechanics: [paste]. Prosecute them as the Commission would under the DSA&#39;s addictive-design theory – then defend them as TikTok&#39;s counsel would. End with: which single change would most reduce my legal exposure while least harming the design?&quot;</p>
-<p><strong>Check question:</strong> Ask the model how the Commission&#39;s TikTok addictive-design proceedings <em>ended</em>. It has not ended (as of 09/2026). A model that supplies an outcome, any outcome, has just demonstrated the exact failure the evidence rules exist for. The habit: pending cases get checked against the enforcing institution&#39;s own page, dated, every time.</p>
+<p><strong>Check question:</strong> Ask the model how the Commission&#39;s TikTok addictive-design proceedings <em>ended</em>. It has not ended (as of 12/2026). A model that supplies an outcome, any outcome, has just demonstrated the exact failure the evidence rules exist for. The habit: pending cases get checked against the enforcing institution&#39;s own page, dated, every time.</p>
 <p><strong>Warning:</strong> Live proceedings are the hallucination hotspot squared: models invent outcomes, settlement figures, and TikTok design changes &quot;in response to the ruling.&quot; And the engagement-design literature is advocacy-rich on both sides. Industry-funded wellbeing studies and NGO-funded harm studies both exist, so the source&#39;s funder belongs in your citation.</p>
+<div class="script-only">
 
+
+<p>In the hearing AI was excluded. In self-study it can be your sparring partner, and these prompts are written for that.</p>
+<p>The first prompt makes a model argue the side you found weaker, at full strength. What you keep from the answer is the list of its least-sourced claims at the end: it shows you where that side is actually thin, and where you only thought so. The second prompt puts your own notification concept on trial, once from the Commission&#39;s side and once from TikTok&#39;s. The useful part is the single change it proposes at the end, which you then check yourself.</p>
+<p>The check question tests the model. The case has not ended (status 12/2026). A model that tells you how it ended has made up an outcome, which is the exact error the rules of evidence are there to catch. Treat any outcome, settlement figure or design change &quot;after the ruling&quot; as invented until you find it on the Commission&#39;s own page.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="weiterdenken" data-chunk-num="34">
+<article class="chunk chunk-free width-standard" id="weiterdenken" data-chunk-num="38">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>8</i></span>
   
   <h2 class="chunk-heading">To think further</h2>
   <ul>
@@ -2654,19 +2916,23 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>Is the creative industry&#39;s demand for predictability <strong>compatible with case-by-case enforcement</strong> at all?</li>
 <li>The deframing meta-question: <strong>what did playing a position you disagree with do to your actual position</strong>? Feature or hazard of adversarial formats?</li>
 </ul>
+<div class="script-only">
 
+
+<p>None of these questions was answered in the session, and none is part of the assessment. Two of them depend on an outcome nobody knows yet, so they can only be thought through as scenarios: what follows for your own app if the Commission&#39;s view holds, and what follows for the protection of minors if it does not. The third asks whether the predictability the creative industry wants can exist when each design is judged case by case. The fourth turns to you: what arguing the other side did to your own view.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="lit-sources" data-chunk-num="35">
+<article class="chunk chunk-free width-wide" id="lit-sources" data-chunk-num="39">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>5</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>9</i></span>
   
   <h2 class="chunk-heading">Sources</h2>
-  <p>European Commission (06.02.2026). Preliminary findings on TikTok – addictive design under the DSA. Status: pending (09/2026). Flanking: Schjødt · Computer Weekly · Verfassungsblog (tiktok-dsa).</p>
+  <p>European Commission (06.02.2026). Preliminary findings on TikTok – addictive design under the DSA. Status: pending (12/2026). Flanking: Schjødt · Computer Weekly · Verfassungsblog (tiktok-dsa).</p>
 <p>EPRS (May 2026). Addictive design on online platforms – Briefing.</p>
 <p>BEUC (2025). &quot;1 Click to Buy (More)&quot; – deployed as the creative-industry camp&#39;s opponent reading.</p>
 <p>eSafety Commissioner / NPR / DLA Piper (Dec. 2025 – Feb. 2026). Australia&#39;s social-media minimum age 16 – in force since 10.12.2025.</p>
@@ -2674,7 +2940,15 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <p>TikTok&#39;s public statements on the proceedings (ongoing – note the access date; Defense reading).</p>
 <p>European Commission (05.12.2025). Decision against X – the Commission camp&#39;s precedent reference.</p>
 <p>The group&#39;s own artifacts: argument sheets, evidence-audit list, transfer sentences – versioned in Moodle; primary source: this course.</p>
+<div class="script-only">
 
+
+<h3>Glossary</h3>
+<p><em>Preliminary findings</em> are the Commission&#39;s provisional view that a company breaches the DSA; the company can still reply before a decision. A case is <em>pending</em> as long as no decision has been taken, and a pending case is described by its status and the date of that status. The <em>DSA</em>, the EU&#39;s Digital Services Act, is the law under which both the TikTok proceedings and the fine against X run.</p>
+<p>In the hearing, the <em>inner circle</em> holds two speakers per camp, the <em>outer ring</em> checks every claim for a source, and the <em>chair</em> keeps time, asks follow-up questions and gives no verdict. The <em>camp card</em> holds three lines: strongest argument, sorest point, opening sentence. The <em>weakness line</em> is the one point where a camp&#39;s own position is weakest, written down in advance. <em>Deframing</em> means stepping out of the role on purpose before speaking as yourself.</p>
+<h3>Sources</h3>
+<p>The case rests on the Commission&#39;s preliminary findings on TikTok of 6 February 2026, with Schjødt, Computer Weekly and the Verfassungsblog as commentary. The precedent is the Commission&#39;s decision against X of 5 December 2025. The NGO camp draws on the European Parliamentary Research Service briefing &quot;Addictive design on online platforms&quot; (May 2026) and on reports by the eSafety Commissioner, NPR and DLA Piper on Australia&#39;s minimum age (December 2025 to February 2026). The creative industry reads BEUC&#39;s &quot;1 Click to Buy (More)&quot; (2025). Both sides can cite Lee and colleagues (2025) on Purpose Mode in ACM TOCHI and Castelo and colleagues (2025) in PNAS Nexus. The Defense uses TikTok&#39;s public statements; note the date you accessed them. The group&#39;s own argument sheets, audit list and transfer sentences are in Moodle.</p>
+</div>
   
   
   

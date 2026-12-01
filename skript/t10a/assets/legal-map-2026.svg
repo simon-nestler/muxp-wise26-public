@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
-  <title id="t">The legal map, 2026: four layers in force – DSA Art. 25, UCPD, GDPR with EDPB guidelines, Data Act Art. 6 – and the Digital Fairness Act under construction</title>
-  <desc id="d">Schema of the European legal layers against dark patterns, dated August 2026. Four solid bars for law in force: DSA Article 25, platform interfaces, in force since 17 February 2024. UCPD, unfair commercial practices, economy-wide. GDPR with the EDPB deceptive-design guidelines, consent flows. Data Act Article 6, data-access interfaces, applicable since 12 September 2025. On top, a dashed bar for the Digital Fairness Act: proposal expected Q4 2026, during this semester, highlighted in yellow.</desc>
+  <title id="t">The legal map, December 2026: four layers in force (DSA Art. 25, UCPD, GDPR with EDPB guidelines, Data Act Art. 6) and the Digital Fairness Act proposed</title>
+  <desc id="d">Schema of the European legal layers against dark patterns, dated December 2026. Four solid bars for law in force: DSA Article 25, platform interfaces, in force since 17 February 2024. UCPD, unfair commercial practices, economy-wide. GDPR with the EDPB deceptive-design guidelines, consent flows. Data Act Article 6, data-access interfaces, applicable since 12 September 2025. On top, a dashed bar for the Digital Fairness Act: proposed by the Commission on 11 November 2026 as a regulation that would replace the UCPD, not yet law, highlighted in yellow.</desc>
   <style>
     text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill: #031121; }
     .h { font-size: 24px; font-weight: 700; }
@@ -22,9 +22,9 @@
   <!-- Digital Fairness Act: under construction -->
   <rect class="coming" x="40" y="66" width="1120" height="72"/>
   <text class="comingname" x="60" y="98">Digital Fairness Act</text>
-  <text class="comingscope" x="60" y="124">fairness by design, economy-wide &#8211; consultation closed 2025</text>
-  <rect class="tag" x="800" y="86" width="336" height="32"/>
-  <text class="tagtext" x="814" y="107">proposal expected Q4 2026 &#8211; this semester</text>
+  <text class="comingscope" x="60" y="124">regulation, economy-wide, would replace the UCPD &#183; Art. 10 dark patterns</text>
+  <rect class="tag" x="760" y="86" width="376" height="32"/>
+  <text class="tagtext" x="774" y="107">proposed 11.11.2026 &#183; not yet law</text>
 
   <text class="h" x="40" y="188">In force</text>
 
@@ -50,5 +50,5 @@
   <text class="scope" x="60" y="488">dark patterns banned in data-access interfaces</text>
   <text class="date" x="1140" y="472">applicable since 12.09.2025</text>
 
-  <text class="hint" x="40" y="536">Status: Aug. 2026 &#183; This map may gain a footnote while you write your seminar paper.</text>
+  <text class="hint" x="40" y="536">Status: Dec. 2026 &#183; DFA: COM(2026) 1100, now with Parliament and Council.</text>
 </svg>

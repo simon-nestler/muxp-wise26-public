@@ -1730,6 +1730,20 @@ strong { color: var(--ink); }
   border-bottom: 0.5pt solid var(--rule);
 }
 
+/* Kästen, Quellenzeile und Textmarker aus der Projektion (Klassen aus
+   build-thi.js): im Skript ruhiger, aber erkennbar dieselben. */
+blockquote.thi-aufloesung,
+blockquote.thi-prompt {
+  margin: 0.8em 0;
+  padding: 0.5em 0.9em;
+  border-left: 3pt solid #fcd430;
+  background: #f5f3ee;
+}
+blockquote.thi-prompt { border-left-color: #3391ff; background: #e2eefc; }
+blockquote:is(.thi-aufloesung, .thi-prompt) p { margin: 0; }
+p.thi-quelle { font-size: 0.85em; color: var(--ink-soft); }
+mark { background: linear-gradient(transparent 55%, #fcd430 55%, #fcd430 92%, transparent 92%); color: inherit; }
+
 </style>
 <style>.script-only,.annot-box,.annot-add{display:none!important}</style></head>
 <body data-slide-nums="horizontal"  data-marginalia="margin" data-reader="on">
@@ -1738,14 +1752,14 @@ strong { color: var(--ink); }
   <div class="rd-head"><span class="rd-label">Contents</span><button type="button" class="rd-close" aria-label="Close contents">×</button></div>
   <ol class="rd-list">
 <li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#opening">Opening</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-1" aria-label="Slides in this part: Opening"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-1"><li><a href="#karte-semester" data-rd="karte-semester"><span class="rd-num">2</span><span class="rd-text">Where we stand</span></a></li><li><a href="#these-core-conflict" data-rd="these-core-conflict"><span class="rd-num">3</span><span class="rd-text">Between persuading and manipulating runs a line that has carried €120-million fines since December 2025 – and that nobody can draw sharply.</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#two-screens">Two screens</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-2" aria-label="Slides in this part: Two screens"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-2"><li><a href="#vergleich-two-screens" data-rd="vergleich-two-screens"><span class="rd-num">4</span><span class="rd-text">Two screens</span></a></li><li><a href="#frage-manipulative" data-rd="frage-manipulative"><span class="rd-num">5</span><span class="rd-text">Manipulative?</span></a></li><li><a href="#kern-four-criteria" data-rd="kern-four-criteria"><span class="rd-num">6</span><span class="rd-text">Why we disagree</span></a></li><li><a href="#these-judges" data-rd="these-judges"><span class="rd-num">7</span><span class="rd-text">No single criterion decides, so someone has to weigh all four: you in the next twenty minutes, the Commission since December 2025.</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#taxonomy">The taxonomy</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-3" aria-label="Slides in this part: The taxonomy"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-3"><li><a href="#kern-brignull-gray" data-rd="kern-brignull-gray"><span class="rd-num">8</span><span class="rd-text">The vocabulary, two sources</span></a></li><li><a href="#fig-ontology-levels" data-rd="fig-ontology-levels"><span class="rd-num">9</span><span class="rd-text">The ontology&#39;s gift</span></a></li><li><a href="#these-name-then-judge" data-rd="these-name-then-judge"><span class="rd-num">10</span><span class="rd-text">Name it (taxonomy), then judge it (your line) – two different acts.</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#drawing">Drawing the line</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-4" aria-label="Slides in this part: Drawing the line"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-4"><li><a href="#challenge-draw-your-line" data-rd="challenge-draw-your-line"><span class="rd-num">11</span><span class="rd-text">Draw your line</span></a></li><li><a href="#six-cases" data-rd="six-cases"><span class="rd-num">12</span><span class="rd-text">The six cases</span></a></li><li><a href="#arbeit-draw-your-line" data-rd="arbeit-draw-your-line"><span class="rd-num">13</span><span class="rd-text">Drawing lines – 20:00</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#resolution">Resolution</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-5" aria-label="Slides in this part: Resolution"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-5"><li><a href="#wand-lines-overlaid" data-rd="wand-lines-overlaid"><span class="rd-num">14</span><span class="rd-text">The lines, overlaid</span></a></li><li><a href="#wand-criteria-compared" data-rd="wand-criteria-compared"><span class="rd-num">15</span><span class="rd-text">What the disagreement is made of</span></a></li><li><a href="#these-middle-easy" data-rd="these-middle-easy"><span class="rd-num">16</span><span class="rd-text">The honest scarcity note and the hidden reject option sort themselves; you are paid for the cases where your group&#39;s marks lay apart.</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#law-line">The law's line</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-6" aria-label="Slides in this part: The law's line"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-6"><li><a href="#these-temptation-zones" data-rd="these-temptation-zones"><span class="rd-num">17</span><span class="rd-text">The no-overtaking sign stands on the bend where overtaking is tempting and dangerous, and that is where Europe put its four layers of law.</span></a></li><li><a href="#wand-article25-vote" data-rd="wand-article25-vote"><span class="rd-num">18</span><span class="rd-text">Article 25, read in the room</span></a></li><li><a href="#wand-article25-resolved" data-rd="wand-article25-resolved"><span class="rd-num">19</span><span class="rd-text">Article 25, resolved</span></a></li><li><a href="#fig-legal-map" data-rd="fig-legal-map"><span class="rd-num">20</span><span class="rd-text">The legal map, 2026</span></a></li><li><a href="#these-construction-site" data-rd="these-construction-site"><span class="rd-num">21</span><span class="rd-text">Article 25 has been in force since 17.02.2024, the Digital Fairness Act is still a draft, and enforcement does not wait for the draft.</span></a></li><li><a href="#stat-x-fine" data-rd="stat-x-fine"><span class="rd-num">22</span><span class="rd-text">€120 million</span></a></li><li><a href="#case-amazon-iliad" data-rd="case-amazon-iliad"><span class="rd-num">23</span><span class="rd-text">Case 2 · Amazon – the Iliad Flow</span></a></li><li><a href="#case-shein-pressure" data-rd="case-shein-pressure"><span class="rd-num">24</span><span class="rd-text">Case 3 · SHEIN – the pressure kit</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#filing">Filing the cases</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-7" aria-label="Slides in this part: Filing the cases"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-7"><li><a href="#challenge-file-the-case" data-rd="challenge-file-the-case"><span class="rd-num">25</span><span class="rd-text">File the case</span></a></li><li><a href="#arbeit-file-the-case" data-rd="arbeit-file-the-case"><span class="rd-num">26</span><span class="rd-text">Filing – 15:00</span></a></li><li><a href="#kern-trust-debt" data-rd="kern-trust-debt"><span class="rd-num">27</span><span class="rd-text">The pattern across the cases</span></a></li><li><a href="#vergleich-two-zones" data-rd="vergleich-two-zones"><span class="rd-num">28</span><span class="rd-text">Where ethics and law diverge</span></a></li><li><a href="#these-gap-careers" data-rd="these-gap-careers"><span class="rd-num">29</span><span class="rd-text">In the gap between your line and Article 25, a conversion target will ask you to ship the countdown anyway.</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#closing">Closing</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-8" aria-label="Slides in this part: Closing"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-8"><li><a href="#challenge-exercise-9" data-rd="challenge-exercise-9"><span class="rd-num">30</span><span class="rd-text">Next exercise: U5 – Offline states and sync conflicts · Dark patterns: naming and judging</span></a></li><li><a href="#sicherung-naming-judging" data-rd="sicherung-naming-judging"><span class="rd-num">31</span><span class="rd-text">Naming, judging, filing</span></a></li><li><a href="#frage-honest-limit" data-rd="frage-honest-limit"><span class="rd-num">32</span><span class="rd-text">And the hard case?</span></a></li><li><a href="#hearing-roles" data-rd="hearing-roles"><span class="rd-num">33</span><span class="rd-text">Where this returns: the Brussels hearing</span></a></li><li><a href="#challenge-bridge-role-reading" data-rd="challenge-bridge-role-reading"><span class="rd-num">34</span><span class="rd-text">Until the hearing: read your role&#39;s source</span></a></li><li><a href="#danke" data-rd="danke"><span class="rd-num">35</span><span class="rd-text">Thank you</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#appendix">Appendix</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-9" aria-label="Slides in this part: Appendix"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-9"><li><a href="#fallback-part-a" data-rd="fallback-part-a"><span class="rd-num">36</span><span class="rd-text">Fallbacks</span></a></li><li><a href="#reserve-seventh-case" data-rd="reserve-seventh-case"><span class="rd-num">37</span><span class="rd-text">Reserve: the seventh case</span></a></li><li><a href="#fig-seventh-case-candidates" data-rd="fig-seventh-case-candidates"><span class="rd-num">38</span><span class="rd-text">Reserve: two candidates for the seventh case, 2023</span></a></li><li><a href="#reserve-hall-of-shame" data-rd="reserve-hall-of-shame"><span class="rd-num">39</span><span class="rd-text">Reserve: the Hall of Shame</span></a></li><li><a href="#reserve-oecd-definition" data-rd="reserve-oecd-definition"><span class="rd-num">40</span><span class="rd-text">Reserve: the OECD definition</span></a></li><li><a href="#reserve-dfa-timeline" data-rd="reserve-dfa-timeline"><span class="rd-num">41</span><span class="rd-text">Reserve: the DFA timeline</span></a></li><li><a href="#reserve-edpb-guidelines" data-rd="reserve-edpb-guidelines"><span class="rd-num">42</span><span class="rd-text">Reserve: the EDPB guidelines</span></a></li><li><a href="#reserve-role-cards" data-rd="reserve-role-cards"><span class="rd-num">43</span><span class="rd-text">Reserve: role cards preview</span></a></li><li><a href="#weiterdenken" data-rd="weiterdenken"><span class="rd-num">44</span><span class="rd-text">To think further</span></a></li><li><a href="#sparring-block" data-rd="sparring-block"><span class="rd-num">45</span><span class="rd-text">Sparring partner block</span></a></li><li><a href="#lit-sources" data-rd="lit-sources"><span class="rd-num">46</span><span class="rd-text">Sources</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#two-screens">Two screens</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-2" aria-label="Slides in this part: Two screens"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-2"><li><a href="#vergleich-two-screens" data-rd="vergleich-two-screens"><span class="rd-num">4</span><span class="rd-text">Two screens: countdown and scarcity</span></a></li><li><a href="#frage-manipulative" data-rd="frage-manipulative"><span class="rd-num">5</span><span class="rd-text">Manipulative?</span></a></li><li><a href="#cards-four-criteria" data-rd="cards-four-criteria"><span class="rd-num">6</span><span class="rd-text">Criteria: why we disagree</span></a></li><li><a href="#these-judges" data-rd="these-judges"><span class="rd-num">7</span><span class="rd-text">No single criterion decides, so someone has to weigh all four: you in the next twenty minutes, the Commission since December 2025.</span></a></li><li><a href="#lernziele-t10a" data-rd="lernziele-t10a"><span class="rd-num">8</span><span class="rd-text">Topic 10 · Learning objectives</span></a></li><li><a href="#leitfragen-t10a" data-rd="leitfragen-t10a"><span class="rd-num">9</span><span class="rd-text">Three questions for today</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#taxonomy">The taxonomy</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-3" aria-label="Slides in this part: The taxonomy"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-3"><li><a href="#kern-brignull-gray" data-rd="kern-brignull-gray"><span class="rd-num">10</span><span class="rd-text">Vocabulary: two sources</span></a></li><li><a href="#screenshot-patterns-sneaking" data-rd="screenshot-patterns-sneaking"><span class="rd-num">11</span><span class="rd-text">Patterns: sneaking</span></a></li><li><a href="#screenshot-patterns-obstruction" data-rd="screenshot-patterns-obstruction"><span class="rd-num">12</span><span class="rd-text">Patterns: obstruction</span></a></li><li><a href="#screenshot-patterns-interface-interference" data-rd="screenshot-patterns-interface-interference"><span class="rd-num">13</span><span class="rd-text">Patterns: interface interference</span></a></li><li><a href="#screenshot-patterns-forced-action" data-rd="screenshot-patterns-forced-action"><span class="rd-num">14</span><span class="rd-text">Patterns: forced action</span></a></li><li><a href="#screenshot-patterns-social-engineering" data-rd="screenshot-patterns-social-engineering"><span class="rd-num">15</span><span class="rd-text">Patterns: social engineering</span></a></li><li><a href="#screenshot-patterns-addictive-design" data-rd="screenshot-patterns-addictive-design"><span class="rd-num">16</span><span class="rd-text">Patterns: addictive design, not yet placed</span></a></li><li><a href="#fig-ontology-levels" data-rd="fig-ontology-levels"><span class="rd-num">17</span><span class="rd-text">Ontology: three levels, one countdown</span></a></li><li><a href="#tabelle-countdown-levels" data-rd="tabelle-countdown-levels"><span class="rd-num">18</span><span class="rd-text">Countdown: one widget, two strategies</span></a></li><li><a href="#these-name-then-judge" data-rd="these-name-then-judge"><span class="rd-num">19</span><span class="rd-text">Name it (taxonomy), then judge it (your line): two different acts.</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#drawing">Drawing the line</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-4" aria-label="Slides in this part: Drawing the line"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-4"><li><a href="#six-cases" data-rd="six-cases"><span class="rd-num">20</span><span class="rd-text">Six cases: from nudge to dark pattern</span></a></li><li><a href="#kern-case-honest-scarcity" data-rd="kern-case-honest-scarcity"><span class="rd-num">21</span><span class="rd-text">Case 1: honest scarcity</span></a></li><li><a href="#kern-case-fake-countdown" data-rd="kern-case-fake-countdown"><span class="rd-num">22</span><span class="rd-text">Case 2: artificial countdown</span></a></li><li><a href="#kern-case-confirmshaming" data-rd="kern-case-confirmshaming"><span class="rd-num">23</span><span class="rd-text">Case 3: confirmshaming wording</span></a></li><li><a href="#kern-case-preticked-addon" data-rd="kern-case-preticked-addon"><span class="rd-num">24</span><span class="rd-text">Case 4: pre-ticked add-on</span></a></li><li><a href="#kern-case-learning-push" data-rd="kern-case-learning-push"><span class="rd-num">25</span><span class="rd-text">Case 5: the learning app&#39;s push</span></a></li><li><a href="#kern-case-cookie-banner" data-rd="kern-case-cookie-banner"><span class="rd-num">26</span><span class="rd-text">Case 6: cookie banner with a hidden reject option</span></a></li><li><a href="#challenge-draw-your-line" data-rd="challenge-draw-your-line"><span class="rd-num">27</span><span class="rd-text">Draw your line</span></a></li><li><a href="#arbeit-draw-your-line" data-rd="arbeit-draw-your-line"><span class="rd-num">28</span><span class="rd-text">Drawing lines: 20 minutes</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#resolution">Resolution</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-5" aria-label="Slides in this part: Resolution"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-5"><li><a href="#wand-lines-overlaid" data-rd="wand-lines-overlaid"><span class="rd-num">29</span><span class="rd-text">Group lines: overlaid</span></a></li><li><a href="#wand-criteria-compared" data-rd="wand-criteria-compared"><span class="rd-num">30</span><span class="rd-text">Group lines: what the disagreement is made of</span></a></li><li><a href="#these-middle-easy" data-rd="these-middle-easy"><span class="rd-num">31</span><span class="rd-text">The honest scarcity note and the hidden reject option are the clear ends; the blur lies in the spectrum between them.</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#law-line">The law's line</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-6" aria-label="Slides in this part: The law's line"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-6"><li><a href="#these-temptation-zones" data-rd="these-temptation-zones"><span class="rd-num">32</span><span class="rd-text">The no-overtaking sign stands on the bend where overtaking is tempting and dangerous, and that is where Europe put its four layers of law.</span></a></li><li><a href="#wand-article25-vote" data-rd="wand-article25-vote"><span class="rd-num">33</span><span class="rd-text">Article 25: read in the room</span></a></li><li><a href="#wortlaut-article25-1" data-rd="wortlaut-article25-1"><span class="rd-num">34</span><span class="rd-text">Article 25: the wording (1/2)</span></a></li><li><a href="#wortlaut-article25-2" data-rd="wortlaut-article25-2"><span class="rd-num">35</span><span class="rd-text">Article 25: the wording (2/2)</span></a></li><li><a href="#wand-article25-resolved" data-rd="wand-article25-resolved"><span class="rd-num">36</span><span class="rd-text">Article 25: resolved</span></a></li><li><a href="#fig-legal-map" data-rd="fig-legal-map"><span class="rd-num">37</span><span class="rd-text">Legal map: December 2026</span></a></li><li><a href="#these-construction-site" data-rd="these-construction-site"><span class="rd-num">38</span><span class="rd-text">Article 25 has been in force since 17.02.2024, the Digital Fairness Act has been a proposal since 11.11.2026, and enforcement does not wait for it.</span></a></li><li><a href="#stat-x-fine" data-rd="stat-x-fine"><span class="rd-num">39</span><span class="rd-text">€120 million</span></a></li><li><a href="#bild-ganz-x-blue-checkmark" data-rd="bild-ganz-x-blue-checkmark"><span class="rd-num">40</span><span class="rd-text">X: the checkmark you could buy</span></a></li><li><a href="#case-amazon-iliad" data-rd="case-amazon-iliad"><span class="rd-num">41</span><span class="rd-text">Case 2: Amazon and the Iliad Flow</span></a></li><li><a href="#case-shein-pressure" data-rd="case-shein-pressure"><span class="rd-num">42</span><span class="rd-text">Case 3: SHEIN and the pressure kit</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#filing">Filing the cases</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-7" aria-label="Slides in this part: Filing the cases"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-7"><li><a href="#challenge-file-the-case" data-rd="challenge-file-the-case"><span class="rd-num">43</span><span class="rd-text">File the case</span></a></li><li><a href="#arbeit-file-the-case" data-rd="arbeit-file-the-case"><span class="rd-num">44</span><span class="rd-text">Filing: 15 minutes</span></a></li><li><a href="#tabelle-trust-debt" data-rd="tabelle-trust-debt"><span class="rd-num">45</span><span class="rd-text">Three cases: the common pattern</span></a></li><li><a href="#vergleich-two-zones" data-rd="vergleich-two-zones"><span class="rd-num">46</span><span class="rd-text">Ethics and law: where they diverge</span></a></li><li><a href="#these-gap-careers" data-rd="these-gap-careers"><span class="rd-num">47</span><span class="rd-text">A conversion target will push you to use countdowns anyway, to hit the numbers.</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#closing">Closing</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-8" aria-label="Slides in this part: Closing"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-8"><li><a href="#leitfragen-antwort-t10a" data-rd="leitfragen-antwort-t10a"><span class="rd-num">48</span><span class="rd-text">The three questions for today, answered</span></a></li><li><a href="#challenge-exercise-9" data-rd="challenge-exercise-9"><span class="rd-num">49</span><span class="rd-text">Next exercise: U5, offline states and sync conflicts · dark patterns, naming and judging</span></a></li><li><a href="#sicherung-naming-judging" data-rd="sicherung-naming-judging"><span class="rd-num">50</span><span class="rd-text">Naming, judging, filing</span></a></li><li><a href="#frage-honest-limit" data-rd="frage-honest-limit"><span class="rd-num">51</span><span class="rd-text">And the hard case?</span></a></li><li><a href="#hearing-roles" data-rd="hearing-roles"><span class="rd-num">52</span><span class="rd-text">Where this returns: the Brussels hearing</span></a></li><li><a href="#challenge-bridge-role-reading" data-rd="challenge-bridge-role-reading"><span class="rd-num">53</span><span class="rd-text">Until the hearing: read your role&#39;s source</span></a></li><li><a href="#danke" data-rd="danke"><span class="rd-num">54</span><span class="rd-text">Thank you</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#appendix">Appendix</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-9" aria-label="Slides in this part: Appendix"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-9"><li><a href="#fallback-part-a" data-rd="fallback-part-a"><span class="rd-num">55</span><span class="rd-text">Fallbacks: from the session script</span></a></li><li><a href="#reserve-seventh-case" data-rd="reserve-seventh-case"><span class="rd-num">56</span><span class="rd-text">Reserve: the seventh case</span></a></li><li><a href="#fig-seventh-case-candidates" data-rd="fig-seventh-case-candidates"><span class="rd-num">57</span><span class="rd-text">Reserve: two candidates for the seventh case, 2023</span></a></li><li><a href="#reserve-hall-of-shame" data-rd="reserve-hall-of-shame"><span class="rd-num">58</span><span class="rd-text">Reserve: the Hall of Shame</span></a></li><li><a href="#reserve-oecd-definition" data-rd="reserve-oecd-definition"><span class="rd-num">59</span><span class="rd-text">Reserve: the OECD definition</span></a></li><li><a href="#reserve-dfa-timeline" data-rd="reserve-dfa-timeline"><span class="rd-num">60</span><span class="rd-text">Reserve: the DFA timeline</span></a></li><li><a href="#reserve-edpb-guidelines" data-rd="reserve-edpb-guidelines"><span class="rd-num">61</span><span class="rd-text">Reserve: the EDPB guidelines</span></a></li><li><a href="#reserve-role-cards" data-rd="reserve-role-cards"><span class="rd-num">62</span><span class="rd-text">Reserve: role cards preview</span></a></li><li><a href="#weiterdenken" data-rd="weiterdenken"><span class="rd-num">63</span><span class="rd-text">To think further</span></a></li><li><a href="#sparring-block" data-rd="sparring-block"><span class="rd-num">64</span><span class="rd-text">Sparring partner block</span></a></li><li><a href="#lit-sources" data-rd="lit-sources"><span class="rd-num">65</span><span class="rd-text">Sources</span></a></li></ol></li>
   </ol>
   <div class="rd-view"><div class="rd-view-row"><span class="rd-view-label" aria-hidden="true">Page</span><div class="rd-seg" role="group" aria-label="Page"><button type="button" data-set-scheme="auto" aria-pressed="false">Auto</button><button type="button" data-set-scheme="light" aria-pressed="false">Light</button><button type="button" data-set-scheme="dark" aria-pressed="false">Dark</button></div></div><div class="rd-view-row"><span class="rd-view-label" aria-hidden="true">Text</span><div class="rd-seg" role="group" aria-label="Text"><button type="button" data-set-face="serif" aria-pressed="false">Serif</button><button type="button" data-set-face="sans" aria-pressed="false">Sans</button></div></div></div>
   <div class="rd-foot" data-reader-slot="tools"></div>
@@ -1755,11 +1769,16 @@ strong { color: var(--ink); }
 <article class="chunk chunk-title" data-cover="classic" data-chunk-num="1" id="title">
   
   <span class="chunk-num" aria-hidden="true"><i>1</i></span>
-  <div class="thi-etappe">Topic 10 · Dark patterns: naming and judging</div><h1 class="title-main">Dark patterns: naming and judging</h1>
+  <div class="thi-etappe">Topic 10</div><h1 class="title-main">Dark patterns: naming and judging</h1>
     
     
     <p class="title-presenter">Prof. Dr. Simon Nestler</p>
-    <div class="title-info"><p>Topic 10 of 13 · Lecture · Winter term 2026/27</p></div>
+    <div class="script-only">
+
+
+<p>Today the AI has two roles. While you draw your line between persuading and manipulating, and while you read Article 25, it is excluded. Drawing that line is a value judgment: you make it yourself and you defend it. A model would have an opinion, and hearing it before you have your own would train the wrong skill.</p>
+<p>While you file the enforcement cases and prepare your role reading, it is a tool, with a warning attached. A model may look up legal texts, but it hallucinates legal states of affairs with particular confidence, including invented article numbers and fine amounts. Every citation it gives you is checked against the original.</p>
+</div>
   
 </article>
 </section>
@@ -1791,7 +1810,7 @@ strong { color: var(--ink); }
   <h2 class="chunk-heading">Where we stand</h2>
   <p><figure class="figure-img" data-fig-id="semester-map"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 851" aria-labelledby="t d" id="psiINT-fig-1-root" role="img">
   <title id="psiINT-fig-1-t">The semester at a glance: 13 topics, one 90-minute lecture each, two anchors, five exercise double sessions U1 to U5, graded parts A to C and the seminar paper, week 14 as illness makeup date</title>
-  <desc id="psiINT-fig-1-d">Highlighted (yellow frame, tag TODAY): field 9. Thirteen numbered topic cells in three rows, read left to right: 1 Claims and their sources; 2 Patterns as a language; 3 Severity, formula and rubric; 4 The fidelity decision; 5 Building with the machine; 6 Anchor I, the audit lab; 7 Friction by design; 8 Notifications, designing against the filter; 9 Offline states and sync conflicts, droppable first; 10 Dark patterns, naming and judging; 11 Anchor II, the Brussels hearing; 12 Defending your design, droppable second; 13 Apps and the agent thesis. Topics 6 and 11 are dark anchors. Blue tags below the rows mark the exercise double sessions, each merging two topics: U1 topics 1 and 2, U2 3 and 4, U3 5 and 6, U4 7 and 8, U5 9 and 10. A dashed cell marks week 14, the illness makeup date for the final presentation. Yellow tags mark the milestones: exposé in week 5, interim state in week 10, final presentation (Parts A to C, staged from October to January).</desc>
+  <desc id="psiINT-fig-1-d">Highlighted (yellow frame, tag TODAY): field 9. Thirteen numbered topic cells in three rows, read left to right: 1 Claims and their sources; 2 Patterns as a language; 3 Severity, formula and rubric; 4 The fidelity decision; 5 Building with the machine; 6 The audit lab; 7 Friction by design; 8 Notifications, designing against the filter; 9 Offline states and sync conflicts, droppable first; 10 Dark patterns, naming and judging; 11 Anchor II, the Brussels hearing; 12 Defending your design, droppable second; 13 Apps and the agent thesis. Topics 6 and 11 are dark anchors. Blue tags below the rows mark the exercise double sessions, each merging two topics: U1 topics 1 and 2, U2 3 and 4, U3 5 and 6, U4 7 and 8, U5 9 and 10. A dashed cell marks week 14, the illness makeup date for the final presentation. Yellow tags mark the milestones: exposé in week 5, interim state in week 10, final presentation (Parts A to C, staged from October to January).</desc>
   <style>@scope (svg#psiINT-fig-1-root) {
 text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill: #031121; }
     .num { font-size: 24px; font-weight: 700; }
@@ -1829,8 +1848,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <text class="tt" x="812" y="182">the machine</text>
   <rect x="980" y="95" width="176" height="125" rx="10" fill="#1a2f6e"/>
   <text class="numw" x="1000" y="129">6</text>
-  <text class="ttw" x="1000" y="159">Anchor I:</text>
-  <text class="ttw" x="1000" y="182">the audit lab</text>
+  <text class="ttw" x="1000" y="159">The audit lab</text>
   <rect x="40" y="330" width="176" height="125" rx="10" fill="#e2eefc"/>
   <text class="num" x="60" y="364">7</text>
   <text class="tt" x="60" y="394">Friction</text>
@@ -1903,8 +1921,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>Week 10 of 14 · Topic 10 of 13 – last station of the resistance stretch: manipulation. Learning objective 9, Bloom 4 to 5. Today: two screens and a split vote · the vocabulary (Brignull, Gray) · drawing your line on six cases · Article 25 and the legal map 2026 · filing three enforcement cases. AI role changes once: excluded for your line, tool for the legal lookups. Part B, with the results of Exercises U2 and U3, is behind you. For the final presentation, Part C, the whole exercise track U1 to U5 counts, and all five sheets go into the seminar paper. Exercise U5 follows this session and combines Topics 9 and 10. Then the stretch runs into Anchor II (Topic 11), where friction, attention and this line collide in one case.</p>
-<p>What you should already know. Brignull&#39;s <em>deceptive patterns</em> vocabulary in outline (confirmshaming, roach motel, sneaking, forced action – deceptive.design carries the full typology, free). What the <em>DSA</em> is (platform regulation, in force), what the <em>UCPD</em> is (unfair commercial practices, economy-wide), that the <em>GDPR</em> governs consent and the EDPB has deceptive-design guidelines, and that the <em>Data Act</em> (applicable since 12.09.2025) bans dark patterns in data-access interfaces. The reading: Gray, Santos, Bielova, Mildner, <em>An Ontology of Dark Patterns Knowledge</em> (CHI 2024). Its three-level structure (high-level strategy, meso-level pattern, low-level implementation) is the session&#39;s sorting tool and is assumed read.</p>
+<p>Topic 10 of 13, week 10 of 14. Dark patterns close the resistance stretch: after friction in Topic 7 and the attention filter in Topic 8, the force working against your project is now the temptation to manipulate. Everything in this topic works towards LO 9, at Bloom levels 4 to 5. The session starts with two screens and a vote that splits, introduces the vocabulary of Brignull and of Gray and colleagues, lets you draw your own line on six cases, reads Article 25 of the DSA and the legal map of 2026, and ends with three enforcement cases that you file yourself.</p>
+<p>Part B, on the results of Exercises U2 and U3, is behind you. Part C, the final presentation (upload Friday, 18 December), draws on the whole exercise track U1 to U5, and all five sheets go into your seminar paper. Exercise U5 follows this topic and combines Topics 9 and 10. After that comes Anchor II in Topic 11, the Brussels hearing, where attention, friction and today&#39;s line meet in one case.</p>
+<h3>What you should already know</h3>
+<p>Brignull&#39;s vocabulary of <em>deceptive patterns</em> in outline: confirmshaming, hard to cancel (his 2010 roach motel), sneaking, forced action. The session goes through all 18 types of deceptive.design. You should also know what four legal acts are for. The <em>DSA</em> regulates online platforms and is in force. The <em>UCPD</em> covers unfair commercial practices across the whole economy. The <em>GDPR</em> governs consent, and the EDPB has published guidelines on deceptive design. The <em>Data Act</em>, applicable since 12.09.2025, bans dark patterns in interfaces for data access.</p>
+<p>The reading is Gray, Santos, Bielova and Mildner, <em>An Ontology of Dark Patterns Knowledge</em> (CHI 2024). Its three levels, high-level strategy, meso-level pattern and low-level implementation, are the sorting tool of the session. The session assumes you have read them.</p>
 </div>
   
   
@@ -1920,7 +1941,9 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <div class="script-only">
 
 
-<p>Both halves are load-bearing. The line is genuinely unsharp: four plausible criteria (intent, harm, asymmetry, deception) each fail on real cases, and groups that agree on verdicts still disagree on reasons. And the line carries fines. Since the European Commission&#39;s December 2025 decision against X, the first DSA fine ever at €120 million, with the paid blue checkmark filed as <em>deceptive design</em>, interface decisions are legal exposure – contested in court since February 2026, but on the record. A discipline whose artifacts can constitute the offense needs two skills, and this topic drills them separately: naming, which is taxonomy and can be graded, and judging, which is your line, defensible and openly left out of the grade.</p>
+<p>The sentence has two halves, and both hold. The first half is about the line itself. Four plausible criteria compete for it, intent, harm, asymmetry and deception, and each of them fails on real cases. Groups that reach the same verdicts still give different reasons for them.</p>
+<p>The second half is about consequences. On 5 December 2025 the European Commission fined X €120 million, the first fine under the DSA, and one of its findings filed the paid blue checkmark as deceptive design. X has contested the decision in court since February 2026, but the finding is on the record, and interface decisions have become a legal risk.</p>
+<p>If you believe only the first half, you turn cynical: the line is fuzzy, so anything goes. If you believe only the second, you turn naive: the law will tell you where the line runs. A discipline whose artifacts can themselves be the offense needs two separate skills. Naming is taxonomy work and can be graded. Judging is your own line; you defend it, and it stays out of the grade. The first hour works on the fuzziness, the second on the fines, with names, amounts and dates.</p>
 </div>
   
   
@@ -1940,7 +1963,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   <span class="chunk-num" aria-hidden="true"><i>4</i></span>
   
-  <h2 class="chunk-heading">Two screens</h2>
+  <h2 class="chunk-heading">Two screens: countdown and scarcity</h2>
   <p><strong>Screen 1 · the countdown</strong></p>
 <ul>
 <li>&quot;Offer ends in 2:59&quot;</li>
@@ -1953,7 +1976,12 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>and <strong>it is true</strong></li>
 <li><strong>honest inventory</strong>: the number is the stock</li>
 </ul>
+<div class="script-only">
 
+
+<p>The session opens with two screens side by side. The first shows a countdown, &quot;Offer ends in 2:59&quot;. The clock is a prop: it starts again for every visitor, so the urgency is manufactured. The second shows a scarcity note, &quot;Only 2 rooms left&quot;, and the note is true, because the number is the actual stock.</p>
+<p>Look at both before you read on, and decide for each one whether you would call it manipulative.</p>
+</div>
   
   
   
@@ -1968,7 +1996,8 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <div class="script-only">
 
 
-<p><strong>Two screens, one split vote.</strong> An artificial countdown next to a true scarcity indicator, and the show of hands is never unanimous, in any cohort. The session is about exactly that disagreement. Four candidate criteria stand behind the votes – intent, harm, asymmetry, deception – and each fails somewhere. The well-meaning learning app&#39;s &quot;only today!&quot; push breaks the intent criterion: good intent, manipulative mechanics. Harmless-harm cases break the harm criterion, and so on through the six prepared cases.</p>
+<p>Question: Is each of the two screens manipulative?</p>
+<p>In the room everyone voted by show of hands, once per screen. The vote has never been unanimous in any cohort, and the session works with exactly that disagreement. Cast your own two votes before you continue, and note one reason for each. The four criteria that follow show where the disagreement comes from. What the two camps were actually voting on becomes clear with the ontology of Gray and colleagues.</p>
 </div>
   
   
@@ -1976,19 +2005,24 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="kern-four-criteria" data-chunk-num="6">
+<article class="chunk chunk-free width-wide" id="cards-four-criteria" data-chunk-num="6">
   
   <span class="chunk-num" aria-hidden="true"><i>6</i></span>
   
-  <h2 class="chunk-heading">Why we disagree</h2>
+  <h2 class="chunk-heading">Criteria: why we disagree</h2>
   <p><strong>Four candidate criteria, and each one fails on at least one case today.</strong></p>
 <ul>
-<li><strong>Intent</strong>: did someone mean to deceive?</li>
-<li>Does someone lose money, data or time? That is the <strong>harm</strong> criterion</li>
-<li><strong>Asymmetry</strong> asks whether the design exploits a knowledge or power gap</li>
-<li>The fourth, <strong>deception</strong>, asks whether something false is claimed or something true hidden</li>
+<li><strong>Intent</strong> Did someone mean to deceive?</li>
+<li><strong>Harm</strong> Does someone lose money, data or time?</li>
+<li><strong>Asymmetry</strong> Does the design exploit a knowledge or power gap?</li>
+<li><strong>Deception</strong> Is something false claimed, or something true hidden?</li>
 </ul>
+<div class="script-only">
 
+
+<p>Behind the votes stand four candidates for the line, and each sounds reasonable. Intent looks at the designer and asks whether anyone wanted to deceive. Harm looks at the outcome: money, data or time that a person loses. Asymmetry looks at the relationship and asks whether the design exploits what the provider knows or controls and the user does not. Deception looks at the content: a false claim, or a true fact kept out of sight.</p>
+<p>None of the four ranks above the others, and each one fails on at least one of today&#39;s six cases. The learning app in case 5 shows how. It sends an &quot;Only today!&quot; push because it wants you to learn: the intent is good, the mechanics are those of manipulation, and the intent criterion lets the push through. Keep all four in mind. Later in the session you check which of them the law actually names.</p>
+</div>
   
   
   
@@ -2000,7 +2034,67 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <span class="chunk-num" aria-hidden="true"><i>7</i></span>
   <span class="chunk-label">principle</span>
   <h2 class="chunk-heading">No single criterion decides, so someone has to weigh all four: you in the next twenty minutes, the Commission since December 2025.</h2>
+  <div class="script-only">
+
+
+<p>If every criterion fails somewhere, none of them can decide alone, and someone has to weigh all four against each other. In the room that someone was you, in the line-drawing activity a few minutes later. In Brussels the same weighing is done by people at the European Commission who can impose fines, and in December 2025 they did so for the first time. The work is the same kind of work in both places; the consequences differ.</p>
+</div>
   
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="lernziele-t10a" data-chunk-num="8">
+  
+  <span class="chunk-num" aria-hidden="true"><i>8</i></span>
+  
+  <h2 class="chunk-heading">Topic 10 · Learning objectives</h2>
+  <p><strong>After this session you can name a dark pattern, judge it with your own line and anchor it in law, kept apart (LO 9).</strong></p>
+<ul>
+<li>Name a pattern with a <strong>Brignull type</strong> and a level of the Gray et al. ontology</li>
+<li>Draw <strong>your line</strong> between persuading and manipulating, and name the criterion that places it</li>
+<li>File a case with <strong>the norm</strong> that applies and its dated legal state, <em>pending</em> included</li>
+</ul>
+<div class="script-only">
+
+
+<h3>Learning objectives</h3>
+<p>After this topic you can</p>
+<ul>
+<li>name a dark pattern with a Brignull type and place it on one level of the Gray et al. ontology,</li>
+<li>draw your own line between persuading and manipulating and justify it with the criterion that places it,</li>
+<li>file a case under the norm that applies and state its legal status with a date, including <em>pending</em> where a proceeding is still open.</li>
+</ul>
+<p>All three belong to LO 9, and all three keep three acts apart: naming, judging and the legal anchor. They come back at the end of the session, on the assessment slide, together with the questions for the final presentation.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="leitfragen-t10a" data-chunk-num="9">
+  
+  <span class="chunk-num" aria-hidden="true"><i>9</i></span>
+  
+  <h2 class="chunk-heading">Three questions for today</h2>
+  <ol>
+<li>Where does Article 25 of the DSA draw the line between persuading and manipulating?</li>
+<li>Who collects when an interface spends a user&#39;s trust?</li>
+<li>Where do your line and the law&#39;s line fall apart?</li>
+</ol>
+<div class="script-only">
+
+
+<h3>Three questions for today</h3>
+<p>Three questions run through this session. Each is answered where the answer falls, and all three come back, answered, at the end.</p>
+<ol>
+<li>Where does Article 25 of the DSA draw the line between persuading and manipulating?</li>
+<li>Who collects when an interface spends a user&#39;s trust?</li>
+<li>Where do your line and the law&#39;s line fall apart?</li>
+</ol>
+</div>
   
   
   
@@ -2015,23 +2109,25 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-wide" id="kern-brignull-gray" data-chunk-num="8">
+<article class="chunk chunk-free width-wide" id="kern-brignull-gray" data-chunk-num="10">
   
-  <span class="chunk-num" aria-hidden="true"><i>8</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>0</i></span>
   
-  <h2 class="chunk-heading">The vocabulary, two sources</h2>
+  <h2 class="chunk-heading">Vocabulary: two sources</h2>
   <p><strong>Brignull gives the patterns memorable names; Gray et al. sort them into three levels.</strong></p>
 <ul>
-<li><em>Confirmshaming</em> puts <strong>&quot;No thanks, I hate savings&quot;</strong> on the decline button</li>
-<li>The <em>roach motel</em> is easy to enter and <strong>hard to leave</strong></li>
-<li><em>Sneaking</em>, <em>forced action</em> and more: <strong>deceptive.design</strong> carries the full typology, free</li>
-<li>Gray, Santos, Bielova and Mildner (CHI 2024) build a <strong>scientific ontology</strong>: high-level strategy · meso-level pattern · low-level implementation</li>
+<li><em>Confirmshaming</em> words the decline as <strong>&quot;No, thanks. I&#39;d rather pay full price.&quot;</strong> (Oodie, 2023)</li>
+<li><em>Hard to cancel</em> (Brignull 2010: <em>roach motel</em>) is easy to enter and <strong>hard to leave</strong></li>
+<li>deceptive.design lists <strong>18 types</strong> of deceptive patterns; all 18 are sorted here by strategy, each with a documented example</li>
+<li>Gray, Santos, Bielova and Mildner (CHI 2024) build a <strong>scientific ontology</strong>: high-level strategy · meso-level pattern · low-level implementation, with five strategies at the top</li>
 <li>The ontology is the week&#39;s <strong>master reading</strong> and today&#39;s sorting tool</li>
 </ul>
+<p class="thi-quelle">Source: deceptive.design (status 01.12.2026); Brignull (2023), Deceptive Patterns; Gray, Santos, Bielova, Mildner (CHI 2024)</p>
 <div class="script-only">
 
 
-<p><strong>The taxonomy and the ontology.</strong> Brignull&#39;s typology on deceptive.design, also available as his 2023 book <em>Deceptive Patterns</em> (free online), gives the patterns names that stick in a design review. A name alone does not tell you where a disagreement sits. The CHI 2024 ontology arranges the same material in levels, so two people can say whether they disagree about the strategy or only about the widget. The rest of the session assumes you have read it.</p>
+<p>Two sources supply the vocabulary. Harry Brignull&#39;s typology on deceptive.design, which he now runs with Mark Leiser, is the practical one. The site calls its subject <em>deceptive patterns</em>, short for manipulative, deceptive and coercive patterns; it was called &quot;dark patterns&quot; until the domain changed. Its names stick in a design review. Confirmshaming makes the user feel guilty for declining: a discount pop-up by the clothing brand Oodie offered the decline link &quot;No, thanks. I&#39;d rather pay full price.&quot; (20.11.2023, submitted to the site&#39;s Hall of Shame). Hard to cancel lets you in with one click and keeps you there; Brignull called it the roach motel in 2010, and the old name still turns up in papers. The typology is also available as his 2023 book <em>Deceptive Patterns</em>, free online.</p>
+<p>A name does not yet tell you where a disagreement sits. For that you need the ontology by Gray, Santos, Bielova and Mildner (CHI 2024). It arranges the same material on three levels, from the high-level strategy through the meso-level pattern down to the low-level implementation, and it has five strategies at the top: sneaking, obstruction, interface interference, forced action and social engineering. The 18 current types of deceptive.design follow below, sorted by these five strategies, each with one documented example. With the levels, two people can say whether they disagree about the strategy or only about the widget. The ontology is the master reading of the week, and the session uses it to sort every case that follows.</p>
 </div>
   
   
@@ -2039,14 +2135,155 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-figure width-wide" id="fig-ontology-levels" data-chunk-num="9">
+<article class="chunk chunk-free width-wide" id="screenshot-patterns-sneaking" data-chunk-num="11">
   
-  <span class="chunk-num" aria-hidden="true"><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>1</i></span>
   
-  <h2 class="chunk-heading">The ontology&#39;s gift</h2>
-  <p><figure class="figure-img" data-fig-id="ontology-levels"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" aria-labelledby="t d" id="psiINT-fig-2-root" role="img">
-  <title id="psiINT-fig-2-t">Gray et al. (CHI 2024): three ontology levels – two designs share the low level and differ at the strategy level</title>
-  <desc id="psiINT-fig-2-d">Schema of the three-level dark-patterns ontology. Three horizontal bands: high-level strategy, meso-level pattern, low-level implementation. Two design columns share an identical low-level implementation – the same countdown widget – and an identical meso-level urgency pattern, but differ at the strategy level: honest inventory (true stock, persuasion) versus manufactured panic (timer resets per visitor, manipulation). The strategy-level difference is highlighted.</desc>
+  <h2 class="chunk-heading">Patterns: sneaking</h2>
+  <p><p class="bild-link">▣ Image shown in the lecture only: <a href="https://www.deceptive.design/types/">Sneaking: three types, via deceptive.design</a></p></p>
+<ul>
+<li><em>Sneaking</em> hides information until it is too late: a £1 magazine sat <strong>already in the basket</strong> (sportsdirect.com, 2015)</li>
+<li><em>Hidden costs</em> appear just before payment: StubHub shows &quot;$310 each&quot;, the <strong>final price is $401.13</strong></li>
+<li><em>Disguised ads</em> pose as controls: ad banners with a <strong>big &quot;Download&quot; button</strong> on Softpedia&#39;s download pages (undated)</li>
+</ul>
+<p class="thi-quelle">Source: deceptive.design, type pages (Brignull &amp; Leiser; examples user-submitted, not independently verified; retrieved 01.12.2026); strategy after Gray et al. (CHI 2024)</p>
+<div class="script-only">
+
+
+<p>Sneaking, the first strategy of the ontology, hides, disguises or delays information that matters for the decision. On sportsdirect.com in 2015, a magazine for £1 lay in the basket at checkout without anyone having chosen it, and whoever did not want it had to remove it. Hidden costs work with time: StubHub showed a ticket at &quot;$310 each&quot;, and only after name, phone, e-mail and address did the final price of $401.13 appear, 29 % more. A field experiment by Blake et al. (2021, <em>Marketing Science</em>) found that users who were not shown the fees up front spent about 21 % more. Disguised ads look like part of the interface: on Softpedia&#39;s download pages, ad banners carried a large &quot;Download&quot; button that resembled the real one. A dated case of the same type: in October 2023 X introduced an ad format in the For You feed that looked like a post, without an ad label (Mashable, 06.10.2023).</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="screenshot-patterns-obstruction" data-chunk-num="12">
+  
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>2</i></span>
+  
+  <h2 class="chunk-heading">Patterns: obstruction</h2>
+  <p><p class="bild-link">▣ Image shown in the lecture only: <a href="https://www.deceptive.design/types/">Obstruction: four types, via deceptive.design</a></p></p>
+<ul>
+<li><em>Obstruction</em> makes a task harder than needed: in Facebook&#39;s 2018 consent flow, <strong>accepting took one click</strong>, declining an unclear button and a toggle</li>
+<li><em>Hard to cancel</em> (Brignull 2010: <em>roach motel</em>): a New York Times subscription starts in one click and <strong>ends only by phone or chat</strong></li>
+<li><em>Comparison prevention</em> bundles offers so they <strong>cannot be compared</strong>: T-Mobile includes taxes in two plans, not in the third (undated)</li>
+<li><em>Currency Confusion</em> hides the price in a virtual currency: a Fortnite skin costs <strong>1,200 V-Bucks</strong>, about £7.46 if you do the maths</li>
+</ul>
+<p class="thi-quelle">Source: deceptive.design, type pages (Brignull &amp; Leiser; examples user-submitted, not independently verified; retrieved 01.12.2026); Forbrukerrådet, Deceived by Design (27.06.2018); strategy after Gray et al. (CHI 2024)</p>
+<div class="script-only">
+
+
+<p>Obstruction makes a process harder than it needs to be, to keep people from doing something. The Norwegian Consumer Council documented it in Facebook&#39;s consent dialogs of 2018: &quot;Accept and continue&quot; took one click, while declining needed an unclear button and a toggle, and afterwards it was not clear whether it had worked. Hard to cancel is the type that Brignull called the roach motel in 2010. The New York Times offered a subscription at €0.50 a week with &quot;Cancel or pause anytime&quot;, but cancelling was possible only by phone or by chat with a customer care advocate; a test took about eight minutes of chat. The Amazon case later in this session is the same type, with an authority behind it. Comparison prevention bundles prices and features so that offers cannot be compared: in T-Mobile&#39;s plan overview, taxes and fees were included in two plans and not in the third, and the cheapest plan hid behind a link without a price. Currency Confusion puts a virtual currency between you and the price. In Fortnite a skin costs 1,200 V-Bucks, which come only in packs such as 4,500 for £27.99, so the skin costs about £7.46, and you have to work that out yourself. In March 2025 the Commission and the CPC network took action against the game Star Stable Online over unclear information on its in-game currency.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="screenshot-patterns-interface-interference" data-chunk-num="13">
+  
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>3</i></span>
+  
+  <h2 class="chunk-heading">Patterns: interface interference</h2>
+  <p><p class="bild-link">▣ Image shown in the lecture only: <a href="https://www.deceptive.design/types/">Interface interference: three types, via deceptive.design</a></p></p>
+<ul>
+<li><em>Visual interference</em> hides what you expect in the design: in the Tesla app, &quot;upgrades cannot be refunded&quot; is <strong>the lowest-contrast text</strong> on the page (2019)</li>
+<li><em>Preselection</em> ticks the option that serves the provider: &quot;Make this a <strong>monthly recurring donation</strong>&quot; came pre-ticked on the Trump campaign&#39;s donation form (NYT, 03.04.2021)</li>
+<li><em>Trick wording</em> misleads with words: Ryanair&#39;s insurance menu asked for a <strong>country of residence</strong>, and &quot;No travel insurance required&quot; sat between Latvia and Lithuania (2010–2013)</li>
+</ul>
+<p class="thi-quelle">Source: deceptive.design, type pages (Brignull &amp; Leiser; examples user-submitted, not independently verified; retrieved 01.12.2026); New York Times (03.04.2021); strategy after Gray et al. (CHI 2024)</p>
+<div class="script-only">
+
+
+<p>Interface interference favours certain actions through the design and confuses or hides the alternatives. In the Tesla app, from 2019, upgrades such as &quot;Full Self-Driving&quot; for $4,000 could be bought in the app, and the note that upgrades cannot be refunded was the lowest-contrast text on the page. Preselection ticks the option that benefits the provider. On the Trump campaign&#39;s donation form of 2020, the box &quot;Make this a monthly recurring donation&quot; was pre-ticked, and many donors paid repeatedly without meaning to, as the New York Times reported on 3 April 2021. Trick wording uses words that point the wrong way: from 2010 to 2013 Ryanair labelled its travel-insurance menu &quot;Please select a country of residence&quot;, and choosing a country bought the insurance, while &quot;No travel insurance required&quot; was listed among the countries. That case combines trick wording with visual interference.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="screenshot-patterns-forced-action" data-chunk-num="14">
+  
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>4</i></span>
+  
+  <h2 class="chunk-heading">Patterns: forced action</h2>
+  <p><p class="bild-link">▣ Image shown in the lecture only: <a href="https://www.deceptive.design/types/">Forced action: three types, via deceptive.design</a></p></p>
+<ul>
+<li><em>Forced action</em> demands an extra step to get what you want: LinkedIn&#39;s sign-up asked for an e-mail address and <strong>imported the contacts</strong>; &quot;Skip this step&quot; was small (2015)</li>
+<li><em>Nagging</em> repeats a request you already declined: Instagram asked for months to turn on notifications, with <strong>only &quot;OK&quot; or &quot;Not Now&quot;</strong> (2018)</li>
+<li><em>Hidden subscription</em> starts a recurring payment without clear consent: in Figma, giving someone &quot;can edit&quot; <strong>adds a monthly seat</strong> on the inviter&#39;s card, with no note on the cost (undated)</li>
+</ul>
+<p class="thi-quelle">Source: deceptive.design, type pages (Brignull &amp; Leiser; examples user-submitted, not independently verified; retrieved 01.12.2026); Gray et al. (CHI 2018); strategy after Gray et al. (CHI 2024)</p>
+<div class="script-only">
+
+
+<p>Forced action makes an extra or unrelated action the condition for going on. LinkedIn&#39;s sign-up in 2015 contained a step &quot;Get started by adding your email address&quot; that looked harmless and mandatory; in fact it accessed the mailbox and imported all contacts, while &quot;Skip this step&quot; sat small in the corner (Dan Schlosser, <em>LinkedIn Dark Patterns</em>, Medium). Nagging interrupts again and again for something you have already declined. Instagram asked for months in 2018 to turn on notifications, and the options were &quot;OK&quot; or &quot;Not Now&quot;, never &quot;No&quot;; the case is the lead example of Gray et al. (CHI 2018). In the ontology of 2024 nagging is no longer a strategy of its own but a pattern under forced action. Hidden subscription puts people into a recurring payment without saying so: in Figma, giving a person the right &quot;can edit&quot; in the share dialog silently creates a new monthly subscription for that person, paid from the inviter&#39;s card, and the interface says nothing about the cost. The Amazon case later in this session shows the same type with an authority behind it.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="screenshot-patterns-social-engineering" data-chunk-num="15">
+  
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>5</i></span>
+  
+  <h2 class="chunk-heading">Patterns: social engineering</h2>
+  <p><p class="bild-link">▣ Image shown in the lecture only: <a href="https://www.deceptive.design/types/">Social engineering: four types, via deceptive.design</a></p></p>
+<ul>
+<li><em>Confirmshaming</em> makes declining feel shameful: a first-aid shop&#39;s decline link read &quot;no, I prefer <strong>to bleed to death</strong>&quot; (MyMedic, 2018)</li>
+<li><em>Fake urgency</em> invents a deadline: the countdown of the Shopify app Hurrify <strong>simply starts again</strong> at zero (undated)</li>
+<li><em>Fake scarcity</em> invents low stock: the Shopify app Sales &amp; Stock Counter lets shops display <strong>invented stock levels</strong> (undated)</li>
+<li><em>Fake social proof</em> invents popularity: Fashion Nova held back reviews below four stars and <strong>paid $4.2 million</strong> (FTC, 25.01.2022)</li>
+</ul>
+<p class="thi-quelle">Source: deceptive.design, type pages (Brignull &amp; Leiser; examples user-submitted, not independently verified; retrieved 01.12.2026); FTC press release (25.01.2022); strategy after Gray et al. (CHI 2024)</p>
+<div class="script-only">
+
+
+<p>Social engineering is the strategy that is new in the ontology of 2024. It uses individual and social biases and social norms, and it holds the patterns that this session started with. Confirmshaming: the first-aid shop MyMedic asked for push notifications, and the decline link read &quot;no, I prefer to bleed to death&quot;, aimed at people who deal with accidents for a living. Fake urgency: the Shopify app Hurrify showed an animated countdown that claimed the offer would end at zero, while the preset admin setting &quot;Run the campaign allover again&quot; simply restarted it. That is the artificial countdown from the opening, built as a product. Fake scarcity: the Shopify app Sales &amp; Stock Counter lets shop owners display invented low stock and sales figures. Fake social proof: the FTC found that Fashion Nova&#39;s review tool published four- and five-star reviews automatically and held back worse ones from late 2015 to November 2019; Fashion Nova paid $4.2 million (press release of 25.01.2022). The screenshot for this type shows a plugin of the kind that displays purchase pop-ups.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="screenshot-patterns-addictive-design" data-chunk-num="16">
+  
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>6</i></span>
+  
+  <h2 class="chunk-heading">Patterns: addictive design, not yet placed</h2>
+  <p><p class="bild-link">▣ Image shown in the lecture only: <a href="https://www.deceptive.design/types/">Addictive Design: Robinhood scratch-off reward, via deceptive.design</a></p></p>
+<ul>
+<li><em>Addictive Design</em> exploits psychological weak spots such as <strong>variable rewards</strong>, endless scroll, autoplay and streaks</li>
+<li>Robinhood (2018): a &quot;scratch off&quot; reward revealed <strong>a random free share</strong></li>
+<li>The type is newer than the ontology, so its strategy is <strong>not assigned</strong></li>
+<li>European Commission, 06.02.2026: <strong>preliminary finding</strong> that TikTok&#39;s addictive design breaches the DSA, not final</li>
+</ul>
+<p class="thi-quelle">Source: deceptive.design, type pages (Brignull &amp; Leiser; examples user-submitted, not independently verified; retrieved 01.12.2026); European Commission, press release (06.02.2026)</p>
+<div class="script-only">
+
+
+<p>The eighteenth type does not fit the five strategies yet. Addictive Design uses psychological weak spots, such as variable rewards, endless scroll, autoplay and streaks, to encourage compulsive use. Robinhood introduced a &quot;scratch off&quot; reward in 2018 that worked like a lottery ticket and revealed a random free share. The ontology of 2024 does not contain the type, because Brignull added it later. The closest patterns there are attention capture and gamification, both under forced action, but that assignment would be ours, not the authors&#39;. On 6 February 2026 the European Commission preliminarily found that TikTok&#39;s addictive design breaches the DSA, naming endless scroll, autoplay, push notifications and the highly personalised recommender system. The finding is not final, and Topic 11 takes the case up.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-figure width-wide" id="fig-ontology-levels" data-chunk-num="17">
+  
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>7</i></span>
+  
+  <h2 class="chunk-heading">Ontology: three levels, one countdown</h2>
+  <p><figure class="figure-img" data-fig-id="ontology-levels"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 490" aria-labelledby="t d" id="psiINT-fig-2-root" role="img">
+  <title id="psiINT-fig-2-t">Gray et al. (CHI 2024): three ontology levels: two designs share the low level and differ at the strategy level</title>
+  <desc id="psiINT-fig-2-d">Schema of the three-level dark-patterns ontology. Three horizontal bands: high-level strategy, meso-level pattern, low-level implementation. Two design columns share an identical low-level implementation – the same countdown widget, and an identical meso-level urgency pattern, but differ at the strategy level: honest inventory (true stock, persuasion) versus manufactured panic (timer resets per visitor, manipulation). The strategy-level difference is highlighted.</desc>
   <style>@scope (svg#psiINT-fig-2-root) {
 text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill: #031121; }
     .band { font-size: 21px; font-weight: 700; fill: #5a6472; }
@@ -2062,7 +2299,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
     .link { stroke: #5a6472; stroke-width: 2; fill: none; }
     .hint { font-size: 17px; fill: #5a6472; }
 }</style>
-  <rect width="1200" height="560" fill="#ffffff"/>
+  <rect width="1200" height="490" fill="#ffffff"/>
 
   <!-- Band separators -->
   <line class="line" x1="40" y1="180" x2="1160" y2="180"/>
@@ -2093,22 +2330,19 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <!-- Low level: one shared implementation -->
   <rect class="box" x="360" y="355" width="800" height="80"/>
   <text class="boxtext" x="380" y="390">The same countdown widget</text>
-  <text class="boxsub" x="380" y="416">&#8220;Offer ends in 2:59&#8221; &#8211; pixel-identical in both designs</text>
+  <text class="boxsub" x="380" y="416">&#8220;Offer ends in 2:59&#8221;, pixel-identical in both designs</text>
 
   <!-- Links -->
   <path class="link" d="M 540 205 L 540 138"/>
   <path class="link" d="M 965 205 L 965 138"/>
   <path class="link" d="M 760 355 L 760 285"/>
 
-  <text class="same" x="40" y="470">Identical at the low and meso level &#183; different at the strategy level</text>
-  <text class="hint" x="40" y="500">You did not judge differently &#8211; you judged different things: the vote splits along the level you looked at.</text>
-  <text class="hint" x="40" y="530">Levels: Gray, Santos, Bielova, Mildner &#8211; An Ontology of Dark Patterns Knowledge, CHI 2024.</text>
+  <text class="hint" x="40" y="476">Levels: Gray, Santos, Bielova, Mildner, An Ontology of Dark Patterns Knowledge, CHI 2024.</text>
 </svg></figure></p>
-<p><strong>Two designs can share the low level and differ at the strategy level.</strong> The same countdown timer can be honest inventory or manufactured panic.</p>
 <div class="script-only">
 
 
-<p>The three levels resolve the opening vote. Two designs can share the low level, the same countdown widget, and differ at the strategy level: honest inventory on one screen, manufactured panic on the other. The show of hands mixed two questions: some voters judged the widget, others the strategy behind it.</p>
+<p>The ontology of Gray and colleagues stacks three levels. The high-level strategy says why a design does something, the meso-level pattern says what it does, and the low-level implementation says how it is built on the screen. The figure runs one countdown through all three. At the bottom sits a single widget, &quot;Offer ends in 2:59&quot;. Above it sits a single pattern, an urgency or scarcity display. Only at the top do two boxes appear: honest inventory, where the stock is real, and manufactured panic, where the timer resets for every visitor.</p>
 </div>
   
   
@@ -2116,15 +2350,64 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-principle width-wide" id="these-name-then-judge" data-chunk-num="10">
+<article class="chunk chunk-free width-wide" id="tabelle-countdown-levels" data-chunk-num="18">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>8</i></span>
+  
+  <h2 class="chunk-heading">Countdown: one widget, two strategies</h2>
+  <p><strong>Two designs can be identical at the low and meso level and differ only at the strategy level.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Honest countdown</th>
+<th>Manufactured countdown</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Low-level implementation</td>
+<td>&quot;Offer ends in 2:59&quot;</td>
+<td>&quot;Offer ends in 2:59&quot;, the same widget</td>
+</tr>
+<tr>
+<td>Meso-level pattern</td>
+<td>urgency: a time limit on the offer</td>
+<td>urgency: a time limit on the offer</td>
+</tr>
+<tr>
+<td>High-level strategy</td>
+<td>honest inventory: the offer really ends</td>
+<td>manufactured panic: the clock is a prop</td>
+</tr>
+<tr>
+<td>What you can check</td>
+<td>the deadline is the same for every visitor</td>
+<td>the timer restarts for every visitor</td>
+</tr>
+</tbody></table>
+<p class="thi-quelle">Source: levels after Gray, Santos, Bielova, Mildner (CHI 2024)</p>
+<div class="script-only">
+
+
+<p>Work through the countdown one level at a time. On the screen, at the low level, you cannot tell the two designs apart: both show &quot;Offer ends in 2:59&quot;, pixel for pixel. At the meso level they still match, because both put a time limit on the offer and so belong to the same urgency pattern. The difference appears only at the strategy level. The honest design reports a deadline that exists; the manufactured one uses the clock as a prop to create panic. The last row says how you would find out: an honest deadline is the same for every visitor, while the fake one starts again for each new visitor.</p>
+<p>This resolves the opening vote. Some people judged the widget at the low level and found nothing wrong with a timer. Others judged the strategy and called it manipulation. The room did not judge the same thing differently; it judged different things. When you disagree about a case later in the session, first ask on which level each of you is looking.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-principle width-wide" id="these-name-then-judge" data-chunk-num="19">
+  
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>9</i></span>
   <span class="chunk-label">principle</span>
-  <h2 class="chunk-heading">Name it (taxonomy), then judge it (your line) – two different acts.</h2>
+  <h2 class="chunk-heading">Name it (taxonomy), then judge it (your line): two different acts.</h2>
   <div class="script-only">
 
 
-<p>Naming is vocabulary work, and whoever grades it can check it against Brignull and Gray. Judging is where your line comes in, and you justify it. The presentation asks for both, in this order. In the room the first act gets two minutes of its own: in pairs, take two cases from the handout on your table and give each a Brignull name and an ontology level, with no verdict yet. The line-drawing that follows is the second act, and the case filing later in the session needs the first.</p>
+<p>The two acts stay separate all the way to the assessment. Naming is vocabulary work: a Brignull type and a level of the ontology, which anyone grading can check against the sources. Judging brings in your line, and you have to justify it. The final presentation asks for both, in this order.</p>
+<p>In the room the first act got two minutes of its own. In pairs, everyone took the two screens from the opening and gave each a Brignull type and an ontology level, without a verdict. Two pairs called out their result, and it was left unresolved. Try the same at home with two of the six cases that follow. The common slip is easy to spot: whoever says &quot;but that one is harmless&quot; while naming has already judged. The case filing later in the session depends on clean naming, which is why it is practised here first.</p>
 </div>
   
   
@@ -2140,31 +2423,12 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-exercise width-wide" id="challenge-draw-your-line" data-chunk-num="11">
+<article class="chunk chunk-free width-standard" id="six-cases" data-chunk-num="20">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>1</i></span>
-  <span class="chunk-label">exercise</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Draw your line</span> <span class="hd-sub">Activity · 20 minutes</span></h2>
-  <p><strong>Task:</strong> Sort the six prepared cases on one scale from <em>legitimate</em> to <em>prohibited</em>, and mix in whatever borderline cases came in on the Padlet for Topic 10. Mark the exact point where your group draws the line, and name the criterion that placed it there.</p>
-<ul>
-<li><strong>Time:</strong> 20 min</li>
-<li><strong>Form:</strong> teams of three (four only if the numbers do not divide), scale on paper or wall</li>
-<li><strong>Result:</strong> sorted scale + marked line + named criterion</li>
-<li><strong>AI role: excluded.</strong> Drawing the line is a value judgment – today you make it yourself, and defend it.</li>
-</ul>
-
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>0</i></span>
   
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-free width-standard" id="six-cases" data-chunk-num="12">
-  
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>2</i></span>
-  
-  <h2 class="chunk-heading">The six cases</h2>
-  <p><strong>From harmless nudge to clear dark pattern – handout on the tables.</strong></p>
+  <h2 class="chunk-heading">Six cases: from nudge to dark pattern</h2>
+  <p><strong>Six cases run from a harmless nudge to a clear dark pattern.</strong></p>
 <ol>
 <li><strong>Honest scarcity</strong>: &quot;Only 2 rooms left&quot;, and it is true</li>
 <li><strong>Artificial countdown</strong> that restarts for every visitor</li>
@@ -2173,25 +2437,199 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li><strong>&quot;Only today!&quot; push</strong> from a learning app that wants you to learn</li>
 <li><strong>Cookie banner</strong> with a hidden reject option</li>
 </ol>
+<div class="script-only">
 
+
+<p>The six cases run from a harmless nudge to a clear dark pattern. First comes a scarcity note that tells the truth, then a countdown that starts again for each visitor. The third case shames the user for declining, the fourth sneaks an add-on product into checkout with a tick already set. The fifth is a learning app that pushes &quot;Only today!&quot; because it wants you to learn, and the sixth is a cookie banner whose reject option is hard to find.</p>
+<p>The cases are built so that each of the four criteria breaks somewhere. Case 5 is the deliberate trap for intent. Finds from the Padlet go between the six wherever they belong. For Exercise U5 you need a borderline case of your own, and one of these six is allowed.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="arbeit-draw-your-line" data-chunk-num="13">
+<article class="chunk chunk-free width-wide" id="kern-case-honest-scarcity" data-chunk-num="21">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>1</i></span>
   
-  <h2 class="chunk-heading">Drawing lines – 20:00</h2>
-  <p><strong>Sort the cases · mark your line · name the criterion.</strong></p>
+  <h2 class="chunk-heading">Case 1: honest scarcity</h2>
+  <p><strong>A hotel page says &quot;Only 2 rooms left&quot;, and two rooms are left.</strong></p>
 <ul>
-<li>Six cases on <strong>one scale</strong>, from legitimate to prohibited, plus what came in on the Padlet</li>
-<li>Too unanimous too fast? <strong>You skipped a case</strong></li>
-<li><strong>AI role: excluded</strong></li>
+<li>The number on screen <strong>is the stock</strong>: when the rooms are booked, the offer is gone</li>
+<li>Nothing restarts, nothing is hidden, and <strong>the claim can be checked</strong></li>
+<li>Shop plugins such as Sales &amp; Stock Counter can <strong>invent the same note</strong>; on screen the two look alike</li>
 </ul>
+<p class="thi-quelle">Source: course case (Topic 10); plugin: deceptive.design, type page Fake scarcity (retrieved 01.12.2026)</p>
+<div class="script-only">
 
+
+<p>The first case is the opening&#39;s second screen. A hotel booking page says &quot;Only 2 rooms left&quot;, and the statement is true: the number is the actual stock, and once two more people book, nobody gets a room at that price. Nothing on the page restarts, and nothing is kept out of sight. On the screen, though, a true note and an invented one look the same: plugins such as Sales &amp; Stock Counter for Shopify let shop owners display invented low stock. Whoever sees only the screen cannot tell which kind of note it is.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="kern-case-fake-countdown" data-chunk-num="22">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>2</i></span>
+  
+  <h2 class="chunk-heading">Case 2: artificial countdown</h2>
+  <p><strong>A shop shows &quot;Offer ends in 2:59&quot;, and the timer restarts for every visitor.</strong></p>
+<ul>
+<li>The deadline <strong>does not exist</strong>; the clock is a prop</li>
+<li>The Shopify app Hurrify shipped this as a feature: its countdown <strong>starts again</strong> at zero (undated)</li>
+<li>The CPC network named <strong>&quot;false purchase deadlines&quot;</strong> among SHEIN&#39;s practices (26.05.2025)</li>
+</ul>
+<p class="thi-quelle">Source: course case (Topic 10); deceptive.design, type page Fake urgency (retrieved 01.12.2026); European Commission, IP/25/1331 (26.05.2025)</p>
+<div class="script-only">
+
+
+<p>The second case is the opening&#39;s first screen. A shop shows &quot;Offer ends in 2:59&quot;, and every new visitor sees the timer start from the beginning. The offer does not end; the countdown only makes it look as if it did. Such timers are built as products: the Shopify app Hurrify showed an animated countdown whose preset setting restarted the campaign at zero. Authorities have named the practice too. When the CPC network of national consumer authorities and the Commission notified SHEIN in May 2025, their list included &quot;pressure selling&quot; with &quot;false purchase deadlines&quot; (press release IP/25/1331). The SHEIN case comes back in the second half of the session.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="kern-case-confirmshaming" data-chunk-num="23">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>3</i></span>
+  
+  <h2 class="chunk-heading">Case 3: confirmshaming wording</h2>
+  <p><strong>The decline option is worded so that saying no feels foolish.</strong></p>
+<ul>
+<li>The offer is real, and declining is possible; only <strong>the wording</strong> of the &quot;no&quot; carries the pressure</li>
+<li>Amazon&#39;s Prime page offered &quot;No thanks, <strong>I do not want fast, free shipping</strong>&quot; (2018, FTC complaint)</li>
+<li>The 2025 settlement <strong>bans that wording</strong> for Amazon</li>
+</ul>
+<p class="thi-quelle">Source: FTC v. Amazon, amended complaint, 20.09.2023, ¶ 41; FTC press release, 25.09.2025</p>
+<div class="script-only">
+
+
+<p>The third case shames the user for declining. Both options are there, and nothing false is claimed about the offer; the pressure sits only in the words of the &quot;no&quot;. The FTC&#39;s complaint against Amazon documents the pattern on a real checkout. During checkout Amazon showed a page with a prominent button to join Prime and a blue decline link that read &quot;No thanks, I do not want fast, free shipping&quot; (2018) or &quot;No thanks, I do not want fast, FREE delivery&quot; (February 2020) (amended complaint, 20.09.2023, ¶ 41). Amazon neither admits nor denies the allegations. The settlement of 25 September 2025 bans the old wording: Amazon &quot;cannot say &#39;no thanks, I don&#39;t want free shipping&#39;&quot;.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="kern-case-preticked-addon" data-chunk-num="24">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>4</i></span>
+  
+  <h2 class="chunk-heading">Case 4: pre-ticked add-on</h2>
+  <p><strong>At checkout, an extra product is already in the basket, ticked before you arrived.</strong></p>
+<ul>
+<li>Whoever wants <strong>only what they chose</strong> has to notice the tick and remove it</li>
+<li>sportsdirect.com, 2015: a <strong>£1 magazine</strong> lay in the basket at checkout without being chosen</li>
+<li>The same move works for subscriptions: a <strong>pre-ticked monthly donation</strong> on a campaign form (NYT, 03.04.2021)</li>
+</ul>
+<p class="thi-quelle">Source: course case (Topic 10); deceptive.design, type pages Sneaking and Preselection (retrieved 01.12.2026); New York Times (03.04.2021)</p>
+<div class="script-only">
+
+
+<p>The fourth case adds something to the order that the user did not choose. A product is already in the basket, or a box is already ticked, and only someone who reads the checkout closely removes it. On sportsdirect.com in 2015, a magazine for £1 appeared in the basket at checkout. The same move works with money that recurs: on the Trump campaign&#39;s donation form of 2020, the box for a monthly recurring donation came pre-ticked, and many donors paid repeatedly without meaning to (New York Times, 03.04.2021). Topic 7 met the pre-ticked box among the usual suspects of friction.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="kern-case-learning-push" data-chunk-num="25">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>5</i></span>
+  
+  <h2 class="chunk-heading">Case 5: the learning app&#39;s push</h2>
+  <p><strong>A learning app sends &quot;Only today!&quot;, because it wants you to keep learning.</strong></p>
+<ul>
+<li>The goal serves <strong>the user</strong>: practice is what they signed up for</li>
+<li>The mechanics are those of <strong>fake urgency</strong>: a deadline that pushes a decision</li>
+<li>The case is built so that <strong>intent</strong> and mechanics point in different directions</li>
+</ul>
+<p class="thi-quelle">Source: course case (Topic 10)</p>
+<div class="script-only">
+
+
+<p>The fifth case is the deliberate trap. A learning app sends a push notification that says &quot;Only today!&quot;, and the app means well: you signed up to learn, and the push gets you to practise. The intent is good. The mechanics are the same as in the countdown of case 2, a deadline that hurries a decision. A line drawn by intent lets this push through, and a line drawn by mechanics stops it. Topic 8 worked on notifications.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="kern-case-cookie-banner" data-chunk-num="26">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>6</i></span>
+  
+  <h2 class="chunk-heading">Case 6: cookie banner with a hidden reject option</h2>
+  <p><strong>A consent banner shows a large &quot;Accept all&quot; button, and rejecting takes a search.</strong></p>
+<ul>
+<li>Accepting takes <strong>one click</strong>; rejecting sits in a second layer, in small print or behind &quot;Settings&quot;</li>
+<li>Facebook&#39;s consent flow in 2018: accepting one click, declining <strong>an unclear button and a toggle</strong>, with no confirmation that it worked</li>
+<li>The EDPB guidelines on deceptive design patterns sort such designs into <strong>six categories</strong>, from overloading to left in the dark</li>
+</ul>
+<p class="thi-quelle">Source: course case (Topic 10); Forbrukerrådet, Deceived by Design (27.06.2018); EDPB Guidelines 03/2022, version 2.0 (14.02.2023)</p>
+<div class="script-only">
+
+
+<p>The sixth case is the clear end of the scale. A cookie or consent banner offers &quot;Accept all&quot; as the prominent choice, while the reject option sits in a second layer, in small print, or behind a button labelled &quot;Settings&quot;. The Norwegian Consumer Council documented the same structure in Facebook&#39;s consent flow of 2018: accepting took one click, declining needed an unclear button and a toggle, and afterwards it was not clear whether the choice had been saved (<em>Deceived by Design</em>, 27.06.2018). The EDPB&#39;s guidelines on deceptive design patterns in social media interfaces sort such patterns into six categories: overloading, skipping, stirring, obstructing, fickle, and left in the dark.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-exercise width-wide" id="challenge-draw-your-line" data-chunk-num="27">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>7</i></span>
+  <span class="chunk-label">exercise</span>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Draw your line</span> <span class="hd-sub">Activity · 20 minutes</span></h2>
+  <p><strong>Task:</strong> Sort the six cases on one scale from <em>legitimate</em> to <em>prohibited</em>, mark the exact point where your group draws the line with the criterion that placed it there, and add examples of your own from the apps and websites you use to the same scale.</p>
+<ul>
+<li><strong>Time:</strong> 20 min</li>
+<li><strong>Form:</strong> teams of three (four only if the numbers do not divide), scale on paper or wall</li>
+<li><strong>Result:</strong> sorted scale + marked line + named criterion + your own examples, all on the Padlet (column T10)</li>
+<li><strong>AI role: excluded.</strong> Drawing the line is a value judgment: today you make it yourself, and defend it.</li>
+</ul>
+<div class="script-only">
+
+
+<p>The task has two steps. First, sort the six cases on one scale from legitimate to prohibited, mark the point where your group draws the line, and name the criterion that put it there. Second, look for examples of your own: open the apps and websites you use, find patterns that remind you of one of the six cases, and place them on the same scale. In the room you had 20 minutes in teams of three, four only if the numbers did not divide. Each group posted a photo of its scale and screenshots of its own examples on the Padlet, column &quot;T10&quot; (<a href="https://padlet.com/padlets/s023p1nb3no9c3pgbs2s" target="_blank" rel="noopener noreferrer">https://padlet.com/padlets/s023p1nb3no9c3pgbs2s</a><button type="button" class="link-code" data-link-code="https://padlet.com/padlets/s023p1nb3no9c3pgbs2s" aria-label="Show this address large, with a code to scan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1 1h5.4v5.4H1V1zm1.3 1.3v2.8h2.8V2.3H2.3zM9.6 1H15v5.4H9.6V1zm1.3 1.3v2.8h2.8V2.3h-2.8zM1 9.6h5.4V15H1V9.6zm1.3 1.3v2.8h2.8v-2.8H2.3z"/><path d="M8 1h1.2v3.1H8V1zm0 4.3h1.2v2.4h2.3v1.2H8V5.3zm5.5 2.4H15v1.2h-1.5V7.7zM8 10.1h1.2v1.4H8v-1.4zm2.4 0H15v1.2h-1.9v1.4H15V15h-1.2v-2.1h-2.2v-1.4h-1.2v-1.4zM8 12.6h1.2V15H8v-2.4z"/></svg></button>), next to the borderline cases that had come in before the session. AI was excluded, because the line is a value judgment that you make and defend yourself.</p>
+<p>The criterion matters more than the position of the mark. A good result shows which case sits just on the permitted side, which sits just beyond, and which of the four criteria separates them. Your own examples test the line: an app you use every day is harder to judge than a constructed case. The most common mistake is agreeing too fast: a group that is unanimous after five minutes has skipped a case. To catch up alone, draw the scale on paper, place the six cases and one example of your own, write the criterion next to your mark, and post it on the Padlet.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="arbeit-draw-your-line" data-chunk-num="28">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>8</i></span>
+  
+  <h2 class="chunk-heading">Drawing lines: 20 minutes</h2>
+  <p><strong>For each case: ask four questions, check the level, then place it.</strong></p>
+<ul>
+<li>Who profits, and who loses <strong>money, data or time</strong>? (harm)</li>
+<li>Is the information true, or is something true <strong>kept out of sight</strong>? (deception)</li>
+<li>What does the user not know, is a decision <strong>taken in advance</strong>, and how easy is <strong>the way out</strong>? (asymmetry)</li>
+<li>Did someone <strong>mean</strong> it, and would your verdict change if not? (intent)</li>
+<li>Are you judging <strong>the widget</strong> or <strong>the strategy</strong> behind it? (ontology level)</li>
+<li>Then your <strong>own examples</strong> on the same scale, all on the Padlet (column T10) · AI role: excluded</li>
+</ul>
+<div class="script-only">
+
+
+<p>During the 20 minutes this slide stayed on the wall with a timer. The questions come from the four criteria and from the ontology, and they work on any case, including your own examples. The answers do not add up to a score. They show where your group&#39;s views part, and that is the point where you have to agree on a criterion. A scale with a mark but no named criterion is only half a result, because the criterion is what the groups compare afterwards.</p>
+</div>
   
   
   
@@ -2206,22 +2644,23 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-standard" id="wand-lines-overlaid" data-chunk-num="14">
+<article class="chunk chunk-free width-standard" id="wand-lines-overlaid" data-chunk-num="29">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>9</i></span>
   
-  <h2 class="chunk-heading">The lines, overlaid</h2>
+  <h2 class="chunk-heading">Group lines: overlaid</h2>
   <p><strong>Laid over each other, the group lines do not coincide.</strong></p>
 <ul>
 <li>In every cohort <strong>the marked lines lie apart</strong>, sometimes by whole cases</li>
 <li>That is why <strong>courts exist</strong>: societies draw unsharp lines collectively and revisably</li>
-<li>The <strong>overlay photos</strong> go to Moodle for everyone who was absent</li>
+<li>The <strong>Padlet</strong> with all scales and examples is our shared basis for the decision</li>
 <li>The ontology names precisely <strong>what we are at odds about</strong>: strategy or implementation, harm or asymmetry</li>
 </ul>
 <div class="script-only">
 
 
-<p><strong>The lines, overlaid.</strong> Laid over each other, the group scales do not match; in every cohort the marks sit apart, sometimes by whole cases. Read the gap as the reason courts exist. Societies never find a sharp line between persuasion and manipulation; they draw an unsharp one together and revise it later, and the overlay on the wall is that process at the size of a lecture room.</p>
+<p>When the group scales were laid over each other, the marks did not coincide. They never do, in any cohort, and sometimes they lie whole cases apart. The groups did not fail. A society has no sharp line between persuading and manipulating either, so it draws an unsharp one collectively and revises it later, and that is why courts exist. The overlay on the wall shows the same process on the scale of a lecture room.</p>
+<p>The ontology helps to say precisely where the groups part: on strategy or on implementation, on harm or on asymmetry. The Padlet column for Topic 10 holds every scale and every example the groups found, so the comparison does not depend on what fits on one wall. If you were absent, compare your own scale with the ones there.</p>
 </div>
   
   
@@ -2229,11 +2668,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="wand-criteria-compared" data-chunk-num="15">
+<article class="chunk chunk-free width-standard" id="wand-criteria-compared" data-chunk-num="30">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>5</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>0</i></span>
   
-  <h2 class="chunk-heading">What the disagreement is made of</h2>
+  <h2 class="chunk-heading">Group lines: what the disagreement is made of</h2>
   <p><strong>Groups agree on the cases more than on the criterion.</strong></p>
 <ul>
 <li>Side by side, the named criteria show <strong>same sorting, different reasons</strong></li>
@@ -2243,7 +2682,8 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>Put the named criteria next to each other and a second pattern shows. Groups place many cases on the same side of their line and give different reasons for doing so. You will meet it again at work: the colleague who argues from another criterion reaches your decision on most cases anyway. Where your lines do diverge, the argument is worth having.</p>
+<p>Put the named criteria next to each other, and a second pattern appears. Groups place many cases on the same side of their line and give different reasons for it. Agreement on verdicts tends to come first; agreement on reasons may never come.</p>
+<p>You will meet this again in your own team. A colleague who argues from another criterion reaches your decision on most cases anyway. The argument is worth having where your lines really diverge.</p>
 </div>
   
   
@@ -2251,12 +2691,16 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-principle width-wide" id="these-middle-easy" data-chunk-num="16">
+<article class="chunk chunk-principle width-wide" id="these-middle-easy" data-chunk-num="31">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>6</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>1</i></span>
   <span class="chunk-label">principle</span>
-  <h2 class="chunk-heading">The honest scarcity note and the hidden reject option sort themselves; you are paid for the cases where your group&#39;s marks lay apart.</h2>
-  
+  <h2 class="chunk-heading">The honest scarcity note and the hidden reject option are the clear ends; the blur lies in the spectrum between them.</h2>
+  <div class="script-only">
+
+
+<p>The ends of the scale need no discussion. Every group puts the true scarcity note on the legitimate side and the banner with the hidden reject option on the other. The blur lies between them, at the cases where your group&#39;s mark and the neighbouring group&#39;s mark lay apart, and that is where design work happens. There you have to argue, with a named criterion, and there the law&#39;s own line becomes interesting.</p>
+</div>
   
   
   
@@ -2271,35 +2715,15 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-principle width-wide" id="these-temptation-zones" data-chunk-num="17">
+<article class="chunk chunk-principle width-wide" id="these-temptation-zones" data-chunk-num="32">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>7</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>2</i></span>
   <span class="chunk-label">principle</span>
   <h2 class="chunk-heading">The no-overtaking sign stands on the bend where overtaking is tempting and dangerous, and that is where Europe put its four layers of law.</h2>
-  
-  
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-free width-standard" id="wand-article25-vote" data-chunk-num="18">
-  
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>8</i></span>
-  
-  <h2 class="chunk-heading">Article 25, read in the room</h2>
-  <p><strong>Read DSA Article 25 in the original, one paragraph in three minutes, then vote per criterion on whether it appears in the legal text.</strong></p>
-<ul>
-<li><strong>Deception:</strong> is something false claimed, or something true hidden?</li>
-<li><strong>Harm</strong>, if someone loses money, data or time</li>
-<li>Asymmetry, if the design exploits a <strong>knowledge or power gap</strong></li>
-<li>And <strong>intent</strong>: did someone mean to deceive?</li>
-<li><strong>AI role: excluded.</strong> One paragraph of original text, with no summary between you and the wording</li>
-</ul>
-<div class="script-only">
+  <div class="script-only">
 
 
-<p><strong>Article 25, in the original.</strong> Article 25 of the Digital Services Act is one paragraph long, and you read it in the original rather than in a summary. Go through it with the four criteria from the line-drawing and count which of intent, harm, asymmetry and deception appear in the legal text. The vote follows immediately.</p>
+<p>A no-overtaking sign does not stand where overtaking is impossible; there it would be pointless. It stands on the bend where overtaking is tempting and dangerous at once. Legal norms mark such temptation zones. With that picture in mind, the session turns to the law and asks where Europe has put up its signs for interface design.</p>
 </div>
   
   
@@ -2307,11 +2731,77 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="wand-article25-resolved" data-chunk-num="19">
+<article class="chunk chunk-free width-standard" id="wand-article25-vote" data-chunk-num="33">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>3</i></span>
   
-  <h2 class="chunk-heading">Article 25, resolved</h2>
+  <h2 class="chunk-heading">Article 25: read in the room</h2>
+  <p><strong>Read DSA Article 25 in the original, three minutes, then vote per criterion on whether it appears in the legal text.</strong></p>
+<ul>
+<li><strong>Deception:</strong> is something false claimed, or something true hidden?</li>
+<li><strong>Harm</strong>, if someone loses money, data or time</li>
+<li>Asymmetry, if the design exploits a <strong>knowledge or power gap</strong></li>
+<li>And <strong>intent</strong>: did someone mean to deceive?</li>
+<li><strong>AI role: excluded.</strong> The original text, with no summary between you and the wording</li>
+</ul>
+<div class="script-only">
+
+
+<p>Question: Which of the four criteria appear in the text of Article 25 of the DSA?</p>
+<p>Article 25 of the Digital Services Act has three paragraphs, and the ban itself sits in the first. In the room the original wording stood on the wall, and everyone had three minutes to read it, without AI and without a summary between reader and text. Then the room voted by show of hands, one criterion at a time: intent, harm, asymmetry, deception. The full text of Article 25 follows below. Read it yourself before you continue, and count which criteria you find.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="wortlaut-article25-1" data-chunk-num="34">
+  
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>4</i></span>
+  
+  <h2 class="chunk-heading">Article 25: the wording (1/2)</h2>
+  <p><strong>Article 25 · Online interface design and organisation</strong></p>
+<p>1. Providers of online platforms shall not design, organise or operate their online interfaces in a way that deceives or manipulates the recipients of their service or in a way that otherwise materially distorts or impairs the ability of the recipients of their service to make free and informed decisions.</p>
+<p>2. The prohibition in paragraph 1 shall not apply to practices covered by Directive 2005/29/EC or Regulation (EU) 2016/679.</p>
+<p class="thi-quelle">Source: Regulation (EU) 2022/2065 (Digital Services Act), Art. 25, OJ L 277, 27.10.2022, p. 1 · EUR-Lex, eur-lex.europa.eu/eli/reg/2022/2065/oj/eng (retrieved 01.12.2026)</p>
+<div class="script-only">
+
+
+<p>Article 25 in the original, paragraphs 1 and 2. Paragraph 1 holds the prohibition. Paragraph 2 excludes practices that are already covered by Directive 2005/29/EC, the UCPD, or by Regulation (EU) 2016/679, the GDPR; for those, the other two layers of the legal map apply.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="wortlaut-article25-2" data-chunk-num="35">
+  
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>5</i></span>
+  
+  <h2 class="chunk-heading">Article 25: the wording (2/2)</h2>
+  <p>3. The Commission may issue guidelines on how paragraph 1 applies to specific practices, notably:</p>
+<p>(a) giving more prominence to certain choices when asking the recipient of the service for a decision;</p>
+<p>(b) repeatedly requesting that the recipient of the service make a choice where that choice has already been made, especially by presenting pop-ups that interfere with the user experience;</p>
+<p>(c) making the procedure for terminating a service more difficult than subscribing to it.</p>
+<p class="thi-quelle">Source: Regulation (EU) 2022/2065 (Digital Services Act), Art. 25, OJ L 277, 27.10.2022, p. 1 · EUR-Lex, eur-lex.europa.eu/eli/reg/2022/2065/oj/eng (retrieved 01.12.2026)</p>
+<div class="script-only">
+
+
+<p>Paragraph 3 does not add a second prohibition. It allows the Commission to issue guidelines on how paragraph 1 applies, and it names three practices as examples: more prominence for some choices, repeated requests after a choice has been made, and a cancellation that is harder than the sign-up. The cookie banner with the hidden reject option, case 6, is close to the first example.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="wand-article25-resolved" data-chunk-num="36">
+  
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>6</i></span>
+  
+  <h2 class="chunk-heading">Article 25: resolved</h2>
   <p><strong>The answer surprises most ethical lines in the room.</strong></p>
 <ul>
 <li>In the text: <strong>deception</strong>, and <em>impairment of free decision-making</em></li>
@@ -2319,10 +2809,15 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>Article 25 asks <strong>whether the design let you decide freely</strong></li>
 <li>So <strong>the legal line</strong> differs from the ones your groups drew twenty minutes ago</li>
 </ul>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 1</strong> Article 25 asks whether the design let you decide freely; that is why its line runs elsewhere than most of your group lines.</p>
+</blockquote>
+<p class="thi-quelle">Source: Regulation (EU) 2022/2065 (Digital Services Act), Art. 25(1)</p>
 <div class="script-only">
 
 
-<p>The answer surprises: harm is not in the text, at least not in that form, and neither is intent. Article 25 names deception and the <em>impairment of free decision-making</em>. The legal line therefore runs somewhere other than most of the ethical lines the groups drew on their scales.</p>
+<p>Two of the criteria are in the text, two are not, at least not in that form. Article 25(1) forbids platforms to design their interfaces in a way that &quot;deceives or manipulates&quot; users or that &quot;materially distorts or impairs&quot; their ability &quot;to make free and informed decisions&quot; (Regulation (EU) 2022/2065). Deception is there, and so is the impairment of free decision-making. Harm and intent are missing: the article does not ask whether anyone suffered, or whether anyone wanted someone to suffer. Recital 67, which explains the article, says so for intent in as many words: dark patterns distort or impair decisions &quot;either on purpose or in effect&quot;.</p>
+<p>That answers the first question: where does Article 25 draw the line between persuading and manipulating? It asks whether the design let you decide freely, and so its line runs elsewhere than most of the lines your groups drew. The fourth criterion, asymmetry, is not in the wording of the article either. Recital 67 comes closest when it names design choices that direct the user &quot;to actions that benefit the provider of online platforms, but which may not be in the recipients&#39; interests&quot;. Whether that covers asymmetry is a question of interpretation, and this session leaves it open. [PRÜFEN: Erfasst Art. 25 DSA das Kriterium Asymmetrie (Wissens- oder Machtgefälle)? Folie und Kasten nennen nur Täuschung und Entscheidungsfreiheit (im Text) sowie Schaden und Absicht (nicht im Text). Dossier T10.md und Handout T10-case-dossiers.md treffen dazu keine Aussage; der Wortlaut von Art. 25(1) im Handout spricht von „free and informed decisions“, eine belegte Auslegung fehlt.]</p>
 </div>
   
   
@@ -2330,14 +2825,14 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-figure width-wide" id="fig-legal-map" data-chunk-num="20">
+<article class="chunk chunk-figure width-wide" id="fig-legal-map" data-chunk-num="37">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>7</i></span>
   
-  <h2 class="chunk-heading">The legal map, 2026</h2>
+  <h2 class="chunk-heading">Legal map: December 2026</h2>
   <p><figure class="figure-img" data-fig-id="legal-map-2026"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" aria-labelledby="t d" id="psiINT-fig-3-root" role="img">
-  <title id="psiINT-fig-3-t">The legal map, 2026: four layers in force – DSA Art. 25, UCPD, GDPR with EDPB guidelines, Data Act Art. 6 – and the Digital Fairness Act under construction</title>
-  <desc id="psiINT-fig-3-d">Schema of the European legal layers against dark patterns, dated August 2026. Four solid bars for law in force: DSA Article 25, platform interfaces, in force since 17 February 2024. UCPD, unfair commercial practices, economy-wide. GDPR with the EDPB deceptive-design guidelines, consent flows. Data Act Article 6, data-access interfaces, applicable since 12 September 2025. On top, a dashed bar for the Digital Fairness Act: proposal expected Q4 2026, during this semester, highlighted in yellow.</desc>
+  <title id="psiINT-fig-3-t">The legal map, December 2026: four layers in force (DSA Art. 25, UCPD, GDPR with EDPB guidelines, Data Act Art. 6) and the Digital Fairness Act proposed</title>
+  <desc id="psiINT-fig-3-d">Schema of the European legal layers against dark patterns, dated December 2026. Four solid bars for law in force: DSA Article 25, platform interfaces, in force since 17 February 2024. UCPD, unfair commercial practices, economy-wide. GDPR with the EDPB deceptive-design guidelines, consent flows. Data Act Article 6, data-access interfaces, applicable since 12 September 2025. On top, a dashed bar for the Digital Fairness Act: proposed by the Commission on 11 November 2026 as a regulation that would replace the UCPD, not yet law, highlighted in yellow.</desc>
   <style>@scope (svg#psiINT-fig-3-root) {
 text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill: #031121; }
     .h { font-size: 24px; font-weight: 700; }
@@ -2359,9 +2854,9 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <!-- Digital Fairness Act: under construction -->
   <rect class="coming" x="40" y="66" width="1120" height="72"/>
   <text class="comingname" x="60" y="98">Digital Fairness Act</text>
-  <text class="comingscope" x="60" y="124">fairness by design, economy-wide &#8211; consultation closed 2025</text>
-  <rect class="tag" x="800" y="86" width="336" height="32"/>
-  <text class="tagtext" x="814" y="107">proposal expected Q4 2026 &#8211; this semester</text>
+  <text class="comingscope" x="60" y="124">regulation, economy-wide, would replace the UCPD &#183; Art. 10 dark patterns</text>
+  <rect class="tag" x="760" y="86" width="376" height="32"/>
+  <text class="tagtext" x="774" y="107">proposed 11.11.2026 &#183; not yet law</text>
 
   <text class="h" x="40" y="188">In force</text>
 
@@ -2387,13 +2882,13 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <text class="scope" x="60" y="488">dark patterns banned in data-access interfaces</text>
   <text class="date" x="1140" y="472">applicable since 12.09.2025</text>
 
-  <text class="hint" x="40" y="536">Status: Aug. 2026 &#183; This map may gain a footnote while you write your seminar paper.</text>
+  <text class="hint" x="40" y="536">Status: Dec. 2026 &#183; DFA: COM(2026) 1100, now with Parliament and Council.</text>
 </svg></figure></p>
-<p><strong>Four layers in force, one under construction – dated Aug. 2026.</strong> If the Digital Fairness Act draft lands during this semester, this slide gets an addendum in January.</p>
 <div class="script-only">
 
 
-<p><strong>The legal map.</strong> Four layers are in force: DSA Art. 25 (since 17.02.2024), the UCPD, the GDPR with the EDPB deceptive-design guidelines, and Data Act Art. 6 (since 12.09.2025). A fifth is under construction. The proposal for the Digital Fairness Act is expected in Q4 2026, <em>during this semester</em>, so this map may gain a footnote while you write your seminar paper.</p>
+<p>Four layers of law apply in December 2026, and a fifth has been proposed. DSA Article 25 has applied since 17.02.2024 and binds online platforms. The UCPD reaches unfair commercial practices beyond platforms. The GDPR covers consent flows, and the EDPB has set out in guidelines what deceptive design means there. Article 6 of the Data Act, applicable since 12.09.2025, prohibits dark patterns explicitly in interfaces for data access.</p>
+<p>The fifth layer is the Digital Fairness Act. The Commission proposed it on 11 November 2026 as a regulation, COM(2026) 1100, that would replace the UCPD. Its Article 10 is called &quot;Dark patterns&quot; and reads almost like Article 25(1) of the DSA, with three differences: it binds all traders, not only platforms; it is enough that a design is &quot;likely to&quot; deceive or manipulate; and its yardstick is &quot;the economic behaviour of consumers&quot; rather than free and informed decisions. Article 17 on addictive design gives users a right to switch off features such as autoplay and streak incentives; it does not ban them. The proposal is not yet law: Parliament and Council have to agree on it, and according to the draft it would apply twelve months after entering into force (status 01.12.2026).</p>
 </div>
   
   
@@ -2401,35 +2896,40 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-principle width-wide" id="these-construction-site" data-chunk-num="21">
+<article class="chunk chunk-principle width-wide" id="these-construction-site" data-chunk-num="38">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>1</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>8</i></span>
   <span class="chunk-label">principle</span>
-  <h2 class="chunk-heading">Article 25 has been in force since 17.02.2024, the Digital Fairness Act is still a draft, and enforcement does not wait for the draft.</h2>
-  
+  <h2 class="chunk-heading">Article 25 has been in force since 17.02.2024, the Digital Fairness Act has been a proposal since 11.11.2026, and enforcement does not wait for it.</h2>
+  <div class="script-only">
+
+
+<p>Two things happen at once. The rules are still being built: the Digital Fairness Act has existed as a Commission proposal since 11 November 2026 and still has to pass Parliament and Council. And the rules that exist are enforced: Article 25 has applied since 17.02.2024, and the first fine under the DSA came in December 2025. Waiting for the new law before taking dark patterns seriously misreads the situation. The dates of the construction site are in the appendix, under the DFA timeline.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="stat-x-fine" data-chunk-num="22">
+<article class="chunk chunk-free width-wide" id="stat-x-fine" data-chunk-num="39">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>2</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>9</i></span>
   
-  <h2 class="chunk-heading has-sub"><span class="hd-main">€120 million</span> <span class="hd-sub">Case 1 · X – the first DSA fine ever</span></h2>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">€120 million</span> <span class="hd-sub">Case 1: X, the first DSA fine ever</span></h2>
   <ul>
-<li><strong>The first DSA fine ever.</strong> No fine under the act came before it.</li>
+<li><strong>The first DSA fine ever</strong>, for three breaches: the blue checkmark, the ad repository and researchers&#39; data access</li>
 <li>Among the findings: the paid blue checkmark as <em><strong>deceptive design</strong></em>, a verification signal without verification</li>
 <li>No complaint about opinions, no content question: <strong>the interface itself was the offense</strong></li>
-<li>For the profession an epoch mark. <strong>Design is now justiciable</strong> – and, like every Commission decision, contestable</li>
-<li><strong>Contested since 16.02.2026:</strong> X has taken the decision to the General Court of the EU (T-114/26, parallel actions by X.AI and Elon Musk), the first judicial test of a DSA fine. Pending – so this course&#39;s own evidence rule applies to its own key case</li>
+<li>For the profession an epoch mark. <strong>Design is now justiciable</strong> and, like every Commission decision, contestable</li>
+<li><strong>Contested since 16.02.2026:</strong> X has taken the decision to the General Court of the EU (T-114/26, parallel actions by X.AI and Elon Musk), and one plea attacks the checkmark finding itself. Pending, so this course&#39;s own evidence rule applies to its own key case</li>
 </ul>
-<p>Source: European Commission, decision of 05.12.2025 · X Internet and X Holdings v Commission, T-114/26, General Court of the EU, filed 16.02.2026, pending (status 10/2026).</p>
+<p class="thi-quelle">Source: European Commission, IP/25/2934 (05.12.2025) · X Internet and X Holdings v Commission, T-114/26, OJ C/2026/2390 (04.05.2026), filed 16.02.2026, pending (status 12/2026)</p>
 <div class="script-only">
 
 
-<p>On 5 December 2025 the European Commission fined X €120 million, the first fine ever imposed under the Digital Services Act. For designers, what matters is where the Commission looked. The decision does not rule on opinions or on content. One of its findings concerns the blue checkmark: users could pay for it, and it still signalled verification. The interface itself was the offense. Two months later X brought an action against the decision before the General Court of the EU, arguing procedural error and a wrong reading of the obligations; that case is pending. Read the pair together rather than picking one half. A design finding has for the first time carried a fine of this size, which is the epoch mark, and a court has yet to say whether the finding holds, which is why &quot;with precedent&quot; is premature and &quot;justiciable&quot; is not.</p>
+<p>On 5 December 2025 the European Commission fined X €120 million, the first fine ever imposed under the Digital Services Act. The decision covers three breaches: the design of the blue checkmark, the advertising repository and researchers&#39; access to data. For designers the first one counts. Anyone could pay for the checkmark, and it still signalled a verified account. In the Commission&#39;s words: &quot;On X, anyone can pay to obtain the &#39;verified&#39; status without the company meaningfully verifying who is behind the account.&quot; The decision does not rule on opinions or on content. The interface itself was the offense.</p>
+<p>The decision is contested. On 16 February 2026 X Internet and X Holdings brought an action before the General Court of the EU (T-114/26), and X.AI Holdings and Elon Musk filed parallel actions; all of them are pending (status 12/2026). The Official Journal of 4 May 2026 published the three actions: T-114/26 for X Internet and X Holdings, T-120/26 for X.AI Holdings and T-121/26 for Elon Musk, all filed on 16 February 2026 (C/2026/2390 to 2392). The third of the six pleas in T-114/26 targets the design finding directly: &quot;The contested decision errs in finding that the design and operation of X&#39;s blue checkmark deceive or manipulate users or otherwise materially impair their ability to make free and informed decisions.&quot; Read the two facts together. A design finding has carried a fine of this size for the first time, which makes design justiciable. Whether the finding holds is for a court to decide, so calling it a precedent is premature. The course applies its own evidence rule to its own key case: pending stays pending.</p>
 </div>
   
   
@@ -2437,22 +2937,47 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="case-amazon-iliad" data-chunk-num="23">
+<article class="chunk chunk-free width-wide" id="bild-ganz-x-blue-checkmark" data-chunk-num="40">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>0</i></span>
   
-  <h2 class="chunk-heading">Case 2 · Amazon – the Iliad Flow</h2>
-  <p><strong>FTC settlement, Sept. 2025: $2.5 billion – the cancellation labyrinth, collected.</strong></p>
+  <h2 class="chunk-heading">X: the checkmark you could buy</h2>
+  <ul>
+<li>The blue checkmark marked a <strong>&quot;verified&quot; account</strong>, and anyone could get it by paying for a subscription</li>
+<li>The Commission: on X, anyone can pay for the status <strong>&quot;without the company meaningfully verifying&quot;</strong> who is behind the account</li>
+<li>The DSA does not require verification; it forbids <strong>falsely claiming</strong> it</li>
+</ul>
+<p><figure class="figure-img" data-fig-id="x-blue-checkmark"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAH0CAMAAAD8CC+4AAAAIGNIUk0AAHomAACAhAAA+gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAMAUExURQAAABeX8x2a8R2d8B6c8B6b8Byb8B2b8Byc8B6a8B2a8RyZ8SGb9ACA/xud7x2c7x2a8R2b8R2b8B2b8B2b8B2b8B2b8Ryc8Rya8B+c7zOZ/xya8R2b7x2b8B2b8B2b8B2b8B2b8B6c7x+Z9R6b8B6b7x2b8B2b8B2b8Byb8B6c7iCf/wCq/x6Z7h2a8Byb7yuq/xub8R2a7xyb8B2b8B2b8B6b8B6a7xqZ5h6a8B2b8B2b8Byb7yGc7xie8xyc8B2b8B2b8Bya7x6e8Buh8h2b8B2d6xyO4xyb8R6b8BWV6h+b8B2b8R6b7x6a8B+b8wD//xyc8R2b8R2b8Byc8Ryc8R2b7ySS/x2a8B2b8BSd6xqZ8h2b8B2b8CCZ8hyb8B2b8B6b8B2b8B2b8ACA/x6b7x2c8R2c8R2a8B2a8B2b8B2b7x2b8B2a8R2a8SCf9B2b8B2b8Ryb8Byc8R6a7xyX7B2b8B2c8B6b8RyY8R6b8B2b8B2c7x2a8R2b8B+b8B2a8B+Z8B6a8h2c8B2b8Bya7x2b8B2b8B2b8Byb8Bya8R2c7h6W8Bud7xya7xyb8R2b8B2b8B6c8B2c8R6b7xyc8R+c8R2b8R6b8Byc8R2c8Ryc8B2b8B2b8B2b8Bub7SCf7x2a7xyb8B2a8B6e8xya7x2b8B6c8B2a8Byb7x6c8R6c8B6a8B2b8R2c7x2b8B2a7x6b7x2b8CCX7x2b8B2c8B2b8BqZ7hyb8B2b8B2b7x2b8Ryb8Bya8Ryb8R2d8B+a8h6b8B2a7x2b8B2b7x2b8R2b8CKZ7hyb7xyb8B2b8R2b8Bei6Bya8B6b7x2a8B2c8Byb7h2b8B2b8B6c8B2c7x2b7h2b8B2b8B2b8Bqd8hqe7R2c7x6b8Bua7x2b8B2b8B6a7Rua8h2a8B2a7x6b8B2b8B2b8B2b8B2c8B6b8B2c8Byb8Bud8hyZ7h2b8CSk7R6c8h2b8B6a8B2b8R2c8B2b7x2b7x2b8B6b8B6c8B2b8B2Z8Byb7xyc8R2b8LTLR/EAAAD/dFJOUwAWNUZVZnWEdlZHNxcEL2KOsNLz9dOykGUxBVuUx/b4ypdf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" alt="Blue verification badge of Twitter/X" loading="lazy"><figcaption>Blue verification badge of Twitter/X</figcaption></figure></p>
+<p class="thi-quelle">Source: European Commission, IP/25/2934 (05.12.2025) · badge: Wikimedia Commons, Twitter_Verified_Badge.svg (public domain)</p>
+<div class="script-only">
+
+
+<p>What the finding is about fits into one symbol. On X, the blue checkmark next to an account name stood for a &quot;verified&quot; account. Since the paid subscription was introduced, anyone could get it by paying, without X checking who was behind the account. The Commission&#39;s press release puts it like this: &quot;On X, anyone can pay to obtain the &#39;verified&#39; status without the company meaningfully verifying who is behind the account, making it difficult for users to judge the authenticity of accounts and content they engage with.&quot; And it draws the line precisely: &quot;While the DSA does not mandate user verification, it clearly prohibits online platforms from falsely claiming that users have been verified, when no such verification took place.&quot; The badge itself was not the problem; the claim it made was.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="case-amazon-iliad" data-chunk-num="41">
+  
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>1</i></span>
+  
+  <h2 class="chunk-heading">Case 2: Amazon and the Iliad Flow</h2>
+  <p><strong>FTC settlement, Sept. 2025: the cancellation labyrinth, collected at $2.5 billion.</strong></p>
 <ul>
 <li>Subscription traps in checkout and a cancellation flow <strong>internally named &quot;Iliad&quot;</strong></li>
 <li>Topic 7&#39;s <strong>trust debt</strong>, collected with interest</li>
 <li>The US wobble, honestly: the blanket <strong>Click-to-Cancel rule was vacated</strong> in July 2025, and enforcement runs case by case</li>
 <li>Two months after the vacatur, Amazon settled anyway: <strong>case by case</strong> can still cost billions</li>
 </ul>
+<p class="thi-quelle">Source: FTC press release, 25.09.2025; FTC v. Amazon, amended complaint, 20.09.2023, ¶¶ 7, 128</p>
 <div class="script-only">
 
 
-<p><strong>Amazon: the internally named Iliad Flow.</strong> The second case comes from the US. In September 2025 Amazon settled with the FTC for $2.5 billion over subscription traps in checkout and a cancellation labyrinth that Amazon internally called &quot;Iliad&quot;. If you remember Topic 7&#39;s trust debt, this is what collection looks like. The honest US caveat: the FTC&#39;s blanket Click-to-Cancel rule was vacated in July 2025, so enforcement there now runs case by case. The legal map shows only European layers. For this case the filing card therefore names a US statute, ROSCA, the Restore Online Shoppers&#39; Confidence Act, which governs online subscription sign-ups; its citation is in the case dossier.</p>
+<p>The second case comes from the US. On 25 September 2025 Amazon settled with the FTC for $2.5 billion, a $1 billion civil penalty plus $1.5 billion in refunds. The FTC had sued in June 2023 over Prime sign-ups and cancellations. According to its amended complaint, Amazon called its cancellation process &quot;Iliad&quot; internally, after Homer&#39;s epic: a &quot;four-page, six-click, fifteen-option cancellation process&quot;, while signing up took one or two clicks (FTC v. Amazon, amended complaint, 20.09.2023, ¶¶ 7, 128). Amazon neither admits nor denies the allegations, so the description remains the FTC&#39;s.</p>
+<p>If you remember the trust debt from Topic 7, this is what collecting it looks like. The US situation has a caveat. A court vacated the FTC&#39;s blanket Click-to-Cancel rule in July 2025 for procedural reasons, so enforcement there runs case by case, and two months later Amazon settled anyway. The legal map shows only European layers. For this case the filing card therefore names a US statute, ROSCA, the Restore Online Shoppers&#39; Confidence Act, which governs online subscriptions with recurring charges.</p>
 </div>
   
   
@@ -2460,22 +2985,24 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="case-shein-pressure" data-chunk-num="24">
+<article class="chunk chunk-free width-standard" id="case-shein-pressure" data-chunk-num="42">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>2</i></span>
   
-  <h2 class="chunk-heading">Case 3 · SHEIN – the pressure kit</h2>
-  <p><strong>CPC network, May 2025: remediation demanded – no spectacular fine.</strong></p>
+  <h2 class="chunk-heading">Case 3: SHEIN and the pressure kit</h2>
+  <p><strong>CPC network, May 2025: remediation demanded, no spectacular fine.</strong></p>
 <ul>
 <li><strong>The machinery</strong>: fake discounts · false purchase deadlines · misleading sustainability claims</li>
 <li>Everyday goods rather than an exotic edge case, <strong>the opening time pressure at market scale</strong></li>
 <li>Most enforcement is <strong>unglamorous</strong>, and that belongs on the map too</li>
 <li>Behind it sits a field study, <strong>BEUC&#39;s <em>1 Click to Buy (More)</em></strong> (see the script)</li>
 </ul>
+<p class="thi-quelle">Source: European Commission, press release IP/25/1331, 26.05.2025; CCPC (05/2025)</p>
 <div class="script-only">
 
 
-<p><strong>SHEIN: the CPC network&#39;s remediation demand.</strong> The third case has no headline number. In May 2025 the EU&#39;s network of consumer-protection authorities urged SHEIN to stop pressuring consumers with fake discounts, false purchase deadlines and misleading sustainability claims, and it demanded remediation rather than a fine. Most enforcement looks like this. For the mechanics of such pressure kits, BEUC&#39;s <em>1 Click to Buy (More)</em> (2025) is the best field study of friction weaponry you can currently read.</p>
+<p>The third case has no headline number. On 26 May 2025 the CPC network, the EU&#39;s network of national consumer-protection authorities, together with the European Commission, notified SHEIN that practices on its platform infringe EU consumer law, and directed it to bring them in line. Their list includes fake discounts, pressure selling with false purchase deadlines, deceptive product labels and misleading sustainability claims. There was no fine. If SHEIN does not address the concerns, national authorities can impose fines based on its turnover in the member states concerned (press release IP/25/1331).</p>
+<p>The goods are everyday goods, and the pressure works like the countdown from the opening, at the scale of a market. Most enforcement looks like this, unglamorous and rarely reported. For the mechanics of such pressure kits, BEUC&#39;s report <em>1 Click to Buy (More)</em> (2025) is the best field study of friction used as a weapon that you can currently read. As of 1 December 2026 no conclusion of the CPC action against SHEIN has been published; since 17 February 2026 the Commission has also been investigating SHEIN under the DSA.</p>
 </div>
   
   
@@ -2491,59 +3018,23 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-exercise width-wide" id="challenge-file-the-case" data-chunk-num="25">
+<article class="chunk chunk-exercise width-wide" id="challenge-file-the-case" data-chunk-num="43">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>5</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>3</i></span>
   <span class="chunk-label">exercise</span>
   <h2 class="chunk-heading has-sub"><span class="hd-main">File the case</span> <span class="hd-sub">Activity · 15 minutes</span></h2>
-  <p><strong>Task:</strong> Your group gets one case (X / Amazon / SHEIN) and files it: Which pattern (taxonomy from the first hour)? Which norm (DSA / UCPD / ROSCA – citations pre-sorted in the dossier)? And the crown question: would <em>your</em> line from the scale have caught this case?</p>
+  <p><strong>Task:</strong> Your group gets one case (X / Amazon / SHEIN) and files it: Which pattern (taxonomy from the first hour)? Which norm (DSA / UCPD / ROSCA, citations pre-sorted in the dossier)? And the crown question: would <em>your</em> line from the scale have caught this case?</p>
 <ul>
 <li><strong>Time:</strong> 15 min</li>
 <li><strong>Form:</strong> teams of three (four only if the numbers do not divide), case card</li>
 <li><strong>Result:</strong> pattern + norm + own-line verdict, on the card</li>
-<li><strong>AI role: tool.</strong> Legal-text lookups allowed – every citation checked against the original.</li>
-</ul>
-
-  
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-free width-standard" id="arbeit-file-the-case" data-chunk-num="26">
-  
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>6</i></span>
-  
-  <h2 class="chunk-heading">Filing – 15:00</h2>
-  <p><strong>Pattern · norm · own-line verdict – on the card.</strong></p>
-<ul>
-<li>The dossier citations are <strong>pre-sorted</strong>, so you allocate norms and leave doctrine to lawyers</li>
-<li>If your line missed the case, decide whether <strong>your line is too lax or the law&#39;s too wide</strong>, and say why with your verdict</li>
-<li><strong>AI role: tool</strong> · every citation checked against the original</li>
-</ul>
-
-  
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-free width-wide" id="kern-trust-debt" data-chunk-num="27">
-  
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>7</i></span>
-  
-  <h2 class="chunk-heading">The pattern across the cases</h2>
-  <p><strong>All three cases spend the trust a user extends to an interface.</strong></p>
-<ul>
-<li>Amazon&#39;s <strong>subscription traps</strong>: Topic 7&#39;s trust debt, with interest</li>
-<li>X sold <strong>trust signals</strong>, a checkmark that signalled verification without verifying</li>
-<li>SHEIN&#39;s false deadlines and discounts <strong>manufacture scarcity</strong></li>
-<li><strong>Engagement loops</strong> have no decision yet: the TikTok proceedings, taken up live in the hearing</li>
+<li><strong>AI role: tool.</strong> Legal-text lookups allowed, every citation checked against the original.</li>
 </ul>
 <div class="script-only">
 
 
-<p>Topic 7 ended on a balance rule: an interaction that serves only the organization builds trust debt, and trust debt compounds. The three cases show who collects it: the European Commission with a fine, the FTC with a settlement, a network of consumer-protection authorities with a remediation demand. A fourth category is still in proceedings.</p>
+<p>Each group got one case, X, Amazon or SHEIN, with its dossier, and filed it on a card in three lines kept apart. The first line names the pattern with a Brignull type and an ontology level, the second gives the norm, chosen from citations pre-sorted in the dossier, and the third states the verdict of your own line from the scale. You had 15 minutes in teams of three, four only if the numbers did not divide. AI was a tool: looking up legal texts was allowed, and every citation was checked against the original.</p>
+<p>The dossier asks you to name the pattern from the description of the screen alone, then to pick the norm that fits the screen, not the headline. Some citations on each page do not fit the case, and sorting them out is part of the work. The most common mistake is choosing a norm because the case is famous for it. Only after the card is written do you look at the box at the bottom of the page, which says which norm the authority actually used. The case dossiers are in Moodle, so you can file one case alone.</p>
 </div>
   
   
@@ -2551,11 +3042,95 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="vergleich-two-zones" data-chunk-num="28">
+<article class="chunk chunk-free width-standard" id="arbeit-file-the-case" data-chunk-num="44">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>8</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>4</i></span>
   
-  <h2 class="chunk-heading">Where ethics and law diverge</h2>
+  <h2 class="chunk-heading">Filing: 15 minutes</h2>
+  <p><strong>Pattern · norm · own-line verdict: on the card.</strong></p>
+<ul>
+<li>The dossier citations are <strong>pre-sorted</strong>, so you allocate norms and leave doctrine to lawyers</li>
+<li>If your line missed the case, decide whether <strong>your line is too lax or the law&#39;s too wide</strong>, and say why with your verdict</li>
+<li><strong>AI role: tool</strong> · every citation checked against the original</li>
+</ul>
+<div class="script-only">
+
+
+<p>During the 15 minutes this slide stayed on the wall with a timer. Nobody in the room was a lawyer, and nobody needed to be: the task is to allocate norms, and legal doctrine stays with lawyers. Where your line let the case through, two readings are defensible. Either your own line sits too far towards the permitted end, or the law reaches further than your ethics. Write down which reading you choose, and the reason for it.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="tabelle-trust-debt" data-chunk-num="45">
+  
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>5</i></span>
+  
+  <h2 class="chunk-heading">Three cases: the common pattern</h2>
+  <p><strong>All three cases spend the trust a user extends to an interface.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Pattern</th>
+<th>Who collects</th>
+<th>How, dated</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>X</td>
+<td>bought trust signal: a checkmark that signals verification without verifying</td>
+<td>European Commission</td>
+<td>€120 million fine, 05.12.2025, contested (T-114/26, pending)</td>
+</tr>
+<tr>
+<td>Amazon</td>
+<td>subscription trap: Topic 7&#39;s trust debt, with interest</td>
+<td>FTC</td>
+<td>$2.5 billion settlement, Sept. 2025; refunds extended 17.09.2026</td>
+</tr>
+<tr>
+<td>SHEIN</td>
+<td>manufactured scarcity: false deadlines and discounts</td>
+<td>CPC network</td>
+<td>remediation demand, May 2025, no fine; DSA proceedings since 17.02.2026</td>
+</tr>
+<tr>
+<td>Temu</td>
+<td>manufactured scarcity: &quot;almost sold out&quot;, fake discounts</td>
+<td>CPC network</td>
+<td>commitments accepted, 26.11.2026, no fine</td>
+</tr>
+<tr>
+<td>TikTok, Meta</td>
+<td>engagement loops</td>
+<td>still open</td>
+<td>preliminary findings (06.02. and 10.07.2026), no decision</td>
+</tr>
+</tbody></table>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 2</strong> Whoever has jurisdiction, each with its own instrument; for engagement loops, nobody yet.</p>
+</blockquote>
+<p class="thi-quelle">Source: case dossiers (status 03.10.2026); Commission, FTC, CCPC (status December 2026)</p>
+<div class="script-only">
+
+
+<p>Before the table appeared, each group named the pattern from its card. Side by side, the three cases share one move: each spends the trust a user extends to an interface. X sold a checkmark that signalled verification it never performed. Amazon made the way out of a subscription far longer than the way in. SHEIN invented deadlines and price reductions to create scarcity.</p>
+<p>Topic 7 ended with a balance rule: an interaction that serves only the organization builds trust debt, and that debt compounds. The table shows who collects it. That answers the second question: whoever has jurisdiction collects, each with its own instrument. The European Commission imposed a fine, the FTC reached a settlement, and the CPC network demanded remediation. Engagement loops have no collector yet. The Commission has issued preliminary findings on addictive design against TikTok (6 February 2026) and against Meta for Instagram and Facebook (10 July 2026), and two further preliminary findings against TikTok followed, on accounts of minors (24 July 2026) and on the &quot;rabbit hole&quot; effect of the For You feed (6 November 2026). None of them is a decision, and Topic 11 takes the TikTok case up in the Brussels hearing. The other rows have moved as well. The CPC network has accepted commitments from Temu (26 November 2026): no more &quot;almost sold out&quot; pressure on the home page and product lists, no wheel of fortune as the entrance to the marketplace, and real discounts kept apart from price comparisons. For SHEIN the CPC action has no published conclusion, but the Commission opened DSA proceedings on 17 February 2026, among other things on addictive design through points and rewards. Amazon&#39;s settlement stands; on 17 September 2026 the FTC extended the refunds.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="vergleich-two-zones" data-chunk-num="46">
+  
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>6</i></span>
+  
+  <h2 class="chunk-heading">Ethics and law: where they diverge</h2>
   <p><strong>Legal but shabby</strong></p>
 <ul>
 <li>your line catches it, <strong>the law does not</strong></li>
@@ -2566,10 +3141,14 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>the law catches it; <strong>the market does it anyway</strong></li>
 <li>enforcement lags: <strong>remediation procedures</strong>, case by case</li>
 </ul>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 3</strong> Legal but shabby: your line catches it, the law does not; prohibited but widespread: the law catches it, the market does it anyway.</p>
+</blockquote>
 <div class="script-only">
 
 
-<p><strong>Filing and the two zones.</strong> Each group filed one case: the pattern from the taxonomy, the norm from the pre-sorted dossier citations, and the crown question whether the group&#39;s own line from the scale would have caught it. Where it did not, two answers hold up: the group&#39;s line was too lax, or the law&#39;s is too wide. The wall then sorts the divergences into two zones. Legal but shabby is where your line catches a pattern and the law does not, and where &quot;everyone does it&quot; earns its money. Prohibited but widespread is where the law catches it and the market does it anyway, while enforcement follows as remediation procedures, case by case.</p>
+<p>The crown question showed each group where its own line and the law part ways, and the divergences fall into two zones. In the first, legal but shabby, your line catches a pattern and the law does not; here the argument that everyone does it earns money. In the second, prohibited but widespread, the law catches the pattern and the market keeps using it, because enforcement lags and mostly runs as remediation procedures, one case at a time.</p>
+<p>That answers the third question: your line and the law&#39;s fall apart in these two zones, and you will work in both. The gap between them stays open. In Topic 11 it is negotiated on a live case, with one question on the table: is addictive design a third zone, moving right now from shabby to prohibited?</p>
 </div>
   
   
@@ -2577,12 +3156,16 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-principle width-wide" id="these-gap-careers" data-chunk-num="29">
+<article class="chunk chunk-principle width-wide" id="these-gap-careers" data-chunk-num="47">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>7</i></span>
   <span class="chunk-label">principle</span>
-  <h2 class="chunk-heading">In the gap between your line and Article 25, a conversion target will ask you to ship the countdown anyway.</h2>
-  
+  <h2 class="chunk-heading">A conversion target will push you to use countdowns anyway, to hit the numbers.</h2>
+  <div class="script-only">
+
+
+<p>The gap between your line and Article 25 will reach your desk. A conversion target is a number, and the request to add a countdown to reach it will come whether or not your line allows it. Managers and the argument that everyone does it push in the same direction. A countdown that your line rejects and the law does not forbid is exactly the kind of request you will get. Today&#39;s tools are for that moment: the name of the pattern, the norm that applies or does not, and the criterion of your own line, kept apart.</p>
+</div>
   
   
   
@@ -2597,43 +3180,24 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-exercise width-wide" id="challenge-exercise-9" data-chunk-num="30">
+<article class="chunk chunk-free width-wide" id="leitfragen-antwort-t10a" data-chunk-num="48">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>0</i></span>
-  <span class="chunk-label">exercise</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Next exercise: U5 – Offline states and sync conflicts · Dark patterns: naming and judging</span> <span class="hd-sub">Exercise Sheet 05</span></h2>
-  <p><strong>Exercise Sheet 05, in teams of three (four only if the numbers do not divide), no upload of its own:</strong></p>
-<ul>
-<li><strong>Offline one-pager</strong> (Topic 9): your triage of three functions plus the honest fourth, and one conflict-case design with its named failure mode</li>
-<li><strong>Triple filing</strong> of one borderline case – your own, a Padlet find, or one of today&#39;s six: taxonomy, legal anchor, your verdict, kept apart</li>
-<li><strong>The crossover:</strong> a teammate&#39;s conflict dialog, filed with the same three-level discipline</li>
-<li>AI as <strong>tool for legal lookups</strong>, every citation checked against the original</li>
-</ul>
-<p><strong>Next graded part:</strong> the final presentation, Part C (upload Friday, 18 December) – all five sheets U1–U5 count there, this one included, and all five go into your seminar paper.</p>
-
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>8</i></span>
   
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-free width-standard" id="sicherung-naming-judging" data-chunk-num="31">
-  
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>1</i></span>
-  
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Naming, judging, filing</span> <span class="hd-sub">what counts in the assessment today</span></h2>
-  <p><strong>Graded (LO 9): the vocabulary, the map, the cases, and the triple filing as method. Your line itself is not graded.</strong></p>
-<ul>
-<li><strong>Brignull types</strong> + Gray&#39;s three ontology levels; the <strong>four criteria</strong>, and where each one fails</li>
-<li><strong>The legal map</strong>: four layers in force, DFA pending; the three cases with their design findings, X&#39;s fine pending in court</li>
-<li>Ethics line vs. law line, and <strong>the two zones</strong> between them</li>
-<li><strong>presentation questions, verbatim:</strong> <em>&quot;Here is a pattern. Name it (taxonomy), then judge it (your line) – two different acts.&quot;</em> · <em>&quot;File this pattern: taxonomy, legal anchor, your verdict – three levels, kept apart.&quot;</em></li>
-<li>Your SA analysis chapter expects <strong>the triple filing</strong> for any dark-pattern finding</li>
-</ul>
+  <h2 class="chunk-heading">The three questions for today, answered</h2>
+  <ol>
+<li><strong>Where does Article 25 of the DSA draw the line between persuading and manipulating?</strong> At deception and impaired free decision-making, not at harm or intent.</li>
+<li><strong>Who collects when an interface spends a user&#39;s trust?</strong> The Commission, the FTC and the CPC network, each with its own instrument; for engagement loops, nobody yet.</li>
+<li><strong>Where do your line and the law&#39;s line fall apart?</strong> Legal but shabby: your line catches it, the law does not; prohibited but widespread: the law catches it, the market does it anyway.</li>
+</ol>
 <div class="script-only">
 
 
-<p>In the room: the split vote on two screens; the four criteria and their engineered failures across six cases; two handout cases named in pairs before anyone judged them; group scales with marked lines and named criteria, overlaid; Article 25 read in the original and voted (deception and decision-freedom in, harm and intent out); the four-layer map with the DFA caveat; three case filings with the crown question; the two-zones resolution; role assignment for the hearing by lot. If you were absent: the six cases, the scale template and the case dossiers are in Moodle – sort, mark and file one case solo, then check the overlay photos; collect your hearing role from the Moodle list, the reading is linked there. If the DFA draft lands in December, it is hearing bonus material and stays out of the assessment.</p>
+<h3>The three questions for today, answered</h3>
+<p><strong>1. Where does Article 25 of the DSA draw the line between persuading and manipulating?</strong> Where a design deceives users or impairs their free decision. Whether anyone was harmed, or meant harm, does not appear in that form. The article asks whether you could decide freely, which is why most of the ethical lines in the room fell elsewhere.</p>
+<p><strong>2. Who collects when an interface spends a user&#39;s trust?</strong> The authority with jurisdiction, using the instrument it has: the Commission fined X, the FTC settled with Amazon, the CPC network demanded remediation from SHEIN. For engagement loops nobody has collected yet, because the TikTok proceedings are pending.</p>
+<p><strong>3. Where do your line and the law&#39;s line fall apart?</strong> In two zones. Some patterns your line catches while the law permits them; others the law forbids while the market keeps using them.</p>
+<p>Compare these answers with what you guessed at the start of the session.</p>
 </div>
   
   
@@ -2641,55 +3205,137 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-question width-wide" id="frage-honest-limit" data-chunk-num="32">
+<article class="chunk chunk-exercise width-wide" id="challenge-exercise-9" data-chunk-num="49">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>2</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>9</i></span>
+  <span class="chunk-label">exercise</span>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Next exercise: U5, offline states and sync conflicts · dark patterns, naming and judging</span> <span class="hd-sub">Exercise Sheet 05</span></h2>
+  <p><strong>Exercise Sheet 05, in teams of three (four only if the numbers do not divide), no upload of its own:</strong></p>
+<ul>
+<li><strong>Offline one-pager</strong> (Topic 9): your triage of three functions plus the honest fourth, and one conflict-case design with its named failure mode</li>
+<li><strong>Triple filing</strong> of one borderline case (your own, a Padlet find, or one of today&#39;s six): taxonomy, legal anchor, your verdict, kept apart</li>
+<li><strong>The crossover:</strong> a teammate&#39;s conflict dialog, filed with the same three-level discipline</li>
+<li>AI as <strong>tool for legal lookups</strong>, every citation checked against the original</li>
+</ul>
+<p><strong>Next graded part:</strong> the final presentation, Part C (upload Friday, 18 December): all five sheets U1–U5 count there, this one included, and all five go into your seminar paper.</p>
+<div class="script-only">
+
+
+<p>Exercise U5 combines Topics 9 and 10 on Exercise Sheet 05, <em>Offline states and sync conflicts · Dark patterns: naming and judging</em>, in Moodle. You work in teams of three, four only if the numbers do not divide. From Topic 9 comes the offline one-pager: your triage of three functions plus the honest fourth, and one conflict-case design with its named failure mode. From today comes the triple filing of one borderline case, your own, one from the Padlet or one of the six: taxonomy, legal anchor and your verdict, kept apart. In the crossover you file a teammate&#39;s conflict dialog with the same three-level discipline, because the dialog has a default, and defaults steer. AI is a tool for legal lookups, and every citation is checked against the original.</p>
+<p>The sheet assesses whether you keep the levels apart. If you mix them, you do not have the topic yet; if you separate them and then connect them with reasons, you do. The sheet has no upload of its own. It counts in Part C (upload Friday, 18 December), which draws on the whole track U1 to U5, and like all five sheets it goes into your seminar paper (due Friday, 15 January 2027). Your iteration protocols from sheet U3 are the raw material for the section &quot;Discarded alternatives&quot;; if you kept them up, that section takes an hour to write.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="sicherung-naming-judging" data-chunk-num="50">
+  
+  <span class="chunk-num" aria-hidden="true"><i>5</i><i>0</i></span>
+  
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Naming, judging, filing</span> <span class="hd-sub">what counts in the assessment today</span></h2>
+  <p><strong>Graded today (LO 9): naming and judging as two acts, and the triple filing with a dated legal anchor. Your line itself is not graded.</strong></p>
+<ul>
+<li><strong>LO 9 · Part C:</strong> final-presentation question, verbatim in the pool: <em>&quot;Here is a pattern. Name it (taxonomy), then judge it (your line) – two different acts.&quot;</em> A <strong>Brignull type</strong> and a Gray level first, then a separate verdict with its criterion (K10-1)</li>
+<li><strong>LO 9 · Part C:</strong> final-presentation question, verbatim in the pool: <em>&quot;File this pattern: taxonomy, legal anchor, your verdict – three levels, kept apart.&quot;</em> The anchor argues <strong>the norm</strong> (DSA Art. 25, UCPD, GDPR, Data Act Art. 6) and dates the legal state, <em>pending</em> included (K10-2)</li>
+<li><strong>LO 9 · seminar paper:</strong> every dark-pattern finding in your analysis chapter gets <strong>the triple filing</strong>; Exercise U5 is the first draft (K10-3)</li>
+<li><strong>LO 9 · seminar paper:</strong> your line itself is not graded; <strong>keeping it apart</strong> from naming and legal anchor is (K10-3)</li>
+</ul>
+<div class="script-only">
+
+
+<h3>What we did today</h3>
+<p>We began with two screens and a vote that split, and traced the split to four criteria that each fail somewhere. In pairs you named the two opening screens before anyone judged them. In teams of three you sorted six cases on a scale, marked your line, named its criterion and placed examples from your own apps beside them on the Padlet. Overlaid, the scales showed lines that lie apart, and criteria that differ even where the verdicts agree. You read Article 25 of the DSA in the original and voted on which criteria it contains. The legal map of December 2026 followed, with four layers in force and the Digital Fairness Act proposed. The groups filed three enforcement cases, X, Amazon and SHEIN, each with the crown question, and the divergences were sorted into two zones. At the end the roles for the Brussels hearing were drawn by lot.</p>
+<p>If you were absent: the six cases are in this script, and the case dossiers are in Moodle. Sort, mark and file one case alone, then compare your result with the scales on the Padlet. Your hearing role is on the list in Moodle, and the reading is linked there.</p>
+<h3>Balance of the topic</h3>
+<p>What holds: no single criterion separates persuading from manipulating, and the law draws its own line, at deception and impaired free decisions. What does not hold: the hope that the law settles the ethical question for you, and the belief that a fuzzy line has no consequences. What stays open: engagement design, the hard case, pending in the TikTok proceedings.</p>
+<h3>What you should know</h3>
+<ul>
+<li>how to name a pattern with a Brignull type and a level of the Gray et al. ontology, and why naming and judging are two acts (learning objective 1)</li>
+<li>the four criteria, intent, harm, asymmetry and deception, and why none of them decides alone</li>
+<li>how to draw your own line and justify it with the criterion that places it (learning objective 2)</li>
+<li>which criteria Article 25 of the DSA names and which it leaves out, and the four layers of the legal map with their dates</li>
+<li>how to file a case under its norm with a dated legal status, <em>pending</em> included, and where the two zones between your line and the law&#39;s lie (learning objective 3)</li>
+</ul>
+<h3>What you do not need to know</h3>
+<ul>
+<li>the Digital Fairness Act proposal of 11.11.2026: it is material for the hearing, not for the assessment</li>
+<li>the reserve material in the appendix: the seventh-case candidates, the OECD definition, the DFA consultation dates and the EDPB categories</li>
+<li>where exactly your own line runs: it is not graded, only whether you keep it apart from naming and legal anchor</li>
+</ul>
+<h3>Questions from the pool, with what a good answer names</h3>
+<p>All three belong to LO 9. The first two are in the pool for the final presentation, verbatim, and count in Part C. Any team can get them, because dark patterns are a focus of the seminar paper.</p>
+<p><em>&quot;Here is a pattern. Name it (taxonomy), then judge it (your line) – two different acts.&quot;</em> (K10-1, oral, about 5 minutes). A good answer gives a Brignull type and a Gray level first, and then a separate verdict with its criterion. Mixing the two is the typical failure.</p>
+<p><em>&quot;File this pattern: taxonomy, legal anchor, your verdict – three levels, kept apart.&quot;</em> (K10-2, oral or written, about 8 minutes). A good answer argues which norm applies (DSA Art. 25, UCPD, GDPR or Data Act Art. 6) and states the legal status correctly, with <em>pending</em> for anything still open.</p>
+<p>For the seminar paper (K10-3), every dark-pattern finding in your analysis chapter gets the triple filing, and Exercise U5 is its first draft. Your own verdict is not graded; its clean separation from naming and legal anchor is.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-question width-wide" id="frage-honest-limit" data-chunk-num="51">
+  
+  <span class="chunk-num" aria-hidden="true"><i>5</i><i>1</i></span>
   <span class="chunk-label">question</span>
   <h2 class="chunk-heading has-sub"><span class="hd-main">And the hard case?</span> <span class="hd-sub">what we did not settle today</span></h2>
   <p><strong>We filed three decided-or-settling cases.</strong> The hard one, engagement design, is <em>sub judice</em>, and in Topic 11 we negotiate it without knowing the outcome.</p>
+<div class="script-only">
 
+
+<p>Question: And the hard case?</p>
+<p>Today&#39;s three cases are decided or in remediation, which makes them convenient for teaching. The hard case is engagement design, and it is <em>sub judice</em>: the TikTok proceedings are pending. In Topic 11 we do not pretend to know the outcome; we negotiate it, which is more than most of the parties can do at the moment. Your own line also stays yours, because nobody made it official today. Where would it put an app that keeps you scrolling, and by which criterion? <em>Food for thought, not assessed.</em></p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="hearing-roles" data-chunk-num="33">
+<article class="chunk chunk-free width-standard" id="hearing-roles" data-chunk-num="52">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>5</i><i>2</i></span>
   
   <h2 class="chunk-heading">Where this returns: the Brussels hearing</h2>
-  <p><strong>Next topic: Anchor II – the TikTok proceedings, live and unresolved. Roles are assigned today, by lot.</strong></p>
+  <p><strong>Next topic: Anchor II, the TikTok proceedings, live and unresolved. Roles are assigned today, by lot.</strong></p>
 <ul>
-<li><strong>Four roles:</strong> Commission · TikTok defense · youth-protection NGO · creative industries</li>
+<li><strong>Four roles:</strong> Commission · TikTok defense · child-protection NGO · creative industry</li>
 <li>Role reading via Moodle: <strong>Commission preliminary findings</strong> · EPRS briefing · BEUC material · TikTok statements</li>
 <li><strong>Role card and a one-page reading extract</strong> lie on the tables in Topic 11, so everyone can start</li>
-<li><strong>Read your source</strong> if you can – reading changes what you can say in the room, and the hearing runs either way</li>
+<li><strong>Read your source</strong> if you can: reading changes what you can say in the room, and the hearing runs either way</li>
 </ul>
+<div class="script-only">
 
+
+<p>Topic 11 is Anchor II, a simulated hearing on the TikTok proceedings, which are live and unresolved. The roles were drawn by lot at the end of this session: the Commission, TikTok&#39;s defense, a child-protection NGO and the creative industry. If time ran short, the lot was drawn in Moodle only, and the list is there. The reading for each role is linked in Moodle; among the sources are the Commission&#39;s preliminary findings, an EPRS briefing, BEUC material and statements by TikTok.</p>
+<p>The reading is recommended, not required. People who have read their source argue differently in a hearing. The hearing starts either way, because in Topic 11 every table has a role card and a one-page reading extract, each with a sourced starting point.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-exercise width-wide" id="challenge-bridge-role-reading" data-chunk-num="34">
+<article class="chunk chunk-exercise width-wide" id="challenge-bridge-role-reading" data-chunk-num="53">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>5</i><i>3</i></span>
   <span class="chunk-label">exercise</span>
   <h2 class="chunk-heading has-sub"><span class="hd-main">Until the hearing: read your role&#39;s source</span> <span class="hd-sub">collection task · voluntary</span></h2>
-  <p><strong>Task:</strong> Read your assigned role&#39;s source, as far as you get. Then one index card – strongest argument · sorest point · one-sentence opening statement – and a photo of it on the Padlet.</p>
+  <p><strong>Task:</strong> Read your assigned role&#39;s source, as far as you get. Then one index card (strongest argument · sorest point · one-sentence opening statement) and a photo of it on the Padlet.</p>
 <ul>
 <li><strong>Effort:</strong> twenty minutes of skimming already carry a card; sixty to ninety are master reading</li>
 <li><strong>Result:</strong> one card, with you in the room</li>
 <li><strong>Where:</strong> the Padlet for Topic 11, cards without names</li>
 <li><strong>Why:</strong> the camps start from the cards that are there, and from the role cards on the tables</li>
-<li><strong>AI role: tool.</strong> Summaries may assist – the card argues in your words, and every citation is checked against the original.</li>
+<li><strong>AI role: tool.</strong> Summaries may assist; the card argues in your words, and every citation is checked against the original.</li>
 </ul>
 <div class="script-only">
 
 
-<p>The reading rewards the time you give it: twenty minutes of skimming produce a usable card, sixty to ninety make it master reading. What the hearing works from is one index card with three lines – your strongest argument, your sorest point, and one sentence to open with – and the camps pool whatever cards are on the Padlet before they build their foundation.</p>
+<p>A voluntary collection task for Topic 11. Read the source of your role as far as you get. Then write one index card with three lines: your strongest argument, your sorest point, and one sentence to open with. Post a photo of the card on the Padlet for Topic 11, without names (<a href="https://padlet.com/padlets/s023p1nb3no9c3pgbs2s" target="_blank" rel="noopener noreferrer">https://padlet.com/padlets/s023p1nb3no9c3pgbs2s</a><button type="button" class="link-code" data-link-code="https://padlet.com/padlets/s023p1nb3no9c3pgbs2s" aria-label="Show this address large, with a code to scan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1 1h5.4v5.4H1V1zm1.3 1.3v2.8h2.8V2.3H2.3zM9.6 1H15v5.4H9.6V1zm1.3 1.3v2.8h2.8V2.3h-2.8zM1 9.6h5.4V15H1V9.6zm1.3 1.3v2.8h2.8v-2.8H2.3z"/><path d="M8 1h1.2v3.1H8V1zm0 4.3h1.2v2.4h2.3v1.2H8V5.3zm5.5 2.4H15v1.2h-1.5V7.7zM8 10.1h1.2v1.4H8v-1.4zm2.4 0H15v1.2h-1.9v1.4H15V15h-1.2v-2.1h-2.2v-1.4h-1.2v-1.4zM8 12.6h1.2V15H8v-2.4z"/></svg></button>, column &quot;T11&quot;). There is no deadline and no disadvantage for anyone who posts nothing.</p>
+<p>Twenty minutes of skimming produce a usable card; sixty to ninety minutes turn it into master reading. The card forces you to condense, and condensed arguments hold up better in a hearing. AI may help with summaries, but the card argues in your own words, and every citation is checked against the original. The camps in Topic 11 start from the cards on the Padlet and from the role cards on the tables, so the hearing also works with an empty Padlet.</p>
 </div>
   
   
@@ -2697,15 +3343,19 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="danke" data-chunk-num="35">
+<article class="chunk chunk-free width-wide" id="danke" data-chunk-num="54">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>5</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>5</i><i>4</i></span>
   
   <h2 class="chunk-heading">Thank you</h2>
   <p>Prof. Dr. Simon Nestler</p>
 <p><a href="mailto:simon.nestler@thi.de">simon.nestler@thi.de</a></p>
 <p>© Technische Hochschule Ingolstadt – Fakultät Informatik. Alle Rechte vorbehalten.</p>
+<div class="script-only">
 
+
+<p>Exercise U5 comes next. The six cases are in this script; in Moodle you find the case dossiers and the list of hearing roles with the linked reading. Part C is uploaded by Friday, 18 December. Your role card goes on the Padlet for Topic 11 if you like. Questions go to <a href="mailto:simon.nestler@thi.de">simon.nestler@thi.de</a>.</p>
+</div>
   
   
   
@@ -2720,13 +3370,13 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-standard" id="fallback-part-a" data-chunk-num="36">
+<article class="chunk chunk-free width-standard" id="fallback-part-a" data-chunk-num="55">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>6</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>5</i><i>5</i></span>
   
-  <h2 class="chunk-heading">Fallbacks</h2>
+  <h2 class="chunk-heading">Fallbacks: from the session script</h2>
   <ul>
-<li><strong>Padlet empty:</strong> the six prepared cases carry the activity alone – that is the normal case, not the emergency</li>
+<li><strong>Padlet empty:</strong> the six prepared cases carry the activity alone, and that is the normal case, not the emergency</li>
 <li>If the sorting is <strong>too unanimous</strong>, throw in the seventh case, a pattern from an app the group itself uses daily. Proximity shifts judgments.</li>
 <li><strong>Topic 9 dropped</strong> (14-week model): the borderline invitation then went out at the end of Topic 8. If the Padlet stays empty anyway, the activity runs on the six prepared cases alone</li>
 <li><strong>Legal texts overwhelm</strong> (no lawyers in the room, and that is okay): the dossiers carry the norm citations pre-sorted</li>
@@ -2739,9 +3389,9 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-seventh-case" data-chunk-num="37">
+<article class="chunk chunk-free width-standard" id="reserve-seventh-case" data-chunk-num="56">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>7</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>5</i><i>6</i></span>
   
   <h2 class="chunk-heading">Reserve: the seventh case</h2>
   <p><strong>A pattern from an app this group uses every day.</strong></p>
@@ -2749,24 +3399,10 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>An <strong>escalation tool</strong> for when agreement comes too easily: proximity shifts judgments</li>
 <li>It is chosen <strong>per cohort</strong> and joins the scale like cases 1–6</li>
 </ul>
-
-  
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-figure width-wide" id="fig-seventh-case-candidates" data-chunk-num="38">
-  
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>8</i></span>
-  
-  <h2 class="chunk-heading">Reserve: two candidates for the seventh case, 2023</h2>
-  <p><p class="bild-link">▣ Image shown in the lecture only: <a href="https://mobbin.com">Bakkt and Vivid: two candidates for the seventh case, via Mobbin</a></p></p>
-<p><strong>Orientation or pressure? Bakkt starts every user at &quot;0 % Completed&quot;; Vivid pre-selects the free month that turns into 9.90 € a month.</strong></p>
 <div class="script-only">
 
 
-<p>Two screens from the 2025 edition of this course, both from 2023. On the left, the Bakkt app opens its home screen with an account-setup checklist at &quot;0 % Completed&quot;: add an email address, link a bank account, deposit cash, add a rewards program, buy Bitcoin. On the right, Vivid asks the user to confirm a Prime subscription. The free month is pre-selected, 9.90 € a month follows from 28 July 2023, the button reads &quot;Order with obligation to pay&quot;, and the small print says the user can cancel whenever they want. Put each on your scale and name the criterion that placed it. The checklist is a progress display that also ends in &quot;Buy Bitcoin&quot;; the Vivid button carries the wording that consumer law asks for and sits under a default.</p>
+<p>When a group sorts too unanimously, a seventh case raises the stakes: a pattern from an app that the group itself uses every day. Proximity shifts judgments. The case is chosen for each cohort and goes onto the scale like the six others. Until a cohort case is chosen, two prepared candidates from 2023 stand in, and they cannot replace the closeness of an app the group really uses.</p>
 </div>
   
   
@@ -2774,95 +3410,134 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-hall-of-shame" data-chunk-num="39">
+<article class="chunk chunk-figure width-wide" id="fig-seventh-case-candidates" data-chunk-num="57">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>5</i><i>7</i></span>
+  
+  <h2 class="chunk-heading">Reserve: two candidates for the seventh case, 2023</h2>
+  <p><p class="bild-link">▣ Image shown in the lecture only: <a href="https://mobbin.com">Bakkt and Vivid: two candidates for the seventh case, via Mobbin</a></p></p>
+<p><strong>Orientation or pressure? Bakkt starts every user at &quot;0 % Completed&quot;; Vivid pre-selects the free month that turns into 9.90 € a month.</strong></p>
+<div class="script-only">
+
+
+<p>Both screens come from the 2025 edition of this course and date from 2023. On the left, the Bakkt app opens with an account-setup checklist at &quot;0 % Completed&quot;: add an email address, link a bank account, deposit cash, add a rewards program, buy Bitcoin. On the right, Vivid asks for confirmation of a Prime subscription. The free month is pre-selected, 9.90 € a month follow from 28 July 2023, the button reads &quot;Order with obligation to pay&quot;, and the small print says the subscription can be cancelled at any time.</p>
+<p>Neither case sits at the edge of the scale, and the criteria apply differently to each. On the Vivid screen nothing false is claimed, so deception hardly applies, but the default exploits the asymmetry. At Bakkt the intent may be orientation, while the mechanics are those of unfinished progress, and the list ends in &quot;Buy Bitcoin&quot;. Put each on your scale and name the criterion. Whether the Vivid button label meets the legal requirement for an order button is a legal question; treat it as one.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="reserve-hall-of-shame" data-chunk-num="58">
+  
+  <span class="chunk-num" aria-hidden="true"><i>5</i><i>8</i></span>
   
   <h2 class="chunk-heading">Reserve: the Hall of Shame</h2>
-  <p><strong>deceptive.design – Brignull&#39;s Hall of Shame, live and free.</strong></p>
+  <p><strong>deceptive.design: Brignull&#39;s Hall of Shame, live and free.</strong></p>
 <ul>
 <li>Named types <strong>in the wild</strong>, submitted and dated</li>
 <li>Optional self-study (Moodle), <em>Hall-of-shame archaeology</em>: pick one pattern the company has since <em>changed</em> and reconstruct what pressure changed it (fine, press, platform rule) · honest effort 45 min</li>
 </ul>
+<div class="script-only">
 
+
+<p>Brignull&#39;s Hall of Shame on deceptive.design collects named patterns from real products, submitted and dated, and it is free. For optional self-study there is a task in Moodle, Hall-of-shame archaeology. Pick a pattern that the company has since changed, and reconstruct what pressure changed it: a fine, press coverage or a platform rule. Plan about 45 minutes. A sketch of a solution appears in Moodle after Exercise U5.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-oecd-definition" data-chunk-num="40">
+<article class="chunk chunk-free width-standard" id="reserve-oecd-definition" data-chunk-num="59">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>5</i><i>9</i></span>
   
   <h2 class="chunk-heading">Reserve: the OECD definition</h2>
-  <p><strong>OECD (2022): Dark Commercial Patterns – the reference report.</strong></p>
+  <p><strong>OECD (2022): Dark Commercial Patterns, the reference report.</strong></p>
 <ul>
 <li>The field&#39;s <strong>reference definition</strong>, quoted from the report and not paraphrased</li>
 </ul>
+<div class="script-only">
 
+
+<p>The OECD report <em>Dark Commercial Patterns</em> (2022, OECD Digital Economy Papers No. 336, doi:10.1787/44f5e846-en) is the field&#39;s reference for a definition. Its abstract describes practices that &quot;steer, deceive, coerce, or manipulate consumers into making choices that often are not in their best interests&quot;. The working definition in the report itself is quoted only after it has been checked in the full text. [PRÜFEN: Wörtliche „Working definition&quot; aus OECD (2022) Digital Economy Papers No. 336 (Abschnitt „Working definition&quot;) – bisher nur Abstract-Kurzfassung geprüft, das Zitat für die Folie sollte aus dem Berichts-PDF stammen.]</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-dfa-timeline" data-chunk-num="41">
+<article class="chunk chunk-free width-standard" id="reserve-dfa-timeline" data-chunk-num="60">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>1</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>6</i><i>0</i></span>
   
   <h2 class="chunk-heading">Reserve: the DFA timeline</h2>
-  <p><strong>Digital Fairness Act – the moving construction site, dated.</strong></p>
+  <p><strong>Digital Fairness Act: the moving construction site, dated.</strong></p>
 <ul>
 <li>Consultation closed 2025</li>
-<li>Proposal expected Q4 2026, during this semester</li>
-<li>Status Aug. 2026: EP Legislative Train · digitalfairnessact.com</li>
-<li>If the draft lands: hearing bonus material, not assessment material</li>
+<li><strong>Proposed on 11.11.2026</strong> as a regulation, COM(2026) 1100, replacing the UCPD</li>
+<li>Art. 10 &quot;Dark patterns&quot;, Art. 17 &quot;Addictive design&quot;; <strong>not yet law</strong> (status December 2026)</li>
+<li>The proposal is hearing bonus material, not assessment material</li>
 </ul>
+<div class="script-only">
 
+
+<p>The Digital Fairness Act has a long run-up. The Commission started a fitness check of EU consumer law on 17.05.2022, held a public consultation from 28.11.2022 to 20.02.2023 and published its final report on 03.10.2024 (SWD(2024) 230). The public consultation on the Digital Fairness Act itself ran from 17.07. to 24.10.2025. On 11 November 2026 the Commission presented the proposal as part of a consumer package: a regulation on fair business-to-consumer commercial practices that would repeal the UCPD (COM(2026) 1100 final, 2026/0356(COD); press release IP/26/2407). Article 10 covers dark patterns, with a list of practices that are unfair in all circumstances in Annex I; according to the Commission&#39;s Q&amp;A it includes false scarcity, confirmshaming, pre-ticked boxes and add-ons placed in the basket automatically. Article 17 covers addictive design. As of 01.12.2026 the proposal is with Parliament and Council and is not yet law. It is material for the hearing, not for the assessment.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-edpb-guidelines" data-chunk-num="42">
+<article class="chunk chunk-free width-standard" id="reserve-edpb-guidelines" data-chunk-num="61">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>2</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>6</i><i>1</i></span>
   
   <h2 class="chunk-heading">Reserve: the EDPB guidelines</h2>
-  <p><strong>EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces – final version, 2023.</strong></p>
+  <p><strong>EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces, final version, 2023.</strong></p>
 <ul>
 <li>The GDPR layer of the map: deceptive design in consent flows</li>
 </ul>
+<div class="script-only">
 
+
+<p>The GDPR layer of the legal map has its own guidance: EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces, version 2.0, adopted on 14.02.2023. They sort the patterns into six categories: overloading, skipping, stirring, obstructing, fickle, and left in the dark. Each category holds named patterns, such as the privacy maze under overloading or the dead end under obstructing. The guidelines link the patterns to GDPR principles (Art. 5, 12 and 25) and to the stages in which people use a platform.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-role-cards" data-chunk-num="43">
+<article class="chunk chunk-free width-standard" id="reserve-role-cards" data-chunk-num="62">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>6</i><i>2</i></span>
   
   <h2 class="chunk-heading">Reserve: role cards preview</h2>
-  <p><strong>Four roles, assigned by lot today – reading via Moodle.</strong></p>
+  <p><strong>Four roles, assigned by lot today, reading via Moodle.</strong></p>
 <ul>
-<li>Roles: Commission · TikTok defense · youth-protection NGO · creative industries</li>
+<li>Roles: Commission · TikTok defense · child-protection NGO · creative industry</li>
 <li>Sources on Moodle: Commission preliminary findings · EPRS briefing · BEUC material · TikTok statements</li>
 <li>One index card each: strongest argument · sorest point · one-sentence opening statement</li>
 </ul>
+<div class="script-only">
 
+
+<p>The four roles of the hearing are drawn by lot in this session, and the reading for each comes through Moodle. Which source belongs to which role is set there, not on the slide. Every role ends in the same format: one index card with the strongest argument, the sorest point and a one-sentence opening statement.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="weiterdenken" data-chunk-num="44">
+<article class="chunk chunk-free width-standard" id="weiterdenken" data-chunk-num="63">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>6</i><i>3</i></span>
   
   <h2 class="chunk-heading">To think further</h2>
   <ul>
@@ -2871,41 +3546,57 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>Should your professional body certify against your line or the law&#39;s?</li>
 <li>Your borderline case: if your future employer shipped it and it converted well, what exactly would you say in the meeting, and to whom?</li>
 </ul>
+<div class="script-only">
 
+
+<p>These questions were not answered in the session, and they are not part of the assessment. The first follows from Article 25. If deception and impaired decisions carry the legal line, a design that tells the truth but aims at a known weakness, accurate scarcity shown to compulsive buyers, is hard to place. The second asks what happens once models detect dark patterns automatically (DPDGPT, 2025): a scan that finds nothing can become a shield for compliance. The last one is for your own borderline case. If your future employer shipped it and it converted well, decide now what you would say in the meeting, and to whom.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="sparring-block" data-chunk-num="45">
+<article class="chunk chunk-free width-standard" id="sparring-block" data-chunk-num="64">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>5</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>6</i><i>4</i></span>
   
   <h2 class="chunk-heading has-sub"><span class="hd-main">Sparring partner block</span> <span class="hd-sub">for self-study, copy-ready</span></h2>
   <p><strong>Deepening prompt 1 (refutation):</strong> &quot;Refute as strongly as you can: &#39;The DSA&#39;s focus on deception and decision-impairment, rather than harm and intent, is the right way to regulate interface design.&#39; Steelman a harm-based alternative regime and show where the DSA approach over- and under-reaches.&quot;</p>
 <p><strong>Deepening prompt 2 (filing sparring):</strong> &quot;Here is my triple filing of a borderline pattern: [paste taxonomy / legal anchor / verdict]. Attack the seams: where did my taxonomy naming smuggle in a judgment, where is my legal anchor doing ethical work, and where does my verdict borrow authority from the other two levels instead of arguing?&quot;</p>
-<p><strong>Check question:</strong> Ask the model for the first DSA fine – company, date, amount, findings. Check against the Commission&#39;s own press release (December 2025), detail by detail.</p>
+<p><strong>Check question:</strong> Ask the model for the first DSA fine: company, date, amount, findings. Check against the Commission&#39;s own press release (December 2025), detail by detail.</p>
 <p><strong>Warning:</strong> Legal states of affairs are this field&#39;s hallucination hotspot. Models invent article numbers, fine amounts and, worst of all, <em>settled outcomes for pending proceedings</em>: they will tell you how the TikTok case ended, and it has not. Every norm citation needs the original text; every pending case needs the label <em>pending</em>, whatever the model&#39;s tone suggests.</p>
+<div class="script-only">
 
+
+<p>Use these prompts after the session, in a language model of your choice. In the room AI was excluded from drawing the line; in self-study it is your sparring partner.</p>
+<p>The first prompt makes a model attack the DSA&#39;s choice of deception and impaired decisions over harm and intent. Keep from the answer the cases where a harm-based rule would reach further or less far, and check every case it cites. The second prompt attacks the seams of your own triple filing; the useful part is where it shows that your naming already contained a judgment. The check question tests the model on a case you know: compare its answer with the Commission&#39;s press release of December 2025, detail by detail. Models invent article numbers, fine amounts and, worst of all, outcomes of pending proceedings. A pending case keeps the label <em>pending</em>, however sure the model sounds.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="lit-sources" data-chunk-num="46">
+<article class="chunk chunk-free width-wide" id="lit-sources" data-chunk-num="65">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>6</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>6</i><i>5</i></span>
   
   <h2 class="chunk-heading">Sources</h2>
-  <p>Gray, Santos, Bielova, Mildner (2024). An Ontology of Dark Patterns Knowledge. CHI 2024 – the master reading. · Brignull, H.: deceptive.design – typology and Hall of Shame; Brignull (2023): Deceptive Patterns (book, free online). · OECD (2022). Dark Commercial Patterns.</p>
+  <p>Gray, Santos, Bielova, Mildner (2024). An Ontology of Dark Patterns Knowledge. CHI 2024, the master reading. · Brignull, H.: deceptive.design, typology and Hall of Shame; Brignull (2023): Deceptive Patterns (book, free online). · OECD (2022). Dark Commercial Patterns.</p>
 <p>European Commission (05.12.2025). Commission fines X €120 million under the Digital Services Act. digital-strategy.ec.europa.eu; context: IAPP, Goodwin. Actions before the General Court of the EU, filed 16.02.2026: T-114/26 (X Internet and X Holdings), T-120/26 (X.AI Holdings), T-121/26 (Elon Musk); OJ C/2026/2390–2392, 04.05.2026.</p>
-<p>National Law Review / Alston &amp; Bird (Sept./Oct. 2025): FTC&#39;s $2.5 billion Amazon settlement – &quot;Iliad Flow&quot;. Cooley / Gibson Dunn (July 2025): Click-to-Cancel vacatur. · CCPC / European Commission (May 2025): CPC network urges SHEIN to stop pressuring consumers. BEUC (2025): 1 Click to Buy (More).</p>
-<p>DSA – Regulation (EU) 2022/2065, Art. 25 (original text, read in the room). Data Act – Regulation (EU) 2023/2854, Art. 6. EDPB (2023): Guidelines 03/2022 on deceptive design patterns, final version. · EP Legislative Train / digitalfairnessact.com (status Aug. 2026): Digital Fairness Act.</p>
+<p>National Law Review / Alston &amp; Bird (Sept./Oct. 2025): FTC&#39;s $2.5 billion Amazon settlement, &quot;Iliad Flow&quot;. Cooley / Gibson Dunn (July 2025): Click-to-Cancel vacatur. · CCPC / European Commission (May 2025): CPC network urges SHEIN to stop pressuring consumers. BEUC (2025): 1 Click to Buy (More).</p>
+<p>DSA: Regulation (EU) 2022/2065, Art. 25 (original text, read in the room). Data Act: Regulation (EU) 2023/2854, Art. 6. EDPB (2023): Guidelines 03/2022 on deceptive design patterns, final version. · European Commission (11.11.2026): Proposal for a Digital Fairness Act, COM(2026) 1100, IP/26/2407, QANDA/26/2408 (status December 2026).</p>
 <p>&quot;50 Shades of Deceptive Patterns&quot; (WWW 2025) · DPDGPT (Information and Software Technology, 2025).</p>
-<p>MUXP 04 Feedback &amp; Affordance (WS 2025/26): Bakkt onboarding progress (p. 43) and Vivid confirmation box (p. 16), screens from 2023 – reserve: candidates for the seventh case.</p>
+<p>MUXP 04 Feedback &amp; Affordance (WS 2025/26): Bakkt onboarding progress (p. 43) and Vivid confirmation box (p. 16), screens from 2023, reserve candidates for the seventh case.</p>
+<div class="script-only">
 
+
+<h3>Glossary</h3>
+<p>A <em>deceptive pattern</em> (Brignull) or <em>dark pattern</em> is an interface design that steers people by deceiving or manipulating them; where persuasion ends is the line this topic is about. <em>Confirmshaming</em> words the decline option so that declining feels shameful. <em>Hard to cancel</em> (Brignull 2010: <em>roach motel</em>) makes entering easy and leaving hard. The <em>ontology</em> of Gray and colleagues sorts patterns on three levels: high-level strategy, meso-level pattern and low-level implementation. The four <em>criteria</em> for the line are intent, harm, asymmetry and deception. The <em>triple filing</em> keeps three levels apart: taxonomy, legal anchor and your own verdict. <em>Legal but shabby</em> and <em>prohibited but widespread</em> name the two zones where your line and the law&#39;s diverge. <em>Pending</em> marks a proceeding without a final decision.</p>
+<h3>Sources</h3>
+<p>The vocabulary rests on Gray, Santos, Bielova and Mildner, An Ontology of Dark Patterns Knowledge (CHI 2024), on Brignull&#39;s deceptive.design and his book Deceptive Patterns (2023), and on the OECD report Dark Commercial Patterns (2022). The X case rests on the Commission&#39;s press release of 05.12.2025 and the notices of the actions T-114/26, T-120/26 and T-121/26 in the Official Journal (C/2026/2390–2392, 04.05.2026). The Amazon case rests on the FTC press releases of 21.06.2023 and 25.09.2025 and the amended complaint of 20.09.2023, with National Law Review / Alston &amp; Bird and Cooley / Gibson Dunn for the settlement and the Click-to-Cancel vacatur. The SHEIN case rests on press release IP/25/1331 of 26.05.2025 and the CCPC announcement of May 2025; the field study is BEUC, 1 Click to Buy (More) (2025). The legal map draws on the DSA (Regulation (EU) 2022/2065, Art. 25), the Data Act (Regulation (EU) 2023/2854, Art. 6), the EDPB Guidelines 03/2022 (2023) and, for the Digital Fairness Act, the Commission&#39;s proposal COM(2026) 1100 with press release IP/26/2407 and Q&amp;A QANDA/26/2408 of 11.11.2026 (status 01.12.2026), with the consultation dates from digitalfairnessact.com. The case dossiers for Activity 2 carry status 03.10.2026. Further reading: &quot;50 Shades of Deceptive Patterns&quot; (WWW 2025) and DPDGPT (Information and Software Technology, 2025). The seventh-case candidates come from MUXP 04 Feedback &amp; Affordance (WS 2025/26).</p>
+</div>
   
   
   

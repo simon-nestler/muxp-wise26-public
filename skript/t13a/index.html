@@ -1730,6 +1730,20 @@ strong { color: var(--ink); }
   border-bottom: 0.5pt solid var(--rule);
 }
 
+/* Kästen, Quellenzeile und Textmarker aus der Projektion (Klassen aus
+   build-thi.js): im Skript ruhiger, aber erkennbar dieselben. */
+blockquote.thi-aufloesung,
+blockquote.thi-prompt {
+  margin: 0.8em 0;
+  padding: 0.5em 0.9em;
+  border-left: 3pt solid #fcd430;
+  background: #f5f3ee;
+}
+blockquote.thi-prompt { border-left-color: #3391ff; background: #e2eefc; }
+blockquote:is(.thi-aufloesung, .thi-prompt) p { margin: 0; }
+p.thi-quelle { font-size: 0.85em; color: var(--ink-soft); }
+mark { background: linear-gradient(transparent 55%, #fcd430 55%, #fcd430 92%, transparent 92%); color: inherit; }
+
 </style>
 </head>
 <body data-slide-nums="horizontal"  data-marginalia="margin" data-reader="on">
@@ -1738,12 +1752,12 @@ strong { color: var(--ink); }
   <div class="rd-head"><span class="rd-label">Contents</span><button type="button" class="rd-close" aria-label="Close contents">×</button></div>
   <ol class="rd-list">
 <li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#opening">Opening</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-1" aria-label="Slides in this part: Opening"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-1"><li><a href="#karte-semester" data-rd="karte-semester"><span class="rd-num">2</span><span class="rd-text">Where we stand</span></a></li><li><a href="#these-core-conflict" data-rd="these-core-conflict"><span class="rd-num">3</span><span class="rd-text">The claim that AI agents will replace apps is unsupported – and could still be true.</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#wall">The wall and the third number</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-2" aria-label="Slides in this part: The wall and the third number"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-2"><li><a href="#vergleich-wall" data-rd="vergleich-wall"><span class="rd-num">4</span><span class="rd-text">The wall from week 1</span></a></li><li><a href="#stat-47-percent" data-rd="stat-47-percent"><span class="rd-num">5</span><span class="rd-text">47 %</span></a></li><li><a href="#fig-vendor-race-2010" data-rd="fig-vendor-race-2010"><span class="rd-num">6</span><span class="rd-text">April 2010: Nokia 37.55 %, Apple 33.14 %, BlackBerry 15.9 %</span></a></li><li><a href="#frage-predictions" data-rd="frage-predictions"><span class="rd-num">7</span><span class="rd-text">What does that do to predictions?</span></a></li><li><a href="#these-next-summer" data-rd="these-next-summer"><span class="rd-num">8</span><span class="rd-text">Predictions for 2030 come from the same market where Nokia led in April 2010 and ChatGPT lost twenty points of download share within one year.</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#steelman">The thesis, steelmanned</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-3" aria-label="Slides in this part: The thesis, steelmanned"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-3"><li><a href="#titel-steelman" data-rd="titel-steelman"><span class="rd-num">9</span><span class="rd-text">The agent thesis, steelmanned</span></a></li><li><a href="#thesis-full-strength" data-rd="thesis-full-strength"><span class="rd-num">10</span><span class="rd-text">The thesis, at full strength</span></a></li><li><a href="#vollbild-agent-capability-demo" data-rd="vollbild-agent-capability-demo"><span class="rd-num">11</span><span class="rd-text">Demonstrating Operator</span></a></li><li><a href="#these-thesis-status" data-rd="these-thesis-status"><span class="rd-num">12</span><span class="rd-text">Capital and keynotes back the agent thesis, and as of August 2026 no usage data does.</span></a></li><li><a href="#standard-local-first" data-rd="standard-local-first"><span class="rd-num">13</span><span class="rd-text">Unsupported ≠ false: the local-first precedent</span></a></li><li><a href="#kern-prediction-archaeology-2014" data-rd="kern-prediction-archaeology-2014"><span class="rd-num">14</span><span class="rd-text">The other direction: forecasts from this course&#39;s own slides</span></a></li><li><a href="#kern-measurable" data-rd="kern-measurable"><span class="rd-num">15</span><span class="rd-text">What the measurable says</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#checking">Prediction checking</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-4" aria-label="Slides in this part: Prediction checking"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-4"><li><a href="#titel-prediction-checking" data-rd="titel-prediction-checking"><span class="rd-num">16</span><span class="rd-text">Prediction checking, not prediction believing</span></a></li><li><a href="#challenge-opposing-camps" data-rd="challenge-opposing-camps"><span class="rd-num">17</span><span class="rd-text">Opposing camps – research the side you like less</span></a></li><li><a href="#arbeit-camp-research" data-rd="arbeit-camp-research"><span class="rd-num">18</span><span class="rd-text">Camp research – 15:00</span></a></li><li><a href="#live-camps-present" data-rd="live-camps-present"><span class="rd-num">19</span><span class="rd-text">The camps present</span></a></li><li><a href="#live-predictions-wall" data-rd="live-predictions-wall"><span class="rd-num">20</span><span class="rd-text">What came back</span></a></li><li><a href="#fig-evidence-map" data-rd="fig-evidence-map"><span class="rd-num">21</span><span class="rd-text">The map of evidence kinds</span></a></li><li><a href="#kern-three-checks" data-rd="kern-three-checks"><span class="rd-num">22</span><span class="rd-text">The three prediction checks</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#cards">The thirteen cards</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-5" aria-label="Slides in this part: The thirteen cards"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-5"><li><a href="#cards-three-columns" data-rd="cards-three-columns"><span class="rd-num">23</span><span class="rd-text">The thirteen cards</span></a></li><li><a href="#fig-fishbowl-setup" data-rd="fig-fishbowl-setup"><span class="rd-num">24</span><span class="rd-text">Fishbowl setup</span></a></li><li><a href="#arbeit-fishbowl" data-rd="arbeit-fishbowl"><span class="rd-num">25</span><span class="rd-text">Fishbowl – 15:00</span></a></li><li><a href="#live-sorted-wall" data-rd="live-sorted-wall"><span class="rd-num">26</span><span class="rd-text">The sorted wall</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#closing">The final task and the close</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-6" aria-label="Slides in this part: The final task and the close"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-6"><li><a href="#challenge-exercise-11" data-rd="challenge-exercise-11"><span class="rd-num">27</span><span class="rd-text">Final task – The dated prediction</span></a></li><li><a href="#sicherung-prediction-checking" data-rd="sicherung-prediction-checking"><span class="rd-num">28</span><span class="rd-text">Prediction checking</span></a></li><li><a href="#frage-unsettled" data-rd="frage-unsettled"><span class="rd-num">29</span><span class="rd-text">Will there be apps in 2030?</span></a></li><li><a href="#titel-where-cards-hung" data-rd="titel-where-cards-hung"><span class="rd-num">30</span><span class="rd-text">Where the cards hung</span></a></li><li><a href="#frage-last-round" data-rd="frage-last-round"><span class="rd-num">31</span><span class="rd-text">&quot;The question I take with me is …&quot;</span></a></li><li><a href="#danke" data-rd="danke"><span class="rd-num">32</span><span class="rd-text">Thank you</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#appendix">Appendix</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-7" aria-label="Slides in this part: Appendix"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-7"><li><a href="#fallback-research" data-rd="fallback-research"><span class="rd-num">33</span><span class="rd-text">Fallbacks – the camp research</span></a></li><li><a href="#vergleich-reserve-packet" data-rd="vergleich-reserve-packet"><span class="rd-num">34</span><span class="rd-text">Reserve: the evidence packet</span></a></li><li><a href="#reserve-super-app" data-rd="reserve-super-app"><span class="rd-num">35</span><span class="rd-text">Prediction archaeology: the super-app thesis</span></a></li><li><a href="#fig-beacon-2014" data-rd="fig-beacon-2014"><span class="rd-num">36</span><span class="rd-text">Beacons, 2013/14: shopBeacon and PayPal Beacon</span></a></li><li><a href="#reserve-dma-epic" data-rd="reserve-dma-epic"><span class="rd-num">37</span><span class="rd-text">Reserve: design that survives regime change</span></a></li><li><a href="#fallback-fishbowl" data-rd="fallback-fishbowl"><span class="rd-num">38</span><span class="rd-text">Fallbacks – the fishbowl</span></a></li><li><a href="#sparring-check" data-rd="sparring-check"><span class="rd-num">39</span><span class="rd-text">Sparring partner block</span></a></li><li><a href="#sparring-prompts" data-rd="sparring-prompts"><span class="rd-num">40</span><span class="rd-text">Sparring partner block</span></a></li><li><a href="#ausblick-think-further" data-rd="ausblick-think-further"><span class="rd-num">41</span><span class="rd-text">To think further</span></a></li><li><a href="#lit-sources" data-rd="lit-sources"><span class="rd-num">42</span><span class="rd-text">Sources</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#wall">The wall and the third number</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-2" aria-label="Slides in this part: The wall and the third number"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-2"><li><a href="#vergleich-wall" data-rd="vergleich-wall"><span class="rd-num">4</span><span class="rd-text">The wall from week 1</span></a></li><li><a href="#stat-47-percent" data-rd="stat-47-percent"><span class="rd-num">5</span><span class="rd-text">47 %</span></a></li><li><a href="#fig-vendor-race-2010" data-rd="fig-vendor-race-2010"><span class="rd-num">6</span><span class="rd-text">April 2010: Nokia 37.55 %, Apple 33.14 %, BlackBerry 15.9 %</span></a></li><li><a href="#frage-predictions" data-rd="frage-predictions"><span class="rd-num">7</span><span class="rd-text">What does that do to predictions?</span></a></li><li><a href="#these-next-summer" data-rd="these-next-summer"><span class="rd-num">8</span><span class="rd-text">Predictions for 2030 come from the same market where Nokia led in April 2010 and ChatGPT lost twenty points of download share within one year.</span></a></li><li><a href="#lernziele-t13a" data-rd="lernziele-t13a"><span class="rd-num">9</span><span class="rd-text">Topic 13 · Learning objectives</span></a></li><li><a href="#leitfragen-t13a" data-rd="leitfragen-t13a"><span class="rd-num">10</span><span class="rd-text">Three questions for today</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#steelman">The thesis, steelmanned</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-3" aria-label="Slides in this part: The thesis, steelmanned"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-3"><li><a href="#titel-steelman" data-rd="titel-steelman"><span class="rd-num">11</span><span class="rd-text">The agent thesis, steelmanned</span></a></li><li><a href="#thesis-full-strength" data-rd="thesis-full-strength"><span class="rd-num">12</span><span class="rd-text">Agent thesis: at full strength</span></a></li><li><a href="#vollbild-agent-capability-demo" data-rd="vollbild-agent-capability-demo"><span class="rd-num">13</span><span class="rd-text">Demonstrating Operator</span></a></li><li><a href="#these-thesis-status" data-rd="these-thesis-status"><span class="rd-num">14</span><span class="rd-text">Capital and keynotes back the agent thesis, and as of August 2026 no usage data does.</span></a></li><li><a href="#standard-local-first" data-rd="standard-local-first"><span class="rd-num">15</span><span class="rd-text">Unsupported ≠ false: the local-first precedent</span></a></li><li><a href="#kern-prediction-archaeology-2014" data-rd="kern-prediction-archaeology-2014"><span class="rd-num">16</span><span class="rd-text">The other direction: forecasts from this course&#39;s own slides</span></a></li><li><a href="#tabelle-measurable" data-rd="tabelle-measurable"><span class="rd-num">17</span><span class="rd-text">Agent thesis: what the measurable says</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#checking">Prediction checking</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-4" aria-label="Slides in this part: Prediction checking"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-4"><li><a href="#titel-prediction-checking" data-rd="titel-prediction-checking"><span class="rd-num">18</span><span class="rd-text">Prediction checking, not prediction believing</span></a></li><li><a href="#challenge-opposing-camps" data-rd="challenge-opposing-camps"><span class="rd-num">19</span><span class="rd-text">Opposing camps: research the side you like less</span></a></li><li><a href="#arbeit-camp-research" data-rd="arbeit-camp-research"><span class="rd-num">20</span><span class="rd-text">Camp research: 15:00</span></a></li><li><a href="#live-camps-present" data-rd="live-camps-present"><span class="rd-num">21</span><span class="rd-text">Camp research: the camps present</span></a></li><li><a href="#live-predictions-wall" data-rd="live-predictions-wall"><span class="rd-num">22</span><span class="rd-text">Camp research: what came back</span></a></li><li><a href="#fig-evidence-map" data-rd="fig-evidence-map"><span class="rd-num">23</span><span class="rd-text">Evidence kinds: the map</span></a></li><li><a href="#kern-three-checks" data-rd="kern-three-checks"><span class="rd-num">24</span><span class="rd-text">Prediction checking: the three checks</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#cards">The thirteen cards</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-5" aria-label="Slides in this part: The thirteen cards"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-5"><li><a href="#cards-three-columns" data-rd="cards-three-columns"><span class="rd-num">25</span><span class="rd-text">Thirteen cards: three columns</span></a></li><li><a href="#fig-fishbowl-setup" data-rd="fig-fishbowl-setup"><span class="rd-num">26</span><span class="rd-text">Fishbowl: setup</span></a></li><li><a href="#arbeit-fishbowl" data-rd="arbeit-fishbowl"><span class="rd-num">27</span><span class="rd-text">Fishbowl: 15:00</span></a></li><li><a href="#live-sorted-wall" data-rd="live-sorted-wall"><span class="rd-num">28</span><span class="rd-text">Fishbowl: the sorted wall</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#closing">The final task and the close</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-6" aria-label="Slides in this part: The final task and the close"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-6"><li><a href="#leitfragen-antwort-t13a" data-rd="leitfragen-antwort-t13a"><span class="rd-num">29</span><span class="rd-text">The three questions for today, answered</span></a></li><li><a href="#challenge-exercise-11" data-rd="challenge-exercise-11"><span class="rd-num">30</span><span class="rd-text">Final task – The dated prediction</span></a></li><li><a href="#sicherung-prediction-checking" data-rd="sicherung-prediction-checking"><span class="rd-num">31</span><span class="rd-text">Prediction checking</span></a></li><li><a href="#frage-unsettled" data-rd="frage-unsettled"><span class="rd-num">32</span><span class="rd-text">Will there be apps in 2030?</span></a></li><li><a href="#titel-where-cards-hung" data-rd="titel-where-cards-hung"><span class="rd-num">33</span><span class="rd-text">Where the cards hung</span></a></li><li><a href="#frage-last-round" data-rd="frage-last-round"><span class="rd-num">34</span><span class="rd-text">&quot;The question I take with me is …&quot;</span></a></li><li><a href="#danke" data-rd="danke"><span class="rd-num">35</span><span class="rd-text">Thank you</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#appendix">Appendix</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-7" aria-label="Slides in this part: Appendix"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-7"><li><a href="#fallback-research" data-rd="fallback-research"><span class="rd-num">36</span><span class="rd-text">Fallbacks: the camp research</span></a></li><li><a href="#vergleich-reserve-packet" data-rd="vergleich-reserve-packet"><span class="rd-num">37</span><span class="rd-text">Reserve: the evidence packet</span></a></li><li><a href="#reserve-super-app" data-rd="reserve-super-app"><span class="rd-num">38</span><span class="rd-text">Prediction archaeology: the super-app thesis</span></a></li><li><a href="#fig-beacon-2014" data-rd="fig-beacon-2014"><span class="rd-num">39</span><span class="rd-text">Beacons, 2013/14: shopBeacon and PayPal Beacon</span></a></li><li><a href="#reserve-dma-epic" data-rd="reserve-dma-epic"><span class="rd-num">40</span><span class="rd-text">Reserve: design that survives regime change</span></a></li><li><a href="#fallback-fishbowl" data-rd="fallback-fishbowl"><span class="rd-num">41</span><span class="rd-text">Fallbacks: the fishbowl</span></a></li><li><a href="#sparring-check" data-rd="sparring-check"><span class="rd-num">42</span><span class="rd-text">Sparring partner block</span></a></li><li><a href="#sparring-prompts" data-rd="sparring-prompts"><span class="rd-num">43</span><span class="rd-text">Sparring partner block</span></a></li><li><a href="#ausblick-think-further" data-rd="ausblick-think-further"><span class="rd-num">44</span><span class="rd-text">To think further</span></a></li><li><a href="#lit-sources" data-rd="lit-sources"><span class="rd-num">45</span><span class="rd-text">Sources</span></a></li></ol></li>
   </ol>
   <div class="rd-view"><div class="rd-view-row"><span class="rd-view-label" aria-hidden="true">Page</span><div class="rd-seg" role="group" aria-label="Page"><button type="button" data-set-scheme="auto" aria-pressed="false">Auto</button><button type="button" data-set-scheme="light" aria-pressed="false">Light</button><button type="button" data-set-scheme="dark" aria-pressed="false">Dark</button></div></div><div class="rd-view-row"><span class="rd-view-label" aria-hidden="true">Text</span><div class="rd-seg" role="group" aria-label="Text"><button type="button" data-set-face="serif" aria-pressed="false">Serif</button><button type="button" data-set-face="sans" aria-pressed="false">Sans</button></div></div></div>
   <div class="rd-foot" data-reader-slot="tools"></div>
@@ -1753,11 +1767,10 @@ strong { color: var(--ink); }
 <article class="chunk chunk-title" data-cover="classic" data-chunk-num="1" id="title">
   
   <span class="chunk-num" aria-hidden="true"><i>1</i></span>
-  <div class="thi-etappe">Topic 13 · Apps and the agent thesis</div><h1 class="title-main">Apps and the agent thesis</h1>
+  <div class="thi-etappe">Topic 13</div><h1 class="title-main">Apps and the agent thesis</h1>
     
     
     <p class="title-presenter">Prof. Dr. Simon Nestler</p>
-    <div class="title-info"><p>Topic 13 of 13 · Lecture · Closing topic</p></div>
   
 </article>
 </section>
@@ -1787,7 +1800,7 @@ strong { color: var(--ink); }
   <h2 class="chunk-heading">Where we stand</h2>
   <p><figure class="figure-img" data-fig-id="semester-map"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 851" aria-labelledby="t d" id="psiINT-fig-1-root" role="img">
   <title id="psiINT-fig-1-t">The semester at a glance: 13 topics, one 90-minute lecture each, two anchors, five exercise double sessions U1 to U5, graded parts A to C and the seminar paper, week 14 as illness makeup date</title>
-  <desc id="psiINT-fig-1-d">Highlighted (yellow frame, tag TODAY): field 12. Thirteen numbered topic cells in three rows, read left to right: 1 Claims and their sources; 2 Patterns as a language; 3 Severity, formula and rubric; 4 The fidelity decision; 5 Building with the machine; 6 Anchor I, the audit lab; 7 Friction by design; 8 Notifications, designing against the filter; 9 Offline states and sync conflicts, droppable first; 10 Dark patterns, naming and judging; 11 Anchor II, the Brussels hearing; 12 Defending your design, droppable second; 13 Apps and the agent thesis. Topics 6 and 11 are dark anchors. Blue tags below the rows mark the exercise double sessions, each merging two topics: U1 topics 1 and 2, U2 3 and 4, U3 5 and 6, U4 7 and 8, U5 9 and 10. A dashed cell marks week 14, the illness makeup date for the final presentation. Yellow tags mark the milestones: exposé in week 5, interim state in week 10, final presentation (Parts A to C, staged from October to January).</desc>
+  <desc id="psiINT-fig-1-d">Highlighted (yellow frame, tag TODAY): field 12. Thirteen numbered topic cells in three rows, read left to right: 1 Claims and their sources; 2 Patterns as a language; 3 Severity, formula and rubric; 4 The fidelity decision; 5 Building with the machine; 6 The audit lab; 7 Friction by design; 8 Notifications, designing against the filter; 9 Offline states and sync conflicts, droppable first; 10 Dark patterns, naming and judging; 11 Anchor II, the Brussels hearing; 12 Defending your design, droppable second; 13 Apps and the agent thesis. Topics 6 and 11 are dark anchors. Blue tags below the rows mark the exercise double sessions, each merging two topics: U1 topics 1 and 2, U2 3 and 4, U3 5 and 6, U4 7 and 8, U5 9 and 10. A dashed cell marks week 14, the illness makeup date for the final presentation. Yellow tags mark the milestones: exposé in week 5, interim state in week 10, final presentation (Parts A to C, staged from October to January).</desc>
   <style>@scope (svg#psiINT-fig-1-root) {
 text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill: #031121; }
     .num { font-size: 24px; font-weight: 700; }
@@ -1825,8 +1838,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <text class="tt" x="812" y="182">the machine</text>
   <rect x="980" y="95" width="176" height="125" rx="10" fill="#1a2f6e"/>
   <text class="numw" x="1000" y="129">6</text>
-  <text class="ttw" x="1000" y="159">Anchor I:</text>
-  <text class="ttw" x="1000" y="182">the audit lab</text>
+  <text class="ttw" x="1000" y="159">The audit lab</text>
   <rect x="40" y="330" width="176" height="125" rx="10" fill="#e2eefc"/>
   <text class="num" x="60" y="364">7</text>
   <text class="tt" x="60" y="394">Friction</text>
@@ -1899,8 +1911,9 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>Week 13 of 14 · Topic 13 of 13 – the closing topic. The semester&#39;s last question checks the field&#39;s biggest claim with everything this course has built. Today: the wall returns with a third number · the thesis, steelmanned · opposing-camp live research · the three prediction checks. The second half builds the honest wall: the thirteen conflict cards, sorted in a fishbowl. Then the final task: your dated prediction, ungraded. Bloom level 5–6, for LO 5 and LO 4, with LO 6 alongside. After this: the final presentations follow, Part C of the assessment, on 21 December and 11 January.</p>
-<p>What you should already know: everything. The topic adds no new machinery and runs the semester&#39;s full toolkit against one live thesis: source chains and evidence labels (Topic 01), the market&#39;s structural cases (super apps, DMA), the prediction-relevant numbers with their sources, and the negotiation discipline (Topic 11). If a tool feels missing, go back to the corresponding earlier script; noticing which one you need is a diagnosis in itself. The second half of the session sorts what the semester produced.</p>
+<p>Week 13 of 14, Topic 13 of 13: the closing topic and the last lecture of the term. The session checks the field&#39;s biggest claim, that AI agents will replace apps, with the tools this course has built since October. It starts with the wall from week 1 and a third number, puts the agent thesis in its strongest form and sends you into live research for the camp you like less. Three checks for predictions come out of that research. In the second half a fishbowl sorts the thirteen conflict cards of the semester, and the session ends with the final task, your dated prediction, which is ungraded. The work sits at Bloom level 5–6 and serves LO 5 and LO 4, with LO 6 alongside in the fishbowl. After this: the final presentations follow, Part C of the assessment, on 21 December and 11 January.</p>
+<h3>What you should already know</h3>
+<p>Everything, in a practical sense: the topic adds no new machinery. You need the source discipline from Topic 01, with source chains and evidence labels, the structural cases of the market (super apps, the DMA), the numbers that matter for predictions together with their sources, and the negotiation discipline from Topic 11. If one of these feels missing, reopen the script it belongs to. Noticing which one you need already tells you where your gap is.</p>
 </div>
   
   
@@ -1916,7 +1929,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <div class="script-only">
 
 
-<p>Both halves of this conflict hold, which makes it the semester&#39;s hardest. The agent thesis says that assistants will execute tasks, that the interface will migrate from screen to dialogue, and that the app as intermediary will disappear. Capital, keynotes and serious proponents stand behind it. As of August 2026, not one reliable usage-data point does. Measured reality shows record app usage (5.3 trillion hours in 2025) and AI apps arriving as a new category on top of that usage. Local-first had no usage data in 2019 either, and by 2026 it runs in production sync engines.</p>
+<p>Both halves of this sentence are true at once, which makes it the hardest conflict of the semester. The agent thesis expects assistants to carry out tasks themselves, so that the interface moves from the screen into dialogue and the app as intermediary disappears. Capital, keynotes and serious proponents back it. Usage data does not: as of August 2026 we found not a single reliable data point for substitution. What can be measured points elsewhere, to a record 5.3 trillion hours spent in apps in 2025 and to AI apps arriving as a new category on top of that time. A missing measurement is still no refutation. Local-first had no usage data in 2019 either, and by 2026 it runs in production sync engines. The professional response to a claim in this state is to check it, with a procedure that still works after the semester.</p>
 </div>
   
   
@@ -1936,7 +1949,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   <span class="chunk-num" aria-hidden="true"><i>4</i></span>
   
-  <h2 class="chunk-heading has-sub"><span class="hd-main">The wall from week 1</span> <span class="hd-sub">twelve topics later – plus one new number</span></h2>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">The wall from week 1</span> <span class="hd-sub">twelve topics later, plus one new number</span></h2>
   <p><strong>$167 bn</strong></p>
 <ul>
 <li>consumer app spend in 2025, per <strong>Sensor Tower, State of Mobile 2026</strong>: sourced, dated</li>
@@ -1948,7 +1961,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>Week 1&#39;s wall, unchanged: one number with source and year, one without. Twelve topics later, you read the same two lines differently.</p>
+<p>On the first day two numbers hung on the wall. The first, $167 bn in consumer spending on apps in 2025, comes from Sensor Tower&#39;s State of Mobile 2026: you can name who measured it and when. The second, &quot;9 of 80 apps&quot;, stems from 2019 and has been passed on ever since without its date. Twelve topics later neither line has changed. What has changed is how you read them: you look for the measurer before you look at the number.</p>
 </div>
   
   
@@ -1967,11 +1980,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>In the same window, <strong>Claude went from 1 % to 14 %</strong>, measured in downloads</li>
 <li><strong>The shift stays inside the AI category</strong>, between assistants</li>
 </ul>
-<p>Source: Sensor Tower/Similarweb via Forbes, 28.05.2026</p>
+<p class="thi-quelle">Source: Sensor Tower/Similarweb via Forbes, 28.05.2026</p>
 <div class="script-only">
 
 
-<p>The third number joins the wall, sourced and dated: 47 %, ChatGPT&#39;s share of AI-app downloads in Q2 2026, down from 67 % a year earlier, while Claude rose from 1 % to 14 %. Forbes reported it on 28 May 2026 from Sensor Tower and Similarweb data.</p>
+<p>The third number arrives with what the first day demanded: a measurer, a date and a population. In the second quarter of 2026 ChatGPT accounted for 47 % of all downloads of AI apps. In Q2 2025 its share had been 67 %. Over the same year Claude&#39;s share went from 1 % to 14 %. Forbes reported this on 28 May 2026, based on data from Sensor Tower and Similarweb. Look at what was counted: downloads, and only inside the AI category. The number says nothing about apps losing ground to assistants. It says that the lead among the assistants changed hands within one year.</p>
 </div>
   
   
@@ -2045,7 +2058,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>This chart is drawn from the numbers of April 2010, the frame that opened the market chapter in this course&#39;s own slides of October 2025. The numbers come from an animated bar race, &quot;Smartphone Market Share by Vendor (2010–2023)&quot;, published by the channel Global Stats on 2 July 2023 with StatCounter data. StatCounter counts page views by device vendor, not phones sold, so the bars show whose phones people browsed with. In April 2010 Nokia led that count. Four years later, on 25 April 2014, Nokia completed the sale of its devices business to Microsoft.</p>
+<p>The chart redraws one frame of an animated bar race, &quot;Smartphone Market Share by Vendor (2010–2023)&quot;, which the channel Global Stats published on 2 July 2023 with StatCounter data. This course&#39;s own slides of October 2025 opened the market chapter with that frame. In April 2010 Nokia led with 37.55 %, ahead of Apple with 33.14 % and BlackBerry with 15.9 %; Samsung stood at 2.5 % and Google at 0.18 %. StatCounter counts page views by device vendor, not phones sold, so the bars show whose phones people browsed the web with. On 25 April 2014, four years after this frame, Nokia completed the sale of its devices business to Microsoft. In the room the chart stays uncommented, and the question that follows asks what it means.</p>
 </div>
   
   
@@ -2058,7 +2071,12 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <span class="chunk-num" aria-hidden="true"><i>7</i></span>
   <span class="chunk-label">question</span>
   <h2 class="chunk-heading has-sub"><span class="hd-main">What does that do to predictions?</span> <span class="hd-sub">murmur · 30 seconds</span></h2>
-  
+  <div class="script-only">
+
+
+<p>Question: What does that do to predictions?</p>
+<p>In the room you had thirty seconds to talk it over with your neighbour, followed by a show of hands: will there still be apps as we know them in 2030, yes or no? The count on the board became the baseline for later in the session, and it decided which camp you joined in the research. If you were absent, write down your own yes or no now, before you read on.</p>
+</div>
   
   
   
@@ -2070,7 +2088,68 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <span class="chunk-num" aria-hidden="true"><i>8</i></span>
   <span class="chunk-label">principle</span>
   <h2 class="chunk-heading">Predictions for 2030 come from the same market where Nokia led in April 2010 and ChatGPT lost twenty points of download share within one year.</h2>
+  <div class="script-only">
+
+
+<p>The answer to the question: predictions about 2030 come out of the market that produced both cases you just saw. In April 2010 Nokia led the count, and four years later it had sold its phone business. Within one year ChatGPT&#39;s share of AI-app downloads fell by twenty points, inside the very category that is supposed to replace everything else. Even within a single category and a single year, no lead held. A prediction from this market therefore needs checking before anyone believes it, and the rest of the session practises that check.</p>
+</div>
   
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="lernziele-t13a" data-chunk-num="9">
+  
+  <span class="chunk-num" aria-hidden="true"><i>9</i></span>
+  
+  <h2 class="chunk-heading">Topic 13 · Learning objectives</h2>
+  <p><strong>After this session you can check a prediction about mobile UX, including one a machine hands you, before you believe it or wave it away (LO 5, LO 4).</strong></p>
+<ul>
+<li>Tell an <strong>unsupported</strong> claim from a false one, with the agent thesis as the worked example</li>
+<li>Sort evidence by <strong>kind</strong>: announcement, investment, demo, or measured usage</li>
+<li>Check what the machine returns in live research: <strong>source and year</strong>, or it does not count</li>
+<li>Write a <strong>dated prediction</strong> with a falsification criterion, built like the outlook chapter of your seminar paper</li>
+</ul>
+<div class="script-only">
+
+
+<h3>Learning objectives</h3>
+<p>After this topic you can</p>
+<ul>
+<li>distinguish a claim that is unsupported from a claim that is false, and explain the difference using the agent thesis,</li>
+<li>assign a piece of evidence to its kind (an announcement, an investment, a demo, or measured usage) and say what each kind can show about the future,</li>
+<li>check a number that a language model returns during research for its source and year, and drop it if either is missing,</li>
+<li>write a prediction about mobile UX with a date and a criterion that would prove it wrong.</li>
+</ul>
+<p>All four belong to LO 5 and LO 4. They come back at the end, on the assessment slide, with the question for the final presentation and the link to your seminar paper. LO 6 runs alongside in the fishbowl without an objective of its own.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="leitfragen-t13a" data-chunk-num="10">
+  
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>0</i></span>
+  
+  <h2 class="chunk-heading">Three questions for today</h2>
+  <ol>
+<li>What does missing usage data say about the agent thesis?</li>
+<li>Why can a forecast from 2014 still not be proven wrong?</li>
+<li>What do you ask of a prediction about 2030 before you believe it, or wave it away?</li>
+</ol>
+<div class="script-only">
+
+
+<h3>Three questions for today</h3>
+<p>Three questions run through the session. Each is answered where the answer falls, and all three come back, answered, near the end.</p>
+<p><strong>1.</strong> What does missing usage data say about the agent thesis?</p>
+<p><strong>2.</strong> Why can a forecast from 2014 still not be proven wrong?</p>
+<p><strong>3.</strong> What do you ask of a prediction about 2030 before you believe it, or wave it away?</p>
+<p>The local-first precedent answers the first, the forecasts from this course&#39;s own old slides answer the second, and the three prediction checks after the camp research answer the third. The question at the very end, whether there will be apps in 2030, is not one of the three: it stays open.</p>
+</div>
   
   
   
@@ -2085,23 +2164,27 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-wide" id="titel-steelman" data-chunk-num="9">
+<article class="chunk chunk-free width-wide" id="titel-steelman" data-chunk-num="11">
   
-  <span class="chunk-num" aria-hidden="true"><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>1</i></span>
   
-  <h2 class="chunk-heading has-sub"><span class="hd-main">The agent thesis, steelmanned</span> <span class="hd-sub">strongest form first – like every position this semester</span></h2>
-  
+  <h2 class="chunk-heading has-sub"><span class="hd-main">The agent thesis, steelmanned</span> <span class="hd-sub">strongest form first, like every position this semester</span></h2>
+  <div class="script-only">
+
+
+<p>The last position of the semester gets the treatment every earlier one got: first in its strongest form, as its best proponents would state it, then checked. A steelman is the opposite of a straw man. Whoever checks a weakened version of a claim has only checked the weakened version.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="thesis-full-strength" data-chunk-num="10">
+<article class="chunk chunk-free width-standard" id="thesis-full-strength" data-chunk-num="12">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>2</i></span>
   
-  <h2 class="chunk-heading">The thesis, at full strength</h2>
+  <h2 class="chunk-heading">Agent thesis: at full strength</h2>
   <p><strong>If assistants execute tasks, nobody needs the app in between: the interface migrates from screen to dialogue.</strong></p>
 <ul>
 <li>The whole thesis rests on one shift: agents that <strong>execute tasks</strong> where today&#39;s assistants return answers</li>
@@ -2112,7 +2195,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>If agents execute, the app as intermediary loses its reason to exist: booking, buying, filing, all spoken and delegated. The quote slot on this slide is refilled before every run and goes stale within a season, which is the intention.</p>
+<p>At full strength the agent thesis rests on a single step. Today&#39;s assistants return answers, while the agents of the thesis carry out the task themselves. Once that works, the app loses its job as the layer between a person and a service: you say what you want, and the agent books the table, orders the goods, files the form or arranges the appointment. Money, stage appearances and people worth taking seriously stand behind this. The place for the season&#39;s strongest published quote is refilled before every run, because a quote on this subject goes stale within months. [ZITAT-PLATZHALTER: das aktuellste starke Agenten-Zitat mit Quelle VOR SEMESTERSTART AKTUALISIEREN]</p>
 </div>
   
   
@@ -2120,28 +2203,32 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="vollbild-agent-capability-demo" data-chunk-num="11">
+<article class="chunk chunk-free width-wide" id="vollbild-agent-capability-demo" data-chunk-num="13">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>1</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>3</i></span>
   
   <h2 class="chunk-heading">Demonstrating Operator</h2>
   <p><p class="video-link">▶ Video: <a href="https://www.youtube.com/watch?v=gYqs-wUKZsM">Demonstrating Operator</a> · OpenAI<br><small>https://www.youtube.com/watch?v=gYqs-wUKZsM</small></p></p>
+<div class="script-only">
 
+
+<p>The clip is OpenAI&#39;s own demonstration of Operator, cut to 1:18. Inside an embedded browser the agent opens a recipe page on its own, picks a recipe, switches to Instacart and puts the ingredients into the basket, and the cursor moves without anyone touching it. Seen from human-computer interaction, the person&#39;s role shifts here from operator to client and supervisor. The question that matters more for us comes up only at 3:20 of the full video, and only in passing: where does the agent hand control back, and does the person notice that moment? Keep in mind which kind of evidence this is. A demo shows what can be done under conditions the vendor chose, and it shows nothing about what people do.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-principle width-wide" id="these-thesis-status" data-chunk-num="12">
+<article class="chunk chunk-principle width-wide" id="these-thesis-status" data-chunk-num="14">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>2</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>4</i></span>
   <span class="chunk-label">principle</span>
   <h2 class="chunk-heading">Capital and keynotes back the agent thesis, and as of August 2026 no usage data does.</h2>
   <div class="script-only">
 
 
-<p>Capital and keynotes show that somebody is betting on the thesis. Usage data would show that people behave accordingly, and as of August 2026 there is none for substitution. Local-first sat in the same position in 2019.</p>
+<p>The status line keeps two kinds of evidence apart. Capital and keynotes show that someone is betting on the thesis. Usage data would show that people behave the way the thesis predicts, and as of August 2026 there is none for substitution. The line does not devalue the thesis: unsupported means undecided. In the research you will label every find with its kind, money and stage on one side, use on the other.</p>
 </div>
   
   
@@ -2149,27 +2236,36 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="standard-local-first" data-chunk-num="13">
+<article class="chunk chunk-free width-standard" id="standard-local-first" data-chunk-num="15">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>5</i></span>
   
   <h2 class="chunk-heading">Unsupported ≠ false: the local-first precedent</h2>
   <ul>
 <li><strong>Local-first software</strong> (Kleppmann et al., 2019, Ink &amp; Switch): a manifesto with zero usage data behind it</li>
-<li>By 2026 the same idea runs in <strong>production sync engines</strong>; you worked with them in Topic 9</li>
+<li>By 2026 the same idea runs in <strong>production sync engines</strong>; the Topic 9 script covers them</li>
 <li><strong>Topic 1 cuts both ways:</strong> missing usage data does not count against a claim either</li>
 <li>The agent thesis sits <strong>where local-first sat in 2019</strong>, which settles nothing and rules out waving it away</li>
 </ul>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 1</strong> Missing usage data does not count against a claim either: the agent thesis is open, not refuted.</p>
+</blockquote>
+<p class="thi-quelle">Source: Kleppmann et al. (2019), Local-first software, Ink &amp; Switch</p>
+<div class="script-only">
 
+
+<p>In 2019 M. Kleppmann and colleagues at Ink &amp; Switch published the case for local-first software. At the time it was a manifesto without a single usage figure behind it. By 2026 the idea is in production use in sync engines, which the script to Topic 9 describes. Measured by the rule of Topic 1, the manifesto of 2019 would have been labelled unsupported, and it would still have been right.</p>
+<p>This answers the first question of the session. Missing usage data makes a claim unsupported; it does not make it false, so for the agent thesis the matter remains undecided. The discipline from Topic 1 works in both directions. Whoever dismisses the thesis because the data is missing makes the same mistake as whoever believes it because of the keynotes. Where the agent thesis stands today, local-first stood in 2019, and that comparison decides nothing about agents.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="kern-prediction-archaeology-2014" data-chunk-num="14">
+<article class="chunk chunk-free width-wide" id="kern-prediction-archaeology-2014" data-chunk-num="16">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>6</i></span>
   
   <h2 class="chunk-heading">The other direction: forecasts from this course&#39;s own slides</h2>
   <p><strong>Local-first came true without data. The forecasts this course taught from until 2025 named no year, so none of them can lose.</strong></p>
@@ -2180,11 +2276,16 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>The contrast: the super-app thesis <strong>did get a dated verdict</strong> when Forrester declared its window closed on 14.07.2023</li>
 <li>The agent thesis carries no date either. Ask of any thesis: <strong>what would falsify this, and by when?</strong></li>
 </ul>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 2</strong> Without a year, a forecast cannot fail, and so it is not a prediction yet.</p>
+</blockquote>
+<p class="thi-quelle">Source: Berkowski (2014), via MUXP 01 Billion Dollar App (WS 2025/26); PayPal (09.09.2013); Forrester (14.07.2023)</p>
 <div class="script-only">
 
 
-<p>Until the winter term 2025/26 this course opened with George Berkowski&#39;s <em>How to Build a Billion Dollar App</em> (2014). Its category chapter walks through what people do on their phones and says where the next billion-dollar app might come from. Calendars are &quot;crying out for disruption&quot;, alarm apps might see &quot;a big winner in this space in the near future&quot;, and the browser question stays a question. Twelve years on, nobody can say whether these forecasts failed, because &quot;the near future&quot; has no end date. The same chapter also carried dated figures, such as Skype with 300 million active users. A number like that can be checked, and it aged: Microsoft retired Skype on 5 May 2025.</p>
-<p>The beacon wave of 2013 and 2014 had the same shape. Shops were to greet you by name and let you pay without taking out your phone, and the Forms slides of this course kept the Macy&#39;s and PayPal screens in their backup part until 2025. Whether the idea failed or moved quietly into other products is hard to say, because nobody had named a date. The Forrester verdict on super apps is the rare counter-case with a date attached.</p>
+<p>Until the winter term 2025/26 this course began with George Berkowski&#39;s <em>How to Build a Billion Dollar App</em> (2014). Its category chapter walks through what people do on their phones and guesses where the next billion-dollar app will come from. Calendars are &quot;crying out for disruption&quot;, alarm apps might see &quot;a big winner in this space in the near future&quot;, and whether mobile browsers could undo the app model is left as a question. Twelve years later nobody can say whether these forecasts were wrong, because &quot;the near future&quot; never ends. The same chapter also carried dated figures, such as Skype with 300 million active users. A figure like that can be checked, and it aged: Microsoft announced the move from Skype to Teams on 28 February 2025 and switched Skype off on 5 May 2025.</p>
+<p>The beacon wave of 2013 and 2014 had the same shape. On 9 September 2013 PayPal announced its Beacon to &quot;reinvent the in-store shopping experience&quot;: the shop would recognise you, and you would pay without taking out your phone. This course&#39;s Forms slides kept those screens in their backup part until 2025. Whether the idea failed or moved quietly into other products cannot be decided, because nobody had named a date. [PRÜFEN: ob und wann PayPal Beacon eingestellt wurde – nicht belegt, deshalb steht auf der Folie kein Enddatum.] The super-app thesis is the counter-case: on 14 July 2023 Forrester declared its window closed, and the thesis received a dated verdict.</p>
+<p>This answers the second question. A forecast from 2014 cannot be proven wrong because it names no year by which it should have come true. Without that year it cannot fail, and a statement that cannot fail is not yet a prediction. No date is attached to the agent thesis either, which is why the second of the three checks asks what would falsify a claim, and by when.</p>
 </div>
   
   
@@ -2192,22 +2293,45 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="kern-measurable" data-chunk-num="15">
+<article class="chunk chunk-free width-wide" id="tabelle-measurable" data-chunk-num="17">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>5</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>7</i></span>
   
-  <h2 class="chunk-heading">What the measurable says</h2>
-  <p><strong>Three measured numbers describe growth, and for substitution the record holds no usage data at all.</strong></p>
-<ul>
-<li>People spent a record <strong>5.3 trn hours</strong> in apps in 2025 (Sensor Tower)</li>
-<li>AI apps grew <strong>+148 %</strong> as a download category, on top of that total</li>
-<li><strong>47 %</strong> is ChatGPT&#39;s share of AI-app downloads, down from 67 % within a year</li>
-<li><strong>0</strong> usage-data points support substitution: the [SOURCE MISSING] finding, holding since Aug. 2026</li>
-</ul>
+  <h2 class="chunk-heading">Agent thesis: what the measurable says</h2>
+  <table>
+<thead>
+<tr>
+<th>Number</th>
+<th>What it measures</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5.3 trn hours</td>
+<td>time spent in apps in 2025, a record</td>
+<td>Sensor Tower, State of Mobile 2026</td>
+</tr>
+<tr>
+<td>+148 %</td>
+<td>growth of AI apps as a download category in 2025, on top of that total</td>
+<td>Sensor Tower, State of Mobile 2026</td>
+</tr>
+<tr>
+<td>47 %</td>
+<td>ChatGPT&#39;s share of AI-app downloads in Q2 2026, down from 67 % within a year</td>
+<td>Forbes (28.05.2026), Sensor Tower/Similarweb data</td>
+</tr>
+<tr>
+<td>0</td>
+<td>usage-data points that support substitution</td>
+<td>[SOURCE MISSING], holding since Aug. 2026</td>
+</tr>
+</tbody></table>
+<p>Two numbers show <strong>growth</strong>, one a shift inside the AI category; for substitution the record holds no usage data at all.</p>
 <div class="script-only">
 
 
-<p>The first two numbers come from Sensor Tower&#39;s State of Mobile 2026, the third from Forbes&#39;s May 2026 report on Sensor Tower and Similarweb data. Read together, they show a market that keeps growing while the assistants compete among themselves. The fourth line is an absence. Our semester research looked for a usage-data point supporting substitution, found none, and has carried the [SOURCE MISSING] label since August 2026. Whether the label still holds is what the camp research tests.</p>
+<p>Read the table along its source column. Three lines name who measured and when: Sensor Tower&#39;s State of Mobile 2026 for the time spent in apps and for the growth of the AI download category, and Forbes&#39;s report of 28 May 2026 on Sensor Tower and Similarweb data for ChatGPT&#39;s share. The first two describe growth. The third describes a change of leader inside the AI category and says nothing about apps in general. The fourth line has no source, and that is its content: our research during the semester looked for a usage-data point in favour of substitution, found none, and has carried the label [SOURCE MISSING] since August 2026. The camp research tests whether the label still holds.</p>
 </div>
   
   
@@ -2223,34 +2347,15 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-wide" id="titel-prediction-checking" data-chunk-num="16">
+<article class="chunk chunk-free width-wide" id="titel-prediction-checking" data-chunk-num="18">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>6</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>8</i></span>
   
   <h2 class="chunk-heading has-sub"><span class="hd-main">Prediction checking, not prediction believing</span> <span class="hd-sub">the program of the activation</span></h2>
-  
-  
-  
-  
-  
-  
-</article>
-<article class="chunk chunk-exercise width-wide" id="challenge-opposing-camps" data-chunk-num="17">
-  
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>7</i></span>
-  <span class="chunk-label">exercise</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Opposing camps – research the side you like less</span> <span class="hd-sub">Activity 1 · 25 minutes total</span></h2>
-  <p><strong>Task:</strong> One half of the room collects the strongest evidence for the agent thesis, the other half against – each person on the side they find less congenial (assigned by your hand at the start, or by the prediction you put on the Padlet). 15 min live research with source duty, then each camp presents its three best pieces – no claim theatre.</p>
-<ul>
-<li><strong>Time:</strong> 25 min total</li>
-<li><strong>Form:</strong> two camps, live</li>
-<li><strong>Result:</strong> 3 sourced pieces per camp</li>
-<li><strong>AI role: tool – source-checked.</strong> Every number carries source and year, or it does not count.</li>
-</ul>
-<div class="script-only">
+  <div class="script-only">
 
 
-<p>The fairness rule of this activity is the semester&#39;s strictest: you collect for the side you find less congenial. Your hand at the start of the session shows which way you lean, and the assignment inverts it; whoever put a prediction on the Padlet after Topic 12 has already said it in writing. The rule has a practical point beyond fairness. Searching for a position you reject sends you to sources your own searches would never have opened, and it makes the weak spots of your own side visible from the outside.</p>
+<p>From here on, every claim about 2030 that comes up in the room is something to check: its source, its kind of evidence, its date. Believing or dismissing it comes afterwards, if at all.</p>
 </div>
   
   
@@ -2258,30 +2363,59 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="arbeit-camp-research" data-chunk-num="18">
+<article class="chunk chunk-exercise width-wide" id="challenge-opposing-camps" data-chunk-num="19">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>8</i></span>
-  
-  <h2 class="chunk-heading">Camp research – 15:00</h2>
-  <p><strong>Collect for the side you like less – with source duty.</strong></p>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>9</i></span>
+  <span class="chunk-label">exercise</span>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Opposing camps: research the side you like less</span> <span class="hd-sub">Activity 1 · 25 minutes total</span></h2>
+  <p><strong>Task:</strong> One half of the room collects the strongest evidence for the agent thesis, the other half against, each person on the side they find less congenial (assigned by your hand at the start, or by the prediction you put on the Padlet). 15 min live research with source duty, then each camp presents its three best pieces: no claim theatre.</p>
 <ul>
-<li>Every find carries <strong>claim · source · year · evidence kind</strong>: announcement, investment, demo, or measured usage?</li>
-<li>The machine <strong>helps and hallucinates</strong> at the same time; source and year tell the two apart</li>
-<li><strong>AI role: tool</strong> · source-checked</li>
+<li><strong>Time:</strong> 25 min total</li>
+<li><strong>Form:</strong> two camps, live</li>
+<li><strong>Result:</strong> 3 sourced pieces per camp</li>
+<li><strong>AI role: tool, source-checked.</strong> Every number carries source and year, or it does not count.</li>
 </ul>
+<div class="script-only">
 
+
+<p>Before the task, look at the evidence packet in the appendix: five finds for each camp, each with claim, source and year, of mixed quality on purpose. That is what a find looks like.</p>
+<p>The room splits into two camps. One camp gathers the best support it can find for the agent thesis, the other the best case against it, and you work for the camp you find less congenial. Your hand at the start of the session showed which way you lean, and the assignment turns it around; whoever posted a dated prediction on the Padlet has already said it in writing. You have 25 minutes: two for the briefing, fifteen for live research, eight for the presentations, in which each camp names its three best pieces. AI is a tool here, under the rule from Topic 1: a number without source and year does not count.</p>
+<p>The fairness rule is the strictest of the semester, and it has a practical side. Searching for a position you reject leads you to sources your own searches would never have opened, and it shows you the weak spots of your own side from the outside. The most frequent mistake is an announcement presented as a measurement.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="live-camps-present" data-chunk-num="19">
+<article class="chunk chunk-free width-standard" id="arbeit-camp-research" data-chunk-num="20">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>0</i></span>
   
-  <h2 class="chunk-heading">The camps present</h2>
-  <p><strong>Three pieces per camp, source spoken aloud – the other camp audits the sources live.</strong></p>
+  <h2 class="chunk-heading">Camp research: 15:00</h2>
+  <p><strong>Collect for the side you like less, with source duty.</strong></p>
+<ul>
+<li>Every find carries <strong>claim · source · year · evidence kind</strong>: announcement, investment, demo, or measured usage?</li>
+<li>The machine <strong>helps and hallucinates</strong> at the same time; source and year tell the two apart</li>
+<li><strong>AI role: tool</strong> · source-checked</li>
+</ul>
+<div class="script-only">
+
+
+<p>For each find you note four things: the claim, its source, the year and the kind of evidence. For the last column two labels are enough in practice, announcement or measured usage, the same split as in the status of the thesis. The language model finds material for you and invents material at the same time. Open the source: if the number is not there, drop it. If live research fails for technical reasons, the evidence packet from the appendix takes its place, and sorting its finds by kind becomes the task.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="live-camps-present" data-chunk-num="21">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>1</i></span>
+  
+  <h2 class="chunk-heading">Camp research: the camps present</h2>
+  <p><strong>Three pieces per camp, source spoken aloud: the other camp audits the sources live.</strong></p>
 <ul>
 <li>The <strong>audit rule</strong> from the tribunal is routine now: location, source, year, or it does not count</li>
 <li><strong>The <em>for</em> camp,</strong> reliably, returns announcements, investments, capability demos</li>
@@ -2291,7 +2425,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>Reliably, the for camp comes back with announcements, investments and capability demos, and the against camp with usage, retention and revenue. The two camps seldom dispute each other&#39;s facts. They disagree about which kind of evidence says anything about the future, and the evidence-kinds map sorts exactly that disagreement.</p>
+<p>Each camp presents three pieces and reads each source aloud, while the other camp checks the sources as it listens: location, source and year, or the piece is out. That audit rule comes from the tribunal earlier in the semester. In most runs the camp for the thesis comes back with announcements, investments and capability demos, and the camp against it with usage, retention and revenue. The two camps seldom dispute each other&#39;s facts. They disagree about which kind of evidence says anything about the future, and that disagreement is what the map of evidence kinds sorts.</p>
 </div>
   
   
@@ -2299,11 +2433,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="live-predictions-wall" data-chunk-num="20">
+<article class="chunk chunk-free width-standard" id="live-predictions-wall" data-chunk-num="22">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>2</i></span>
   
-  <h2 class="chunk-heading">What came back</h2>
+  <h2 class="chunk-heading">Camp research: what came back</h2>
   <p><strong>Show of hands, against the count from the start: who leans differently after researching the side you like less?</strong></p>
 <ul>
 <li><strong>The baseline:</strong> the hands at the start of the session, plus whatever predictions are on the Padlet</li>
@@ -2315,7 +2449,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>Who turns out right will be settled in 2030. What can be counted today is how many of you changed your lean while collecting evidence for the side you liked less. That number says whether the procedure from week 1 did anything to the people who used it. Changing a prediction under evidence is the behavior the whole course trained, and outside a seminar room it is rare.</p>
+<p>After the presentations comes a second show of hands, held against the count from the start: who sees the question differently after researching the side they liked less? Who turns out right will be settled in 2030. What can be counted today is how many people moved, and that count shows whether the procedure from week 1 did anything to those who used it. Changing a prediction under evidence is the behaviour this course has trained, and outside a seminar room it is rare. If you were absent, compare your yes or no from the beginning with what you think after working through the evidence packet.</p>
 </div>
   
   
@@ -2323,11 +2457,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-figure width-wide" id="fig-evidence-map" data-chunk-num="21">
+<article class="chunk chunk-figure width-wide" id="fig-evidence-map" data-chunk-num="23">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>1</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>3</i></span>
   
-  <h2 class="chunk-heading">The map of evidence kinds</h2>
+  <h2 class="chunk-heading">Evidence kinds: the map</h2>
   <p><figure class="figure-img" data-fig-id="evidence-kinds-map"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" aria-labelledby="t d" id="psiINT-fig-3-root" role="img">
   <title id="psiINT-fig-3-t">The map of evidence kinds: the for side finds announcements, investments and capability demos; the against side finds usage data, retention and revenue – below, the question: who profits from which prediction?</title>
   <desc id="psiINT-fig-3-d">Two columns. The left column, headed "what the for side finds", lists announcements, investments and capability demos; beneath it, in grey: whoever sells agents needs substitution. The right column, headed "what the against side finds", lists usage data, retention and revenue; beneath it: whoever sells app-market data needs continuity. A yellow band at the bottom carries the question: who profits from which prediction?</desc>
@@ -2371,7 +2505,8 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>Week 1&#39;s closing question returns one last time. The agent vendors need the substitution thesis, and the firms selling app-market data, Sensor Tower among them, need continuity. Both sides sell the measurements they cite. Each source on the map stays usable once you subtract its interest before reading it.</p>
+<p>The map has two columns. On the left stands what the camp for the thesis usually finds: announcements, investments, capability demos. On the right stands what the camp against it finds: usage data, retention, revenue. The left column records intentions and bets, the right column records behaviour that has already happened. Underneath, the closing question of week 1 returns: who profits from which prediction? The vendors of agents need the substitution thesis. The sellers of app-market data, Sensor Tower among them, need continuity. Both sides sell the measurements they cite, and their sources stay usable once you subtract that interest before reading.</p>
+<p>What would honest evidence for substitution look like, when the sellers on both sides control much of the measurement? <em>Food for thought, not assessed.</em></p>
 </div>
   
   
@@ -2379,22 +2514,26 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="kern-three-checks" data-chunk-num="22">
+<article class="chunk chunk-free width-wide" id="kern-three-checks" data-chunk-num="24">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>2</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>4</i></span>
   
-  <h2 class="chunk-heading">The three prediction checks</h2>
+  <h2 class="chunk-heading">Prediction checking: the three checks</h2>
   <p><strong>Three checks for every prediction about mobile UX, before you believe it or wave it away.</strong></p>
 <ul>
 <li>1 · <strong>Who says it</strong>, and what do they sell?</li>
 <li>2 · What would <strong>falsify</strong> it, and by when? (The 2014 forecasts in this course&#39;s slides never named one.)</li>
 <li>3 · What happens to <strong>my design</strong> if the claim is true, and if it is false?</li>
 </ul>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 3</strong> Before you believe it or wave it away: who says it and what they sell, what would falsify it by when, what it means for your design; no date, no prediction.</p>
+</blockquote>
 <div class="script-only">
 
 
-<p>The first check comes straight from the evidence-kinds map: before weighing a claim, find out what its source sells. The second is what Berkowski&#39;s &quot;near future&quot; lacked: the billion-dollar calendar app has neither arrived nor failed, because nobody had said by when it would have to come true. The third turns the question around and aims it at your own work. A design that only works if the agent thesis wins, or only if it loses, is a bet. A resilient design survives both answers, and the Epic/Apple installation flow in the appendix shows one, built to survive either regulatory outcome.</p>
-<p>In the room the first two checks get a trial run right away. In pairs, take one of the three pieces the other camp presented and ask who says it and what would falsify it, by when. Two minutes, without devices.</p>
+<p>The first check comes from the map: before you weigh a claim, find out what its source sells. The second is what Berkowski&#39;s &quot;near future&quot; lacked: the billion-dollar calendar app has neither arrived nor failed, because nobody said by when it would have to come. The third turns the question towards your own work. A design that only works if the agent thesis wins, or only if it loses, is a bet. A resilient design survives both outcomes; the Epic/Apple installation flow in the appendix is one, built to hold under either regulatory outcome.</p>
+<p>This answers the third question of the session. Before you believe a prediction about 2030 or wave it away, you ask three things: who says it and what that person sells, what would falsify it and by when, and how your design fares if the claim holds and if it does not. A prediction without a date fails the second check before any evidence is looked at.</p>
+<p>In the room the first two checks got a trial run right away: in pairs, without devices, for two minutes, on one of the three pieces the other camp had presented. At home you can do the same with any find from the evidence packet.</p>
 </div>
   
   
@@ -2410,12 +2549,12 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-wide" id="cards-three-columns" data-chunk-num="23">
+<article class="chunk chunk-free width-wide" id="cards-three-columns" data-chunk-num="25">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>5</i></span>
   
-  <h2 class="chunk-heading">The thirteen cards</h2>
-  <p><strong>Task of the next twenty minutes: sort them – the semester in thirteen sentences, from the seven-year-old statistic to today.</strong></p>
+  <h2 class="chunk-heading">Thirteen cards: three columns</h2>
+  <p><strong>Task of the next twenty minutes: sort the semester in thirteen sentences, from the seven-year-old statistic to today.</strong></p>
 <ul>
 <li><strong>settled</strong> the semester answered it</li>
 <li><strong>shifted</strong> the question changed shape</li>
@@ -2424,7 +2563,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>Thirteen sentences, one per topic, from the seven-year-old statistic to today, go into three columns: settled, shifted, more open than before. The material itself is repeated in the script and the learning skill. The wall sorts what happened to each question.</p>
+<p>Each topic of the semester put one core-conflict sentence on the wall, thirteen in all, from the seven-year-old statistic of week 1 to today&#39;s agent thesis. Every card goes into one of three columns. Settled means the semester answered the question. Shifted means the question is still there but has changed its shape. More open than before is the honest column: there the semester made the question harder. The subject matter behind the cards is not repeated in this session; it stands in the scripts of the earlier topics and in the learning skill. The sorting records what happened to each question. Each deck states its core conflict near its start, so you can rebuild the thirteen cards from there.</p>
 </div>
   
   
@@ -2432,11 +2571,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-figure width-wide" id="fig-fishbowl-setup" data-chunk-num="24">
+<article class="chunk chunk-figure width-wide" id="fig-fishbowl-setup" data-chunk-num="26">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>6</i></span>
   
-  <h2 class="chunk-heading">Fishbowl setup</h2>
+  <h2 class="chunk-heading">Fishbowl: setup</h2>
   <p><figure class="figure-img" data-fig-id="fishbowl-setup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" aria-labelledby="t d" id="psiINT-fig-4-root" role="img">
   <title id="psiINT-fig-4-t">Fishbowl setup: an inner circle of five chairs – the 2030 optimist, the skeptic with veto, the regulator, the designer and one free chair – around the thirteen cards to be sorted; the outer ring joins via the free chair</title>
   <desc id="psiINT-fig-4-d">Schema of the closing fishbowl. A dashed outer ring of participants surrounds an inner circle of five chairs: the 2030 optimist, the skeptic (with veto: at least three cards must land in "more open"), the regulator, the designer, and one free chair, highlighted in yellow at the top. In the centre lie three cards labelled settled, shifted, and more open than before. Whoever in the outer ring wants to speak takes the free chair, speaks, and returns.</desc>
@@ -2497,7 +2636,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>The fishbowl sorts the cards, and the skeptic holds veto power: at least three cards must land in the third column, and if the group finds none, the lecturer&#39;s own three go on the table. Whoever in the outer ring wants to speak takes the free chair, says it, and returns.</p>
+<p>The figure shows the seating. An inner circle of five chairs surrounds the thirteen cards: the 2030 optimist, the skeptic, the regulator, the designer and one free chair. Everybody else sits in the outer ring, and whoever there wants to speak takes the free chair, makes the point and goes back. The skeptic holds a veto: at least three cards must end up in the third column, and if the group finds none, the lecturer puts his own three on the table. What gets negotiated is the cards, never the people. From here on AI is excluded.</p>
 </div>
   
   
@@ -2505,11 +2644,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="arbeit-fishbowl" data-chunk-num="25">
+<article class="chunk chunk-free width-standard" id="arbeit-fishbowl" data-chunk-num="27">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>5</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>7</i></span>
   
-  <h2 class="chunk-heading">Fishbowl – 15:00</h2>
+  <h2 class="chunk-heading">Fishbowl: 15:00</h2>
   <p><strong>Negotiate the cards, and leave the persons out of it.</strong></p>
 <ul>
 <li><strong>Sorting happens at the wall</strong>, visibly: settled · shifted · more open than before</li>
@@ -2517,19 +2656,23 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>The <strong>skeptic&#39;s veto</strong> stands: at least three cards land in &quot;more open than before&quot;</li>
 <li><strong>AI role: excluded</strong></li>
 </ul>
+<div class="script-only">
 
+
+<p>The sorting takes fifteen minutes and happens at the wall, where everyone can see it. Thirteen cards in fifteen minutes is tight, so the group places the clear cases quickly and spends its time on the disputed ones. [PRÜFEN: reichen 15 Minuten im Probelauf?] The lecturer holds back and steps in only if the round turns into a celebration; then the skeptic&#39;s veto applies.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="live-sorted-wall" data-chunk-num="26">
+<article class="chunk chunk-free width-standard" id="live-sorted-wall" data-chunk-num="28">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>6</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>8</i></span>
   
-  <h2 class="chunk-heading">The sorted wall</h2>
-  <p><strong>Photographed, to Moodle – the honest semester result.</strong></p>
+  <h2 class="chunk-heading">Fishbowl: the sorted wall</h2>
+  <p><strong>Photographed, to Moodle: the honest semester result.</strong></p>
 <ul>
 <li>The third column counts <strong>as a result in its own right</strong></li>
 <li><strong>What reliably hangs there:</strong> the local-first conflict UX, the agent question, the line between persuading and manipulating</li>
@@ -2539,7 +2682,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>The photo of the sorted wall goes to Moodle. Look at the third column before the other two. The cards that reliably end up there are the local-first conflict UX, the agent question, and the line between persuading and manipulating, and they are the ones with the most work still left in them. Seminar papers start from cards like these, so do theses, and for some of you a career path does.</p>
+<p>The sorted wall is photographed and goes to Moodle as the honest result of the semester. Look at the third column first. The cards that reliably end up there are the conflict UX of local-first, the agent question and the line between persuading and manipulating. They carry the most unfinished work, and seminar papers start from cards like these, so do theses, and for some of you a career path.</p>
 </div>
   
   
@@ -2555,14 +2698,39 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-exercise width-wide" id="challenge-exercise-11" data-chunk-num="27">
+<article class="chunk chunk-free width-wide" id="leitfragen-antwort-t13a" data-chunk-num="29">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>7</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>9</i></span>
+  
+  <h2 class="chunk-heading">The three questions for today, answered</h2>
+  <ol>
+<li><strong>What does missing usage data say about the agent thesis?</strong> That it is unsupported, not that it is false.</li>
+<li><strong>Why can a forecast from 2014 still not be proven wrong?</strong> It names no year, so it cannot fail.</li>
+<li><strong>What do you ask of a prediction about 2030 before you believe it, or wave it away?</strong> Who says it and what they sell, what would falsify it by when, what it means for your design; no date, no prediction.</li>
+</ol>
+<div class="script-only">
+
+
+<h3>The three questions for today, answered</h3>
+<p><strong>1. What does missing usage data say about the agent thesis?</strong> That it is unsupported, and nothing more. Local-first had no usage data in 2019 and still came true. Missing data counts against a claim as little as keynotes count in its favour, so the thesis stays open.</p>
+<p><strong>2. Why can a forecast from 2014 still not be proven wrong?</strong> Because it names no year. Berkowski&#39;s billion-dollar calendar app was due &quot;in the near future&quot;, a period without an end, so the forecast can wait forever without failing. The super-app thesis, whose window Forrester declared closed on 14 July 2023, shows the opposite case: a dated claim gets a verdict.</p>
+<p><strong>3. What do you ask of a prediction about 2030 before you believe it, or wave it away?</strong> The three checks: who says it and what they sell, what would falsify it and by when, and what it means for your design if it is true and if it is false. Without a date the prediction fails the second check at once.</p>
+<p>Compare these answers with what you guessed at the start of the session.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-exercise width-wide" id="challenge-exercise-11" data-chunk-num="30">
+  
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>0</i></span>
   <span class="chunk-label">exercise</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Final task – The dated prediction</span> <span class="hd-sub">not an exercise sheet – ungraded</span></h2>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Final task – The dated prediction</span> <span class="hd-sub">not an exercise sheet · ungraded</span></h2>
   <p><strong>Task:</strong> Finalize your prediction, four elements:</p>
 <ul>
-<li><p>dated: &quot;In 2030, …&quot; – one sentence, concrete enough to be wrong</p>
+<li><p>dated: &quot;In 2030, …&quot;, one sentence, concrete enough to be wrong</p>
 </li>
 <li><p>counter-evidence, sourced: measurer, year, population</p>
 </li>
@@ -2572,9 +2740,9 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 </li>
 <li><p><strong>Time:</strong> ~30 min at home, building on today&#39;s camp research and, if you drafted one, your Padlet prediction</p>
 </li>
-<li><p><strong>Result:</strong> the finalized prediction – the outlook chapter of your seminar paper is built the same way</p>
+<li><p><strong>Result:</strong> the finalized prediction, built the same way as the outlook chapter of your seminar paper</p>
 </li>
-<li><p><strong>Afterlife:</strong> you post it on the Padlet for Topic 13, and from there it goes into the archive for the 2030 cohort – posted without your name.</p>
+<li><p><strong>Afterlife:</strong> you post it on the Padlet for Topic 13, without your name, and from there it goes into the archive for the 2030 cohort</p>
 </li>
 <li><p><strong>AI role:</strong> in the room today, from the fishbowl on: excluded. At home: allowed.</p>
 </li>
@@ -2582,7 +2750,8 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>The final task – not an exercise sheet, and ungraded: prediction dated, counter-evidence sourced, falsification criterion explicit (&quot;I am wrong if, by [date], [measurable] …&quot;) – and posted on the Padlet for Topic 13, from where it is archived for the 2030 cohort to see – posted without your name. Today&#39;s camp research is your head start: the counter-evidence you need may already sit in the other camp&#39;s three pieces.</p>
+<p>The final task closes the semester. It is not an exercise sheet, and it is not graded. You finish your own prediction with four elements. First the date: one sentence that begins &quot;In 2030, …&quot; and is concrete enough to turn out wrong. Then the counter-evidence, with its measurer, year and population. Then the falsification criterion, in the form &quot;I am wrong if, by [date], [measurable] …&quot;. Finally the evidence kind of each source that supports you. Plan about 30 minutes at home; in the room you had five minutes to start. Today&#39;s camp research gives you a head start, since the counter-evidence you need may be among the other camp&#39;s three pieces.</p>
+<p>You post the finished prediction on the Padlet, column T13, without your name. From there it is archived, and the 2030 cohort will be able to read it. Write the prediction you would still stand by in 2030, including the criterion by which you will then be measurably right or wrong. Being wrong in public is honourable; we settled that in week 1. At home AI is allowed, and the first deepening prompt in the sparring block is written for this task. The outlook chapter of your seminar paper follows the same structure.</p>
 </div>
   
   
@@ -2590,24 +2759,42 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="sicherung-prediction-checking" data-chunk-num="28">
+<article class="chunk chunk-free width-standard" id="sicherung-prediction-checking" data-chunk-num="31">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>8</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>1</i></span>
   
   <h2 class="chunk-heading has-sub"><span class="hd-main">Prediction checking</span> <span class="hd-sub">what counts in the assessment today</span></h2>
   <p><strong>Graded (LO 5, LO 4): the map, the checks, the honest status.</strong></p>
 <ul>
-<li>The <strong>evidence-kinds map</strong> (announcements/investments/demos vs. usage/retention/revenue) and its interest logic</li>
-<li>The <strong>three prediction checks</strong>, with a falsification date as a hard requirement</li>
-<li><strong>unsupported ≠ false</strong>, with the thesis&#39;s honest status as the worked example</li>
-<li>A good <strong>SA outlook chapter</strong> is built exactly like this: dated, sourced, falsifiable</li>
-<li><strong>Final-presentation question</strong>, verbatim: <em>&quot;A prediction about mobile UX, undated and unsourced: date it, source it, or discard it.&quot;</em></li>
+<li><strong>LO 5, LO 4 · Part C:</strong> answer the final-presentation question with the <strong>three prediction checks</strong>, a falsification date as a requirement, and the <strong>evidence-kinds map</strong> (announcements/investments/demos vs. usage/retention/revenue); verbatim in the pool: <em>&quot;A prediction about mobile UX, undated and unsourced: date it, source it, or discard it.&quot;</em> (K13-1)</li>
+<li><strong>Seminar paper:</strong> the <strong>outlook chapter</strong> is built like the final task: dated, with sourced counter-evidence, a falsification criterion and labeled evidence kinds (K13-2)</li>
+<li><strong>LO 5:</strong> <strong>unsupported ≠ false</strong>, with the thesis&#39;s honest status as the worked example</li>
 <li><strong>Housekeeping, once and completely:</strong> SA deadline · final-presentation slots (Part C) · question-pool freeze date · all in Moodle</li>
 </ul>
 <div class="script-only">
 
 
-<p>In the room today: the returning wall with its third number and Nokia&#39;s lead of April 2010; the steelmanned thesis with its honest status; the undated forecasts from this course&#39;s own 2014 source book; opposing-camp live research on assigned uncongenial sides, with live source-auditing by the other camp; the count of who moved; the evidence-kinds map and the three checks, tried in pairs on the other camp&#39;s evidence. The fishbowl then sorted thirteen conflict cards under the skeptic&#39;s veto, and it added nothing new for the assessment. If you were absent, sort the thirteen cards alone into the three columns before looking at the wall photo in Moodle. The divergence between your sorting and the group&#39;s is worth an office-hour conversation. The final task stands on its own, and you finish it at home.</p>
+<p>Two things from today count in the assessment, and both concern how you handle a prediction.</p>
+<p>For Part C, the final presentation, the pool holds this question verbatim: <em>&quot;A prediction about mobile UX, undated and unsourced: date it, source it, or discard it.&quot;</em> It is an oral question of five minutes (K13-1, LO 5 and LO 4). A good answer runs the three checks on the prediction, who says it and what they sell, what would falsify it and by when, what it means for your own design, and places each piece of evidence on the map of evidence kinds.</p>
+<p>For the seminar paper, the outlook chapter is assessed against the structure of the final task (K13-2): dated, with sourced counter-evidence, with a falsification criterion, and with the evidence kinds labelled. Whoever writes the final task with care has drafted that chapter.</p>
+<h3>What we did today</h3>
+<p>The wall from week 1 came back with a third number and with Nokia&#39;s lead of April 2010. We put the agent thesis in its strongest form and stated its honest status, then looked at undated forecasts from this course&#39;s own source book of 2014. In two camps you researched live for the side you liked less, and the other camp audited your sources while you presented. A show of hands counted who had moved. The map of evidence kinds and the three checks followed, tried out in pairs on the other camp&#39;s evidence. Without devices, a fishbowl then sorted the thirteen conflict cards under the skeptic&#39;s veto; that sorting adds nothing new for the assessment. The session ended with the start of the final task and a last round to which the lecturer did not reply. If you were absent, sort the thirteen cards alone into the three columns before you look at the photo of the wall in Moodle. Where your sorting differs from the group&#39;s is worth an office-hour conversation.</p>
+<h3>Balance of the topic</h3>
+<p>What holds: the agent thesis is unsupported, and the missing data does not refute it. What does not hold: a forecast without a date, from a 2014 book or from a keynote, commits its author to nothing. What stays open: whether there will be apps in 2030.</p>
+<h3>What you should know</h3>
+<ul>
+<li>the difference between an unsupported and a false claim, at the agent thesis and the local-first precedent (learning objective 1) [OFFEN: Kein Prüfungskeim trägt „unsupported ≠ false“; Keim ergänzen oder den Punkt von der Folie nehmen.]</li>
+<li>the kinds of evidence, which side of the map each belongs to, and who profits from which prediction (learning objective 2)</li>
+<li>how to check a number from a language model: open the source, find the year, or leave the number out (learning objective 3)</li>
+<li>the three prediction checks and the four elements of a dated prediction, as in the final task and the outlook chapter (learning objective 4)</li>
+</ul>
+<h3>What you do not need to know</h3>
+<ul>
+<li>the single figures on the wall and in the table, such as the 47 % or the 5.3 trillion hours; what counts is how you read them</li>
+<li>the vendor shares of April 2010, the history of Skype and the beacon products of 2013 and 2014</li>
+<li>the content of the thirteen cards beyond their sorting</li>
+<li>the reserve slides, the sparring block and the questions to think further in the appendix</li>
+</ul>
 </div>
   
   
@@ -2615,15 +2802,16 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-question width-wide" id="frage-unsettled" data-chunk-num="29">
+<article class="chunk chunk-question width-wide" id="frage-unsettled" data-chunk-num="32">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>2</i></span>
   <span class="chunk-label">question</span>
   <h2 class="chunk-heading has-sub"><span class="hd-main">Will there be apps in 2030?</span> <span class="hd-sub">what we did not settle today</span></h2>
   <div class="script-only">
 
 
-<p>That question stays unanswered, because any answer given today would be presumption. What the course leaves you is a procedure for re-checking the question every year: the three prediction checks.</p>
+<p>Question: Will there be apps in 2030?</p>
+<p>The question stays unanswered, here as in the room, because any answer given today would be presumption. What the course leaves you instead is a way to ask it again every year: run the three checks on whatever is being predicted at that moment, and see which kind of evidence has been added since.</p>
 </div>
   
   
@@ -2631,28 +2819,33 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="titel-where-cards-hung" data-chunk-num="30">
+<article class="chunk chunk-free width-wide" id="titel-where-cards-hung" data-chunk-num="33">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>3</i></span>
   
   <h2 class="chunk-heading">Where the cards hung</h2>
-  
+  <div class="script-only">
+
+
+<p>A silent slide before the last round: the place on the wall where the thirteen cards hung. Nothing is said about it in the room.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-question width-wide" id="frage-last-round" data-chunk-num="31">
+<article class="chunk chunk-question width-wide" id="frage-last-round" data-chunk-num="34">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>1</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>4</i></span>
   <span class="chunk-label">question</span>
   <h2 class="chunk-heading has-sub"><span class="hd-main">&quot;The question I take with me is …&quot;</span> <span class="hd-sub">the last round · one sentence per person</span></h2>
   <p><strong>The lecturer does not respond.</strong></p>
 <div class="script-only">
 
 
-<p>One sentence per person – &quot;The question I take with me is …&quot; – and the lecturer does not respond. The semester&#39;s last sentence belongs to the students.</p>
+<p>Question: &quot;The question I take with me is …&quot;</p>
+<p>Each person completes the sentence once, and the lecturer does not reply. The last sentence of the semester belongs to the students. If you were absent, write your sentence down anyway; the last question under &quot;To think further&quot; in the appendix picks it up.</p>
 </div>
   
   
@@ -2660,15 +2853,19 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="danke" data-chunk-num="32">
+<article class="chunk chunk-free width-wide" id="danke" data-chunk-num="35">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>2</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>5</i></span>
   
   <h2 class="chunk-heading">Thank you</h2>
   <p>Prof. Dr. Simon Nestler</p>
 <p><a href="mailto:simon.nestler@thi.de">simon.nestler@thi.de</a></p>
 <p>© Technische Hochschule Ingolstadt – Fakultät Informatik. Alle Rechte vorbehalten.</p>
+<div class="script-only">
 
+
+<p>After the session Moodle holds both camps&#39; pieces and the photo of the sorted wall. The final task is yours to finish at home. Week 14 is only a makeup date for the final presentation, in case of illness, and office hours continue until the final presentations.</p>
+</div>
   
   
   
@@ -2683,16 +2880,16 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-standard" id="fallback-research" data-chunk-num="33">
+<article class="chunk chunk-free width-standard" id="fallback-research" data-chunk-num="36">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>6</i></span>
   
-  <h2 class="chunk-heading">Fallbacks – the camp research</h2>
+  <h2 class="chunk-heading">Fallbacks: the camp research</h2>
   <ul>
 <li><strong>Live research technically impossible:</strong> hand out the prepared evidence packet (five finds per camp, mixed quality); sorting wheat from chaff becomes the activation</li>
 <li>If one camp <strong>finds nothing</strong>, that counts as a result</li>
 <li>The <strong>quote slide</strong> goes stale within a season: update it before every run</li>
-<li><strong>Padlet empty or Topic 12 dropped</strong> (14-week model): nobody drafted a dated prediction. The camps are assigned by the show of hands alone, and the final task starts from today&#39;s research</li>
+<li><strong>Padlet empty or Topic 12 dropped</strong> (12-week model: the case this term): nobody drafted a dated prediction. The camps are assigned by the show of hands alone, and the final task starts from today&#39;s research</li>
 </ul>
 
   
@@ -2701,37 +2898,42 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="vergleich-reserve-packet" data-chunk-num="34">
+<article class="chunk chunk-free width-wide" id="vergleich-reserve-packet" data-chunk-num="37">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>7</i></span>
   
   <h2 class="chunk-heading">Reserve: the evidence packet</h2>
-  <p><strong>for the thesis – five finds</strong></p>
+  <p><strong>for the thesis: five finds</strong></p>
 <ul>
-<li>OpenAI, <em>Demonstrating Operator</em> – a <strong>capability demo</strong>, and one is on this deck&#39;s own video slide</li>
+<li>OpenAI, <em>Demonstrating Operator</em>: a <strong>capability demo</strong>, and one is on this deck&#39;s own video slide</li>
 <li>AI apps grew <strong>+148 %</strong> as a download category in 2025 (Sensor Tower, State of Mobile 2026)</li>
 <li>Local-first software had <strong>no usage data in 2019</strong> (Kleppmann et al.) and runs in production sync engines by 2026</li>
-<li>PayPal Beacon, 09.09.2013, announced to &quot;reinvent the in-store shopping experience&quot; – <strong>announcement, no date, no outcome</strong></li>
+<li>PayPal Beacon, 09.09.2013, announced to &quot;reinvent the in-store shopping experience&quot;: <strong>announcement, no date, no outcome</strong></li>
 <li>Berkowski (2014) asked whether mobile browsers could <strong>challenge the app architecture</strong>, and named no year</li>
 </ul>
-<p><strong>against the thesis – five finds</strong></p>
+<p><strong>against the thesis: five finds</strong></p>
 <ul>
 <li><strong>5.3 trn hours</strong> spent in apps in 2025, a record (Sensor Tower)</li>
 <li><strong>$167 bn</strong> consumer app spend in 2025, same source, same report</li>
 <li>ChatGPT&#39;s download share fell <strong>67 % → 47 %</strong> while Claude rose 1 % → 14 % (Forbes, 28.05.2026): the shift stays <strong>inside</strong> the AI category</li>
-<li>Forrester declared the super-app window closed on <strong>14.07.2023</strong> – the analogous thesis, with a dated verdict</li>
+<li>Forrester declared the super-app window closed on <strong>14.07.2023</strong>: the analogous thesis, with a dated verdict</li>
 <li>&quot;9 of 80 apps&quot;, a <strong>2019 number</strong>, still circulating undated: the weak find in this pile, and finding that out is the exercise</li>
 </ul>
+<div class="script-only">
 
+
+<p>The packet is the fallback for the camp research, and it works for self-study as well. All ten finds come from this deck and carry a date. Sort each one by kind before you weigh it: announcement, investment, demo or measured usage. Then decide which three you would present for each camp.</p>
+<p>A hint for the solution: the mixed quality is intended. The PayPal announcement of 2013 and the &quot;9 of 80 apps&quot; figure from 2019 are the weak finds, the Operator clip is a demo and no more, and the Sensor Tower figures are measured usage. Local-first sits in the for camp as a precedent, and like every precedent it settles nothing about agents.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-super-app" data-chunk-num="35">
+<article class="chunk chunk-free width-standard" id="reserve-super-app" data-chunk-num="38">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>5</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>8</i></span>
   
   <h2 class="chunk-heading">Prediction archaeology: the super-app thesis</h2>
   <p><strong>2019&#39;s super-app thesis had today&#39;s structure: capital, keynotes, no Western usage data.</strong></p>
@@ -2741,16 +2943,20 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>A <strong>precedent for the procedure</strong>: date it, source it, check it</li>
 <li>Same thesis structure <strong>one cycle earlier</strong>, different noun; you can run this check yourself</li>
 </ul>
+<div class="script-only">
 
+
+<p>The super-app thesis of 2019 had the structure the agent thesis has today: capital, keynotes, and no usage data from Western markets. On 14 July 2023 Forrester published the report &quot;The Super App Window Has Closed&quot; and with it gave the thesis a dated verdict. That proves nothing about agents. It shows the procedure at work one cycle earlier: date the claim, source it, check it. You can repeat that check on any thesis of the same shape.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-figure width-wide" id="fig-beacon-2014" data-chunk-num="36">
+<article class="chunk chunk-figure width-wide" id="fig-beacon-2014" data-chunk-num="39">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>6</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>9</i></span>
   
   <h2 class="chunk-heading">Beacons, 2013/14: shopBeacon and PayPal Beacon</h2>
   <p><figure class="figure-img" data-fig-id="beacon-2014"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" aria-labelledby="t d" id="psiINT-fig-5-root" role="img">
@@ -2838,7 +3044,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>The last example in this course&#39;s old Forms slides was headed &quot;Build truly mobile experiences (&#39;forget the web&#39;)&quot;: Walmart&#39;s Scan &amp; Go, Apple&#39;s EasyPay self-checkout, a QR-code toy store, and beacons. A beacon is a small Bluetooth Low Energy transmitter in a shop; the phone notices it and the app greets the customer, shows an offer or opens a payment. PayPal announced its Beacon on 9 September 2013 for hands-free in-store payment. The figure shows the idea: a transmitter on the shelf, and on the phone a greeting that nobody asked for. The slides carried it into the winter term 2025/26 without a date, and the claim that shopping apps would work this way never received one either.</p>
+<p>A beacon is a small Bluetooth Low Energy transmitter in a shop. The phone notices it, and the shop&#39;s app greets the customer, shows an offer or opens a payment. The drawing shows the idea: a transmitter on the shelf and, on the phone, a welcome card the customer never asked for. PayPal announced its Beacon on 9 September 2013 for hands-free payment in shops, and shopBeacon belonged to the same wave. In this course&#39;s old Forms slides the beacons came last in a series headed &quot;Build truly mobile experiences (&#39;forget the web&#39;)&quot;, after Walmart&#39;s Scan &amp; Go, Apple&#39;s EasyPay self-checkout and a toy store working with QR codes. The slides carried the idea into the winter term 2025/26 without a date, and the claim that shopping apps would work this way never received one either.</p>
 </div>
   
   
@@ -2846,9 +3052,9 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-dma-epic" data-chunk-num="37">
+<article class="chunk chunk-free width-standard" id="reserve-dma-epic" data-chunk-num="40">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>7</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>0</i></span>
   
   <h2 class="chunk-heading">Reserve: design that survives regime change</h2>
   <p><strong>The DMA case answers check no. 3 in the field.</strong></p>
@@ -2857,18 +3063,22 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>What happens to my design if the regime changes? <strong>The designer question</strong>, one cycle early.</li>
 <li>The <strong>criterion held in practice</strong> before it had a name. Draw this slide when check no. 3 needs a worked case.</li>
 </ul>
+<div class="script-only">
 
+
+<p>The third check asks what happens to your design if a claim turns out true and if it turns out false. The DMA case is a worked example: the Epic/Apple installation flow, reported by TechCrunch on 1 October 2025, was designed to hold whichever way the regulators decide. The criterion was in use in practice before this course gave it a name. Draw on the case when the third check needs an example from the field.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="fallback-fishbowl" data-chunk-num="38">
+<article class="chunk chunk-free width-standard" id="fallback-fishbowl" data-chunk-num="41">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>8</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>1</i></span>
   
-  <h2 class="chunk-heading">Fallbacks – the fishbowl</h2>
+  <h2 class="chunk-heading">Fallbacks: the fishbowl</h2>
   <ul>
 <li><strong>Under twelve people:</strong> the fishbowl becomes a role debate at the table (the scaling rule); the free chair survives as a principle, as the right to interject</li>
 <li>If the fishbowl turns into a cheering round, activate <strong>the skeptic&#39;s veto</strong>: at least three cards must land in &quot;more open than before&quot;; if the group finds none, the lecturer&#39;s own three go on the table</li>
@@ -2881,37 +3091,45 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="sparring-check" data-chunk-num="39">
+<article class="chunk chunk-free width-standard" id="sparring-check" data-chunk-num="42">
   
-  <span class="chunk-num" aria-hidden="true"><i>3</i><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>2</i></span>
   
   <h2 class="chunk-heading has-sub"><span class="hd-main">Sparring partner block</span> <span class="hd-sub">the check question</span></h2>
   <p><strong>Check question:</strong> Ask the model for current data on whether AI assistants are reducing app usage. Sort every offered item into the evidence-kinds map before accepting it: announcements will arrive dressed as data. If the model produces a usage-data point for substitution, open the source. As of August 2026 we could not find one, and checking whether that has changed is the exercise, freshly relevant every month.</p>
 <p><strong>Warning:</strong> This topic is where all the course&#39;s model-failure modes convene: recycled 2019 statistics with fresh dates, announcements cited as measurements, invented report titles, and a systematic lean toward the substitution narrative, told confidently in both directions. The vaccine is the full Topic 01 discipline plus the evidence-kinds map, and the honest label where the record is empty.</p>
+<div class="script-only">
 
+
+<p>The check question is a tool for the months after the semester. Ask a language model for current figures on whether AI assistants are cutting into app usage, and place every item it offers on the map of evidence kinds before you accept it. If it offers a usage-data point in favour of substitution, open the source; the research for this course had found none up to August 2026. The warning tells you what to expect: statistics from 2019 with fresh dates, announcements passed off as measurements, report titles that do not exist, and a lean towards the substitution story.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="sparring-prompts" data-chunk-num="40">
+<article class="chunk chunk-free width-standard" id="sparring-prompts" data-chunk-num="43">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>3</i></span>
   
   <h2 class="chunk-heading has-sub"><span class="hd-main">Sparring partner block</span> <span class="hd-sub">the deepening prompts</span></h2>
   <p><strong>Deepening prompt 1 (the full drill):</strong> &quot;Here is my dated 2030 prediction with falsification criterion: [paste your final task]. Attack it three ways: find the strongest counter-evidence with real sources, show where my falsification criterion is too soft to ever trigger, and tell me which evidence kind (announcement vs. usage) my supporting sources belong to – and what that implies.&quot;</p>
 <p><strong>Deepening prompt 2 (obsolescence check):</strong> &quot;Assume AI agents largely replace app UIs by 2030. Walk through these thirteen course conflicts [paste the list] and argue for each: obsolete, unchanged, or intensified – with the mechanism. Then argue the reverse assumption. Where your two answers agree, tell me why that conflict survives either future.&quot;</p>
+<div class="script-only">
 
+
+<p>Both prompts are for self-study after the session, since AI was excluded from the fishbowl on. The first attacks your final task from three sides: the strongest counter-evidence, a falsification criterion so soft that it never fires, and the evidence kind of your own sources. The second runs the thirteen conflicts through both futures; a conflict on which both answers agree survives either outcome. Check every source the model names before you use it.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="ausblick-think-further" data-chunk-num="41">
+<article class="chunk chunk-free width-standard" id="ausblick-think-further" data-chunk-num="44">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>1</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>4</i></span>
   
   <h2 class="chunk-heading">To think further</h2>
   <ul>
@@ -2920,33 +3138,41 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>Which mainstream prediction of your own field deserves <strong>the three checks</strong> next, and why has nobody run them?</li>
 <li>The question you took from the last round: what would it take, concretely, for you to <strong>still be working on it in 2030</strong>?</li>
 </ul>
+<div class="script-only">
 
+
+<p>These questions are for after the semester, and the script gives no answers to them. For the first, hold the bet on the slide against your own sorting of the thirteen cards. For the last, start from the sentence you said in the last round.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="lit-sources" data-chunk-num="42">
+<article class="chunk chunk-free width-wide" id="lit-sources" data-chunk-num="45">
   
-  <span class="chunk-num" aria-hidden="true"><i>4</i><i>2</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>4</i><i>5</i></span>
   
   <h2 class="chunk-heading">Sources</h2>
-  <p>Sensor Tower (Jan. 2026). State of Mobile 2026. – 5.3 trn hours, $167 bn consumer spend, AI category +148 %.</p>
-<p>Forbes (28.05.2026). ChatGPT&#39;s declining share of AI-app downloads; Claude&#39;s rise. Data: Sensor Tower/Similarweb – the 47 %.</p>
-<p>Forrester (14.07.2023). The Super App Window Has Closed. – prediction archaeology, one cycle earlier.</p>
-<p>Kleppmann, M., et al. (2019). Local-first software. Ink &amp; Switch. – the counter-example: unsupported ≠ inconsequential.</p>
-<p>Berkowski, G. (2014). How to Build a Billion Dollar App. Piatkus. – via course slides &quot;01 Billion Dollar App&quot; (WS 2025/26).</p>
-<p>PayPal (09.09.2013). PayPal Beacon To Reinvent the In-store Shopping Experience. – screens via &quot;07 Forms&quot; (WS 2025/26).</p>
+  <p>Sensor Tower (Jan. 2026). State of Mobile 2026 (5.3 trn hours, $167 bn consumer spend, AI category +148 %).</p>
+<p>Forbes (28.05.2026). ChatGPT&#39;s declining share of AI-app downloads; Claude&#39;s rise. Data: Sensor Tower/Similarweb (the 47 %).</p>
+<p>Forrester (14.07.2023). The Super App Window Has Closed (prediction archaeology, one cycle earlier).</p>
+<p>Kleppmann, M., et al. (2019). Local-first software. Ink &amp; Switch (the counter-example: unsupported ≠ inconsequential).</p>
+<p>Berkowski, G. (2014). How to Build a Billion Dollar App. Piatkus. Via course slides &quot;01 Billion Dollar App&quot; (WS 2025/26).</p>
+<p>PayPal (09.09.2013). PayPal Beacon To Reinvent the In-store Shopping Experience. Screens via &quot;07 Forms&quot; (WS 2025/26).</p>
 <p>Global Stats (02.07.2023). Smartphone Market Share by Vendor (2010–2023). YouTube, StatCounter data.</p>
 <p>Nokia (25.04.2014). Sale of Devices &amp; Services business to Microsoft completed.</p>
-<p>Microsoft (28.02.2025). Moving from Skype to Microsoft Teams. – Skype retired 05.05.2025.</p>
-<p>TechCrunch (01.10.2025). Epic/Apple installation flow. – design that survives regime change (reserve slide).</p>
-<p>The thirteen conflict cards and the group&#39;s sorting – primary source: this course; wall photo in Moodle.</p>
-<p>The final task (dated prediction) and its archive – collected on the Padlet, column T13; visible to the 2030 cohort – posted without your name.</p>
+<p>Microsoft (28.02.2025). Moving from Skype to Microsoft Teams (Skype retired 05.05.2025).</p>
+<p>TechCrunch (01.10.2025). Epic/Apple installation flow (design that survives regime change, reserve slide).</p>
+<p>The thirteen conflict cards and the group&#39;s sorting: primary source, this course; wall photo in Moodle.</p>
+<p>The final task (dated prediction) and its archive: collected on the Padlet, column T13, without your name; visible to the 2030 cohort.</p>
 <p>[Agent quote of the season, with source – updated before every run; this entry goes stale within a season.]</p>
 <p>[Source missing – constitutive, as of Aug. 2026: no reliable usage-data evidence for the substitution thesis; re-checked monthly, the path is in the sparring block.]</p>
+<div class="script-only">
 
+
+<p>Every source the deck uses is listed with its date. Two entries stand in brackets on purpose. The quote of the season ages by design and is replaced before every run. The other entry records the gap in the evidence: as of August 2026 no reliable usage data supports the substitution thesis [SOURCE MISSING], and the check is repeated every month along the path in the sparring block.</p>
+</div>
   
   
   

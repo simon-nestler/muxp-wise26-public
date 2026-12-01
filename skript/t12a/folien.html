@@ -1730,6 +1730,20 @@ strong { color: var(--ink); }
   border-bottom: 0.5pt solid var(--rule);
 }
 
+/* Kästen, Quellenzeile und Textmarker aus der Projektion (Klassen aus
+   build-thi.js): im Skript ruhiger, aber erkennbar dieselben. */
+blockquote.thi-aufloesung,
+blockquote.thi-prompt {
+  margin: 0.8em 0;
+  padding: 0.5em 0.9em;
+  border-left: 3pt solid #fcd430;
+  background: #f5f3ee;
+}
+blockquote.thi-prompt { border-left-color: #3391ff; background: #e2eefc; }
+blockquote:is(.thi-aufloesung, .thi-prompt) p { margin: 0; }
+p.thi-quelle { font-size: 0.85em; color: var(--ink-soft); }
+mark { background: linear-gradient(transparent 55%, #fcd430 55%, #fcd430 92%, transparent 92%); color: inherit; }
+
 </style>
 <style>.script-only,.annot-box,.annot-add{display:none!important}</style></head>
 <body data-slide-nums="horizontal"  data-marginalia="margin" data-reader="on">
@@ -1738,11 +1752,11 @@ strong { color: var(--ink); }
   <div class="rd-head"><span class="rd-label">Contents</span><button type="button" class="rd-close" aria-label="Close contents">×</button></div>
   <ol class="rd-list">
 <li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#opening">Opening</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-1" aria-label="Slides in this part: Opening"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-1"><li><a href="#karte-semester" data-rd="karte-semester"><span class="rd-num">2</span><span class="rd-text">Where we stand</span></a></li><li><a href="#these-core-conflict" data-rd="these-core-conflict"><span class="rd-num">3</span><span class="rd-text">In the final presentation I examine the trace that building left in your thinking: your decisions, your discards, and what they cost.</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#two-answers">Two answers, one question</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-2" aria-label="Slides in this part: Two answers, one question"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-2"><li><a href="#frage-two-answers" data-rd="frage-two-answers"><span class="rd-num">4</span><span class="rd-text">Two answers to the same final-presentation question – which one do you believe?</span></a></li><li><a href="#vergleich-smooth-vs-trace" data-rd="vergleich-smooth-vs-trace"><span class="rd-num">5</span><span class="rd-text">Why the smooth answer loses</span></a></li><li><a href="#these-last-unforgeable" data-rd="these-last-unforgeable"><span class="rd-num">6</span><span class="rd-text">Only you can say &quot;we discarded that, because…&quot; about your project, and that sentence is what I listen for.</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#anatomy">The anatomy of a defense</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-3" aria-label="Slides in this part: The anatomy of a defense"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-3"><li><a href="#fig-anatomy-chain" data-rd="fig-anatomy-chain"><span class="rd-num">7</span><span class="rd-text">The anatomy of a defense</span></a></li><li><a href="#kern-question-types" data-rd="kern-question-types"><span class="rd-num">8</span><span class="rd-text">The three question types that separate memorized from thought</span></a></li><li><a href="#kern-moderation-moves" data-rd="kern-moderation-moves"><span class="rd-num">9</span><span class="rd-text">Moderation: the forgotten half</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#inversion">Task inversion</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-4" aria-label="Slides in this part: Task inversion"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-4"><li><a href="#challenge-task-inversion" data-rd="challenge-task-inversion"><span class="rd-num">10</span><span class="rd-text">Task inversion – write the presentation questions</span></a></li><li><a href="#kern-question-quality" data-rd="kern-question-quality"><span class="rd-num">11</span><span class="rd-text">Question quality check</span></a></li><li><a href="#arbeit-task-inversion" data-rd="arbeit-task-inversion"><span class="rd-num">12</span><span class="rd-text">Task inversion – 35:00</span></a></li><li><a href="#wand-pool-grows" data-rd="wand-pool-grows"><span class="rd-num">13</span><span class="rd-text">Resolution: the pool grows</span></a></li><li><a href="#pool-open" data-rd="pool-open"><span class="rd-num">14</span><span class="rd-text">The pool, from today</span></a></li><li><a href="#fig-anchor-sheet" data-rd="fig-anchor-sheet"><span class="rd-num">15</span><span class="rd-text">The anchor sheet</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#closing">Closing and bridge</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-5" aria-label="Slides in this part: Closing and bridge"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-5"><li><a href="#sicherung-anatomy" data-rd="sicherung-anatomy"><span class="rd-num">16</span><span class="rd-text">What counts in the assessment today</span></a></li><li><a href="#frage-unsettled" data-rd="frage-unsettled"><span class="rd-num">17</span><span class="rd-text">Does your defense hold?</span></a></li><li><a href="#challenge-bridge-prediction" data-rd="challenge-bridge-prediction"><span class="rd-num">18</span><span class="rd-text">Until Topic 13: one dated prediction</span></a></li><li><a href="#danke" data-rd="danke"><span class="rd-num">19</span><span class="rd-text">Thank you</span></a></li></ol></li>
-<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#appendix">Appendix</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-6" aria-label="Slides in this part: Appendix"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-6"><li><a href="#fallback-task-inversion" data-rd="fallback-task-inversion"><span class="rd-num">20</span><span class="rd-text">Fallbacks – task inversion</span></a></li><li><a href="#reserve-horizon-example" data-rd="reserve-horizon-example"><span class="rd-num">21</span><span class="rd-text">Reserve – an expected-answer horizon, filled in</span></a></li><li><a href="#reserve-moderation-card" data-rd="reserve-moderation-card"><span class="rd-num">22</span><span class="rd-text">Reserve – moderation emergency card</span></a></li><li><a href="#reserve-two-answers" data-rd="reserve-two-answers"><span class="rd-num">23</span><span class="rd-text">Reserve – the two answers, for re-reading</span></a></li><li><a href="#reserve-rebuilds" data-rd="reserve-rebuilds"><span class="rd-num">24</span><span class="rd-text">Reserve – rebuilds: knowledge → trace</span></a></li><li><a href="#reserve-recorded-run" data-rd="reserve-recorded-run"><span class="rd-num">25</span><span class="rd-text">Self-study – the recorded run</span></a></li><li><a href="#sparring-block" data-rd="sparring-block"><span class="rd-num">26</span><span class="rd-text">Sparring partner block</span></a></li><li><a href="#weiterdenken" data-rd="weiterdenken"><span class="rd-num">27</span><span class="rd-text">To think further</span></a></li><li><a href="#lit-sources" data-rd="lit-sources"><span class="rd-num">28</span><span class="rd-text">Sources</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#two-answers">Two answers, one question</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-2" aria-label="Slides in this part: Two answers, one question"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-2"><li><a href="#frage-two-answers" data-rd="frage-two-answers"><span class="rd-num">4</span><span class="rd-text">Two answers to the same final-presentation question: which one do you believe?</span></a></li><li><a href="#vergleich-smooth-vs-trace" data-rd="vergleich-smooth-vs-trace"><span class="rd-num">5</span><span class="rd-text">Two answers: why the smooth one loses</span></a></li><li><a href="#these-last-unforgeable" data-rd="these-last-unforgeable"><span class="rd-num">6</span><span class="rd-text">Only you can say &quot;we discarded that, because…&quot; about your project, and that sentence is what I listen for.</span></a></li><li><a href="#lernziele-t12a" data-rd="lernziele-t12a"><span class="rd-num">7</span><span class="rd-text">Topic 12 · Learning objectives</span></a></li><li><a href="#leitfragen-t12a" data-rd="leitfragen-t12a"><span class="rd-num">8</span><span class="rd-text">Four questions for today</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#anatomy">The anatomy of a defense</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-3" aria-label="Slides in this part: The anatomy of a defense"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-3"><li><a href="#fig-anatomy-chain" data-rd="fig-anatomy-chain"><span class="rd-num">9</span><span class="rd-text">Anatomy of a defense: four links</span></a></li><li><a href="#kern-question-types" data-rd="kern-question-types"><span class="rd-num">10</span><span class="rd-text">Follow-up questions: three types</span></a></li><li><a href="#kern-moderation-moves" data-rd="kern-moderation-moves"><span class="rd-num">11</span><span class="rd-text">Moderation: the forgotten half</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#inversion">Task inversion</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-4" aria-label="Slides in this part: Task inversion"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-4"><li><a href="#challenge-task-inversion" data-rd="challenge-task-inversion"><span class="rd-num">12</span><span class="rd-text">Task inversion: write the presentation questions</span></a></li><li><a href="#vergleich-trace-vs-knowledge" data-rd="vergleich-trace-vs-knowledge"><span class="rd-num">13</span><span class="rd-text">Question quality: trace or knowledge</span></a></li><li><a href="#arbeit-task-inversion" data-rd="arbeit-task-inversion"><span class="rd-num">14</span><span class="rd-text">Task inversion: 35 minutes</span></a></li><li><a href="#wand-pool-grows" data-rd="wand-pool-grows"><span class="rd-num">15</span><span class="rd-text">Resolution: the pool grows</span></a></li><li><a href="#pool-open" data-rd="pool-open"><span class="rd-num">16</span><span class="rd-text">Question pool: open from today</span></a></li><li><a href="#fig-anchor-sheet" data-rd="fig-anchor-sheet"><span class="rd-num">17</span><span class="rd-text">Anchor sheet: four looks</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#closing">Closing and bridge</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-5" aria-label="Slides in this part: Closing and bridge"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-5"><li><a href="#leitfragen-antwort-t12a" data-rd="leitfragen-antwort-t12a"><span class="rd-num">18</span><span class="rd-text">The four questions for today, answered</span></a></li><li><a href="#sicherung-anatomy" data-rd="sicherung-anatomy"><span class="rd-num">19</span><span class="rd-text">Defending your design</span></a></li><li><a href="#frage-unsettled" data-rd="frage-unsettled"><span class="rd-num">20</span><span class="rd-text">Does your defense hold?</span></a></li><li><a href="#challenge-bridge-prediction" data-rd="challenge-bridge-prediction"><span class="rd-num">21</span><span class="rd-text">Until Topic 13: one dated prediction</span></a></li><li><a href="#danke" data-rd="danke"><span class="rd-num">22</span><span class="rd-text">Thank you</span></a></li></ol></li>
+<li class="rd-group"><div class="rd-part-row"><a class="rd-part" href="#appendix">Appendix</a><button type="button" class="rd-fold" aria-expanded="false" aria-controls="psiINT-rd-part-6" aria-label="Slides in this part: Appendix"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M3.5 2 L6.5 5 L3.5 8"/></svg></button></div><ol id="psiINT-rd-part-6"><li><a href="#fallback-task-inversion" data-rd="fallback-task-inversion"><span class="rd-num">23</span><span class="rd-text">Fallbacks: task inversion</span></a></li><li><a href="#reserve-horizon-example" data-rd="reserve-horizon-example"><span class="rd-num">24</span><span class="rd-text">Reserve: an expected-answer horizon, filled in</span></a></li><li><a href="#reserve-moderation-card" data-rd="reserve-moderation-card"><span class="rd-num">25</span><span class="rd-text">Reserve: moderation emergency card</span></a></li><li><a href="#reserve-two-answers" data-rd="reserve-two-answers"><span class="rd-num">26</span><span class="rd-text">Reserve: the two answers, for re-reading</span></a></li><li><a href="#reserve-rebuilds" data-rd="reserve-rebuilds"><span class="rd-num">27</span><span class="rd-text">Reserve: rebuilds, knowledge → trace</span></a></li><li><a href="#reserve-recorded-run" data-rd="reserve-recorded-run"><span class="rd-num">28</span><span class="rd-text">Self-study: the recorded run</span></a></li><li><a href="#sparring-block" data-rd="sparring-block"><span class="rd-num">29</span><span class="rd-text">Sparring partner block</span></a></li><li><a href="#weiterdenken" data-rd="weiterdenken"><span class="rd-num">30</span><span class="rd-text">To think further</span></a></li><li><a href="#lit-sources" data-rd="lit-sources"><span class="rd-num">31</span><span class="rd-text">Sources</span></a></li></ol></li>
   </ol>
   <div class="rd-view"><div class="rd-view-row"><span class="rd-view-label" aria-hidden="true">Page</span><div class="rd-seg" role="group" aria-label="Page"><button type="button" data-set-scheme="auto" aria-pressed="false">Auto</button><button type="button" data-set-scheme="light" aria-pressed="false">Light</button><button type="button" data-set-scheme="dark" aria-pressed="false">Dark</button></div></div><div class="rd-view-row"><span class="rd-view-label" aria-hidden="true">Text</span><div class="rd-seg" role="group" aria-label="Text"><button type="button" data-set-face="serif" aria-pressed="false">Serif</button><button type="button" data-set-face="sans" aria-pressed="false">Sans</button></div></div></div>
   <div class="rd-foot" data-reader-slot="tools"></div>
@@ -1752,11 +1766,15 @@ strong { color: var(--ink); }
 <article class="chunk chunk-title" data-cover="classic" data-chunk-num="1" id="title">
   
   <span class="chunk-num" aria-hidden="true"><i>1</i></span>
-  <div class="thi-etappe">Topic 12 · Defending your design</div><h1 class="title-main">Defending your design</h1>
+  <div class="thi-etappe">Topic 12</div><h1 class="title-main">Defending your design</h1>
     
     
     <p class="title-presenter">Prof. Dr. Simon Nestler</p>
-    <div class="title-info"><p>Topic 12 of 13 · Lecture · AI role today: sparring partner</p></div>
+    <div class="script-only">
+
+
+<p>Today the AI is your sparring partner, and only in the task inversion. You may test the presentation questions you write on a model, and you should: a question that a model answers well checks what anyone can look up, not what you did in your project. The answers are a different matter. No model comes with you into the final presentation, so every answer you prepare has to stand without one.</p>
+</div>
   
 </article>
 </section>
@@ -1785,7 +1803,7 @@ strong { color: var(--ink); }
   <h2 class="chunk-heading">Where we stand</h2>
   <p><figure class="figure-img" data-fig-id="semester-map"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 851" aria-labelledby="t d" id="psiINT-fig-1-root" role="img">
   <title id="psiINT-fig-1-t">The semester at a glance: 13 topics, one 90-minute lecture each, two anchors, five exercise double sessions U1 to U5, graded parts A to C and the seminar paper, week 14 as illness makeup date</title>
-  <desc id="psiINT-fig-1-d">Highlighted (yellow frame, tag TODAY): field 11. Thirteen numbered topic cells in three rows, read left to right: 1 Claims and their sources; 2 Patterns as a language; 3 Severity, formula and rubric; 4 The fidelity decision; 5 Building with the machine; 6 Anchor I, the audit lab; 7 Friction by design; 8 Notifications, designing against the filter; 9 Offline states and sync conflicts, droppable first; 10 Dark patterns, naming and judging; 11 Anchor II, the Brussels hearing; 12 Defending your design, droppable second; 13 Apps and the agent thesis. Topics 6 and 11 are dark anchors. Blue tags below the rows mark the exercise double sessions, each merging two topics: U1 topics 1 and 2, U2 3 and 4, U3 5 and 6, U4 7 and 8, U5 9 and 10. A dashed cell marks week 14, the illness makeup date for the final presentation. Yellow tags mark the milestones: exposé in week 5, interim state in week 10, final presentation (Parts A to C, staged from October to January).</desc>
+  <desc id="psiINT-fig-1-d">Highlighted (yellow frame, tag TODAY): field 11. Thirteen numbered topic cells in three rows, read left to right: 1 Claims and their sources; 2 Patterns as a language; 3 Severity, formula and rubric; 4 The fidelity decision; 5 Building with the machine; 6 The audit lab; 7 Friction by design; 8 Notifications, designing against the filter; 9 Offline states and sync conflicts, droppable first; 10 Dark patterns, naming and judging; 11 Anchor II, the Brussels hearing; 12 Defending your design, droppable second; 13 Apps and the agent thesis. Topics 6 and 11 are dark anchors. Blue tags below the rows mark the exercise double sessions, each merging two topics: U1 topics 1 and 2, U2 3 and 4, U3 5 and 6, U4 7 and 8, U5 9 and 10. A dashed cell marks week 14, the illness makeup date for the final presentation. Yellow tags mark the milestones: exposé in week 5, interim state in week 10, final presentation (Parts A to C, staged from October to January).</desc>
   <style>@scope (svg#psiINT-fig-1-root) {
 text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill: #031121; }
     .num { font-size: 24px; font-weight: 700; }
@@ -1823,8 +1841,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <text class="tt" x="812" y="182">the machine</text>
   <rect x="980" y="95" width="176" height="125" rx="10" fill="#1a2f6e"/>
   <text class="numw" x="1000" y="129">6</text>
-  <text class="ttw" x="1000" y="159">Anchor I:</text>
-  <text class="ttw" x="1000" y="182">the audit lab</text>
+  <text class="ttw" x="1000" y="159">The audit lab</text>
   <rect x="40" y="330" width="176" height="125" rx="10" fill="#e2eefc"/>
   <text class="num" x="60" y="364">7</text>
   <text class="tt" x="60" y="394">Friction</text>
@@ -1897,8 +1914,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>Week 12 of 14 · Topic 12 of 13 – the assessment promise from week 1, redeemed. After the hearing the semester turns from the foreign case to your own defense. The question pool your final presentation draws from is built today, in this room. Today: two answers, one question · the anatomy of a defense · task inversion, where you write the presentation questions · then the resolution, where the pool grows and opens. Bloom level 5–6, for LO 6 and LO 2. After this, Topic 13 closes the semester.</p>
-<p>What you should already know is your own material, assembled: the iteration protocol with its discards (Topic 5, Exercise U3), the audit element with your written responses (Topic 6), the renunciation sentence (Topic 8), the triple filing (Topic 10), the blind spot you named in your fidelity block (Topic 4, sheet U2, presented in Part B). Part C, your final presentation, carries the module handbook&#39;s formal frame: 30 minutes, presentation plus moderated discussion, graded as one performance with the seminar paper – Parts A and B, earlier in the semester, are the graded checkpoints on the way there. From Topic 11 you bring the negotiation structure (position, evidence, weakness, counterargument), which this topic applies to one person at a time, and the core-argument slide from its bridge if you drafted one.</p>
+<p>Week 12 of 14, Topic 12 of 13. The assessment promise from week 1 is redeemed with this topic: the question pool for your final presentation opens. When the topic runs as a session, you write questions for it yourselves. The session opens with two answers to the same question and a vote. Then come the anatomy of a defense, the three follow-up types and the craft of moderation. Most of the time goes to the task inversion, in which teams write presentation questions, and to the resolution, in which the group sharpens them and the pool opens. The work sits at Bloom level 5–6 and serves LO 6 and LO 2. After this, Topic 13 closes the semester.</p>
+<p>In a term without a session for Topic 12, as in winter term 2026/27, work through this script in its order and rehearse with your team on your own. The interim skill for the final presentation (mxup-defense-rehearsal) runs a mock Q&amp;A along the anatomy of a defense, and the Mock Final Presentation describes a practice round that two teams of three hold themselves, outside lectures and exercises, with the anchor sheet.</p>
+<h3>What you should already know</h3>
+<p>You need your own material from the semester, assembled in one place: the iteration protocol with its discards (Topic 5, Exercise U3), the audit element with your written responses (Topic 6), the renunciation sentence (Topic 8), the triple filing (Topic 10) and the blind spot you named in your fidelity block (Topic 4, sheet U2, presented in Part B).</p>
+<p>The formal frame comes from the module handbook. Part C, your final presentation, lasts 30 minutes, a presentation plus a moderated discussion, and it is graded as one performance with the seminar paper. Parts A and B, earlier in the semester, were the graded checkpoints on the way. From Topic 11 you bring the structure position, evidence, weakness, counterargument; today it is applied to one person at a time. Read the two chains side by side: the position becomes the claim, evidence stays evidence, the weakness becomes the limit, and the price is new. If you drafted the core-argument slide from that bridge, keep it at hand.</p>
 </div>
   
   
@@ -1914,7 +1934,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <div class="script-only">
 
 
-<p>Models write fluent text and build plausible prototypes on request, so neither proves that anyone thought. What remains assessable is the trace: decisions, discards, prices, the residue that real building leaves in a real mind. Faking that residue is expensive, <em>for now</em>. The assessment promise from week 1 rests on it, and the final presentation is built to find it – with the anatomy of a defense (claim → evidence → limit → price), with three question types that separate memorized from thought, and in moderation, the graded half of your thirty minutes that is easy to forget. Today the group writes the presentation questions itself, with expected-answer horizons, and sharpens them until only the trace can answer. The best go openly into the real pool.</p>
+<p>Models write fluent text and build plausible prototypes on request, so neither proves that anyone thought. What remains assessable is what real building leaves behind in a real mind: the decisions you took, the alternatives you dropped and the cost of each. Faking that residue is expensive, <em>for now</em>, and the assessment promise from week 1 rests on it. The final presentation is built to find it. Today you learn to show it, and you write the questions that look for it.</p>
 </div>
   
   
@@ -1934,8 +1954,13 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   <span class="chunk-num" aria-hidden="true"><i>4</i></span>
   <span class="chunk-label">question</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Two answers to the same final-presentation question – which one do you believe?</span> <span class="hd-sub">vote by show of hands</span></h2>
-  
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Two answers to the same final-presentation question: which one do you believe?</span> <span class="hd-sub">vote by show of hands</span></h2>
+  <div class="script-only">
+
+
+<p>Question: Two answers to the same final-presentation question: which one do you believe?</p>
+<p>In a session, two anonymized answers to one question are played or read out, and everyone votes by show of hands. The first answer is complete, well-formed and free of errors. The second stumbles once, says &quot;we discarded that, because…&quot;, and goes on. The smooth answer never wins this vote. Decide for yourself before you read on, and note what made you trust one answer more than the other. [OFFEN: die zwei Antworten auf dieselbe Frage für die Abschlusspräsentation vorbereitet und anonymisiert ausformulieren – vorgespielt oder vorgelesen; die Kurzfassung als Reserve-Folie steht im Anhang. Nie ein toter Bildverweis – diese Textfolie trägt.]</p>
+</div>
   
   
   
@@ -1946,7 +1971,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   <span class="chunk-num" aria-hidden="true"><i>5</i></span>
   
-  <h2 class="chunk-heading">Why the smooth answer loses</h2>
+  <h2 class="chunk-heading">Two answers: why the smooth one loses</h2>
   <p><strong>Smooth</strong></p>
 <ul>
 <li>complete, well-formed, flawless, and it <strong>smells of reconstruction</strong></li>
@@ -1963,7 +1988,8 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>A smooth answer can be rebuilt from the documents alone. Fidelity block, protocol and prototype hold every decision in its finished form, and since 2023 any model given those files will write the same well-formed account. What the files do not hold is the path: the alternative you dropped in Topic 5 and your reason for dropping it. An answer that stumbles over &quot;we discarded that, because…&quot; draws on that path, and nobody else has access to it. Graders react the way the room just did, usually without putting a name to it. The final presentation examines the trace for that reason, and the reason holds only until models learn to fake the path.</p>
+<p>The smooth answer loses because it can be rebuilt from the documents alone. Fidelity block, protocol and prototype hold every decision in its finished form, and since 2023 any model given those files will write the same well-formed account. What the files do not hold is the path: the alternative you dropped in Topic 5 and your reason for dropping it. An answer that stumbles over &quot;we discarded that, because…&quot; draws on that path, and nobody else has access to it. Graders react as the vote did, usually without putting a name to it.</p>
+<p>That is why the final presentation examines the trace, and the reason holds only until models learn to fake the path. Polish in English is not the measure. A plain sentence that names what you dropped, and why, carries more than a perfect paragraph that names nothing.</p>
 </div>
   
   
@@ -1976,7 +2002,71 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <span class="chunk-num" aria-hidden="true"><i>6</i></span>
   <span class="chunk-label">principle</span>
   <h2 class="chunk-heading">Only you can say &quot;we discarded that, because…&quot; about your project, and that sentence is what I listen for.</h2>
+  <div class="script-only">
+
+
+<p>The sentence needs two things that exist only with you: the alternative you dropped and the reason you dropped it. Anyone can claim a decision. Saying what it replaced, and why, requires having been there when it was replaced. In the final presentation I listen for this sentence about your own project, and it can be prepared: the iteration protocol from Topic 5 holds the raw material.</p>
+</div>
   
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-standard" id="lernziele-t12a" data-chunk-num="7">
+  
+  <span class="chunk-num" aria-hidden="true"><i>7</i></span>
+  
+  <h2 class="chunk-heading">Topic 12 · Learning objectives</h2>
+  <p><strong>After this topic you can defend a design decision by its trace and lead the discussion around it (LO 6, LO 2).</strong></p>
+<ul>
+<li>Build a defense from <strong>claim, evidence, limit and price</strong>, with your discarded alternative as the price (LO 2)</li>
+<li>Hear which link a <strong>follow-up question</strong> tests, and answer that link (LO 6)</li>
+<li>Lead the discussion with <strong>three moderation moves</strong> (LO 6)</li>
+<li>Rebuild a knowledge question into a <strong>trace question</strong> with an expected-answer horizon (LO 6)</li>
+</ul>
+<div class="script-only">
+
+
+<h3>Learning objectives</h3>
+<p>After this topic you can</p>
+<ul>
+<li>defend one of your design decisions in four links, from the claim through its evidence and its limit to its price, the alternative you dropped (LO 2),</li>
+<li>recognize what a follow-up question in your final presentation is aiming at, and answer exactly there (LO 6),</li>
+<li>lead the discussion part of your final presentation by sorting questions, taking their stronger reading and parking questions with a promise to come back (LO 6),</li>
+<li>turn a question that a model answers well into one that only your own work can answer, and write down what a strong and a weak answer to it contain (LO 6).</li>
+</ul>
+<p>They return at the end of the topic, on the assessment slide, as the question pool, the price question and the anchor sheet.</p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-free width-wide" id="leitfragen-t12a" data-chunk-num="8">
+  
+  <span class="chunk-num" aria-hidden="true"><i>8</i></span>
+  
+  <h2 class="chunk-heading">Four questions for today</h2>
+  <ol>
+<li>Where does a defense tip, and why there?</li>
+<li>Who leads the discussion in your final presentation?</li>
+<li>How can you tell a question that tests something from one that tests nothing?</li>
+<li>You can read every question in advance: why does that not make you safe?</li>
+</ol>
+<div class="script-only">
+
+
+<h3>Four questions for today</h3>
+<p>Four questions run through this topic. Each is answered where the answer falls, and all four come back, answered, at the end.</p>
+<ol>
+<li>Where does a defense tip, and why there?</li>
+<li>Who leads the discussion in your final presentation?</li>
+<li>How can you tell a question that tests something from one that tests nothing?</li>
+<li>You can read every question in advance: why does that not make you safe?</li>
+</ol>
+</div>
   
   
   
@@ -1991,14 +2081,14 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-figure width-wide" id="fig-anatomy-chain" data-chunk-num="7">
+<article class="chunk chunk-figure width-wide" id="fig-anatomy-chain" data-chunk-num="9">
   
-  <span class="chunk-num" aria-hidden="true"><i>7</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>9</i></span>
   
-  <h2 class="chunk-heading">The anatomy of a defense</h2>
+  <h2 class="chunk-heading">Anatomy of a defense: four links</h2>
   <p><figure class="figure-img" data-fig-id="anatomy-chain"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" aria-labelledby="t d" id="psiINT-fig-2-root" role="img">
-  <title id="psiINT-fig-2-t">The anatomy of a defense: claim, evidence, limit, price – and the question type that tests each link</title>
-  <desc id="psiINT-fig-2-d">Four linked boxes in a chain: claim (one sentence, your design decision), evidence (source, test, audit finding, protocol line), limit (where it does not hold – the blind spot, Topic 4) and price (what it cost – the discarded alternative, Topic 5, highlighted in yellow). Under the last three boxes, the follow-up question that tests each link: how would you notice you were wrong (evidence), what if X changes (limit), why not otherwise (price).</desc>
+  <title id="psiINT-fig-2-t">The anatomy of a defense: claim, evidence, limit, price, and the question type that tests each link</title>
+  <desc id="psiINT-fig-2-d">Four linked boxes in a chain: claim (one sentence, your design decision), evidence (source, test, audit finding, protocol line), limit (where it does not hold: the blind spot, Topic 4) and price (what it cost: the discarded alternative, Topic 5, highlighted in yellow). Under the last three boxes, the follow-up question that tests each link: how would you notice you were wrong (evidence), what if X changes (limit), why not otherwise (price).</desc>
   <style>@scope (svg#psiINT-fig-2-root) {
 text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill: #031121; }
     .h { font-size: 27px; font-weight: 700; fill: #ffffff; }
@@ -2014,7 +2104,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <!-- Claim -->
   <rect x="40" y="110" width="250" height="150" fill="#1a2f6e"/>
   <text class="h" x="60" y="155">Claim</text>
-  <text class="sub" x="60" y="192">one sentence –</text>
+  <text class="sub" x="60" y="192">one sentence:</text>
   <text class="sub" x="60" y="218">your design decision</text>
 
   <!-- Evidence -->
@@ -2026,13 +2116,13 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <!-- Limit -->
   <rect x="620" y="110" width="250" height="150" fill="#1a2f6e"/>
   <text class="h" x="640" y="155">Limit</text>
-  <text class="sub" x="640" y="192">where it does not hold –</text>
+  <text class="sub" x="640" y="192">where it does not hold:</text>
   <text class="sub" x="640" y="218">the blind spot (Topic 4)</text>
 
   <!-- Price -->
   <rect x="910" y="110" width="250" height="150" fill="#fcd430"/>
   <text class="h-dark" x="930" y="155">Price</text>
-  <text class="sub-dark" x="930" y="192">what it cost – the discarded</text>
+  <text class="sub-dark" x="930" y="192">what it cost: the discarded</text>
   <text class="sub-dark" x="930" y="218">alternative (Topic 5)</text>
 
   <!-- Arrows -->
@@ -2051,15 +2141,18 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <text class="hint-b" x="930" y="310">tested by:</text>
   <text class="hint" x="930" y="336">"Why not otherwise?"</text>
 
-  <text class="hint" x="60" y="336">four links – every follow-up</text>
+  <text class="hint" x="60" y="336">four links: every follow-up</text>
   <text class="hint" x="60" y="360">question sorts into one</text>
 </svg></figure></p>
-<p><strong>Every follow-up question sorts into one of the four links.</strong> Limit and price catch the candidates who prepared only claim and evidence.</p>
-<p>All four are semester material: claim – your decision · evidence – source, test, audit finding, protocol line · limit – the blind spot (Topic 04) · price – the discarded alternative (Topic 05).</p>
+<p><strong>All four links are semester material.</strong></p>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 1</strong> At limit and above all at price, because only your blind spot and your discarded alternative answer those questions.</p>
+</blockquote>
 <div class="script-only">
 
 
-<p>None of the four links is new; the semester has already made you produce each one. The claim is a design decision in one sentence. Its evidence is whatever warrants it: a source, a test, an audit finding, a line from your iteration protocol. The limit is the blind spot you named in your fidelity block on sheet U2, building on Topic 4, and the price is the alternative you discarded in Topic 5. Listen to any follow-up question with these four in mind and it lands on one of them. A candidate who prepared claim and evidence and stopped there meets the limit question unprepared, and whoever grades sees that moment happen.</p>
+<p>None of the four links is new; the semester has already made you produce each one. The claim is a design decision in one sentence. Its evidence is whatever warrants it: a source, a test, an audit finding, a line from your iteration protocol. The limit is the blind spot you named in your fidelity block on sheet U2, building on Topic 4, and the price is the alternative you discarded in Topic 5. Listen to any follow-up question with these four in mind and it lands on one of them.</p>
+<p>That answers the first question. A defense tips at the limit and, most often, at the price: &quot;What did your decision cost?&quot; A candidate who prepared claim and evidence and stopped there meets these questions unprepared, and whoever grades sees that moment happen. If you kept your discards from Topic 5, the answer to the price question is already written down.</p>
 </div>
   
   
@@ -2067,22 +2160,23 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="kern-question-types" data-chunk-num="8">
+<article class="chunk chunk-free width-wide" id="kern-question-types" data-chunk-num="10">
   
-  <span class="chunk-num" aria-hidden="true"><i>8</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>0</i></span>
   
-  <h2 class="chunk-heading">The three question types that separate memorized from thought</h2>
+  <h2 class="chunk-heading">Follow-up questions: three types</h2>
   <p><strong>Each question type aims at one link of the anatomy, and all three will occur in the final presentation.</strong></p>
 <ul>
-<li><strong>Why not otherwise?</strong> tests the price</li>
+<li><em>Why not otherwise?</em> tests <strong>the price</strong></li>
 <li><em>What if X changes?</em> tests <strong>the limit</strong></li>
 <li><em>How would you notice you were wrong?</em> tests <strong>the evidence</strong>. It is the hardest: Topic 1&#39;s falsification discipline, turned on yourself</li>
 </ul>
 <div class="script-only">
 
 
-<p>The three types map onto the anatomy, which is why they separate a memorized defense from a thought-through one. None of them targets the claim; you present that yourself. The price, the limit and the evidence are what the questions go after, one each. The third type asks you to name in advance the observation that would refute your own decision, and nothing in the documents answers that for you – it is the falsification discipline from Topic 1, pointed at your own project. I disclose the types in advance because it costs the assessment nothing: you can prepare for a question and still be unable to answer it without the protocol behind it. A defense, put differently, is a guided tour of your decisions, and a tour can be prepared without learning it by heart.</p>
-<p>Try it before you write your own questions. Take a question any model answers well, &quot;What is the severity formula?&quot;, and rebuild it in pairs into one of the three types, aimed at a project that is not yours. Two minutes. The rebuilds come back when the pool grows.</p>
+<p>The three types come at the anatomy from the other side. None of them targets the claim, because you present that yourself. &quot;Why not otherwise?&quot; goes after the price, &quot;What if X changes?&quot; after the limit, and &quot;How would you notice you were wrong?&quot; after the evidence. The third asks you to name in advance the observation that would refute your own decision. Nothing in your documents answers that for you: it is the falsification discipline from Topic 1, pointed at your own project.</p>
+<p>I disclose the types in advance because it costs the assessment nothing. You can prepare for a question and still be unable to answer it without the protocol behind it. A defense is a guided tour of your decisions, and a tour can be prepared without learning it by heart.</p>
+<p>In a session the types are tried at once, in pairs, for two minutes. Take a question any model answers well, &quot;What is the severity formula?&quot;, and rebuild it into one of the three types, aimed at a project that is not yours. Two rebuilds are read out and left unjudged; they come back when the pool grows. Try it with a classmate&#39;s project before you write your own questions.</p>
 </div>
   
   
@@ -2090,22 +2184,26 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="kern-moderation-moves" data-chunk-num="9">
+<article class="chunk chunk-free width-wide" id="kern-moderation-moves" data-chunk-num="11">
   
-  <span class="chunk-num" aria-hidden="true"><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>1</i></span>
   
   <h2 class="chunk-heading">Moderation: the forgotten half</h2>
   <p><strong>The 30 minutes are <em>yours</em>, including the discussion, and the module handbook asks you to moderate it.</strong></p>
 <ul>
 <li><strong>Acknowledge and sort:</strong> &quot;that is two questions, I take the harder one first&quot;</li>
-<li>When a question allows two readings, answer <strong>the stronger one</strong></li>
-<li><strong>Park and return:</strong> &quot;I come to that at the limit, in two minutes.&quot; Then actually return.</li>
-<li>Moderation counts toward <strong>self and social competencies</strong> in the grade, and it can be practiced</li>
+<li>When a question allows two readings, answer <strong>the stronger reading</strong></li>
+<li>Park and return: &quot;I come to that at the limit, in two minutes.&quot; Then <strong>actually return.</strong></li>
 </ul>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 2</strong> You do: the discussion is part of your 30 minutes, and how you lead it counts toward self and social competencies in your grade and can be practiced.</p>
+</blockquote>
+<p class="thi-quelle">Source: module handbook UXDM_MXUP (SPO WS 24/25)</p>
 <div class="script-only">
 
 
-<p>The module handbook asks you to <em>moderate</em> the discussion. Three moves cover most of what happens. When a question arrives as two questions, say so and take the harder one first; the sorting itself shows who is steering. When a question allows a generous and a convenient reading, answer the generous one. The questioner gets fairness, and the room sees sovereignty. When a question belongs to a later part of your argument, park it with a place and a time (&quot;at the limit, in two minutes&quot;) and come back without being reminded, because a parked question that never returns looks like a dodge. All three moves can be practiced, and the place to practice them is your own rehearsal with your team before the final presentation.</p>
+<p>The module handbook asks you to <em>moderate</em> the discussion, and while you prepare the talk this half is easy to forget. Three moves cover most of what happens. When a question arrives as two questions, say so and take the harder one first; the sorting itself shows who is steering. When a question allows a stronger and a more convenient reading, answer the stronger one. The person asking gets a fair answer, and everyone listening sees that you are not hiding. When a question belongs to a later part of your argument, park it with a place and a time, &quot;at the limit, in two minutes&quot;, and come back without being reminded. A parked question that never returns looks like a dodge.</p>
+<p>That answers the second question: you lead the discussion, and how you lead it is graded under self and social competencies. All three moves can be practiced, and the place to practice them is your own rehearsal with your team before the final presentation.</p>
 </div>
   
   
@@ -2121,68 +2219,89 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-exercise width-wide" id="challenge-task-inversion" data-chunk-num="10">
+<article class="chunk chunk-exercise width-wide" id="challenge-task-inversion" data-chunk-num="12">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>2</i></span>
   <span class="chunk-label">exercise</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Task inversion – write the presentation questions</span> <span class="hd-sub">Activity · 35 minutes</span></h2>
-  <p><strong>Task:</strong> Write final-presentation questions <em>with expected-answer horizons</em>: what would a strong answer contain, what marks a weak one? The best questions go – openly announced – into the real question pool. Last two minutes, alone: write the question <em>you</em> fear most on a slip, anonymously.</p>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Task inversion: write the presentation questions</span> <span class="hd-sub">Activity · 35 minutes</span></h2>
+  <p><strong>Task:</strong> Write final-presentation questions <em>with expected-answer horizons</em>: what would a strong answer contain, what marks a weak one? The best questions go into the real question pool, and we say so openly. Last two minutes, alone: write the question <em>you</em> fear most on a slip, anonymously.</p>
 <ul>
 <li><strong>Time:</strong> 35 min</li>
 <li><strong>Form:</strong> teams of three, four only if the numbers do not divide</li>
 <li><strong>Result:</strong> 2–3 questions + horizons per team · one fear question per person for the stack</li>
-<li><strong>AI role: sparring partner.</strong> Test your question on a model. If the model answers it well, you have a knowledge question that tests nothing; rebuild it until only the trace can answer.</li>
+<li><strong>AI role: sparring partner.</strong> Test your question on a model, without your documents. If the model answers it well, you have a knowledge question that tests nothing; rebuild it until only the trace can answer.</li>
 </ul>
+<div class="script-only">
 
+
+<p>The task inversion turns the assessment around: you write the final-presentation questions. Each team of three, four only if the numbers do not divide, writes two or three questions and adds an expected-answer horizon to each, a short description of what a strong answer contains and what marks a weak one. In a session this takes 35 minutes. A model is the sparring partner: every question goes to a model first, without your documents, and whatever the model answers well is rebuilt until only the trace can answer. The best questions go into the real question pool, and that is announced before anyone starts writing. In the last two minutes everyone writes, alone and without a name, the question they fear most. The slips are mixed into a stack.</p>
+<p>A filled-in horizon for one rebuilt question stands in the appendix of this script, under the reserve slides; read it before you write your own. In a term without a session for Topic 12, or if you were absent, do the same alone or with your team: write two trace questions with horizons for your own project, put each through the machine test on a model, without your documents, and write down your own fear question. Without a session the lecturer compiles the pool, so your questions serve your own rehearsal. The most common mistake is a horizon that a model could fill in just as well: then the question still asks for knowledge.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="kern-question-quality" data-chunk-num="11">
+<article class="chunk chunk-free width-wide" id="vergleich-trace-vs-knowledge" data-chunk-num="13">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>1</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>3</i></span>
   
-  <h2 class="chunk-heading">Question quality check</h2>
-  <p><strong>A good final-presentation question survives the machine test: without your protocols, a model has nothing to say.</strong></p>
+  <h2 class="chunk-heading">Question quality: trace or knowledge</h2>
+  <p><strong>Trace question</strong></p>
 <ul>
-<li><strong>Trace questions</strong> need the person&#39;s own decisions, discards and prices</li>
-<li>A model answers <strong>knowledge questions</strong>, so they test nothing</li>
-<li>Knowledge questions get <strong>rebuilt</strong> until only the trace can answer</li>
+<li>needs the person&#39;s <strong>own decisions</strong>, discards and prices</li>
+<li><strong>survives the machine test</strong>: without your protocols, a model has nothing to say</li>
 </ul>
+<p><strong>Knowledge question</strong></p>
+<ul>
+<li><strong>a model answers it</strong> well, so it tests nothing</li>
+<li>gets <strong>rebuilt</strong> until only the trace can answer</li>
+</ul>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 3</strong> Ask a model without your protocols: if it answers well, the question asks for knowledge; rebuild it until only your trace can answer.</p>
+</blockquote>
+<div class="script-only">
 
+
+<p>The sorting criterion for the task inversion fits on one slide, and in a session it stays visible while the teams work. A trace question can only be answered by the person in front of you, from what they decided, dropped and paid for. A knowledge question can be answered by anyone who has read the course material, and a model answers it well. Such a question says nothing about the person, so it is not thrown away; it is rebuilt.</p>
+<p>That answers the third question: you tell the two apart by asking a model. If it answers well without your protocols, you are holding a knowledge question. The test has a limit, and it is the one from the two answers at the start: a model given your documents can produce a smooth account, so the test only works without them.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="arbeit-task-inversion" data-chunk-num="12">
+<article class="chunk chunk-free width-standard" id="arbeit-task-inversion" data-chunk-num="14">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>2</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>4</i></span>
   
-  <h2 class="chunk-heading">Task inversion – 35:00</h2>
-  <p><strong>2–3 final-presentation questions with expected-answer horizons – the best go into the real pool.</strong></p>
+  <h2 class="chunk-heading">Task inversion: 35 minutes</h2>
+  <p><strong>2–3 final-presentation questions with expected-answer horizons. The best go into the real pool.</strong></p>
 <ul>
 <li><strong>Machine-test</strong> every question: if the model answers it well, rebuild it until only the trace can answer</li>
 <li>Per question, a <strong>horizon</strong>: what does a strong answer contain, what marks a weak one?</li>
 <li>At 33:00, each of you writes <strong>your fear question</strong> on a slip, no name</li>
-<li><strong>AI role: sparring partner</strong></li>
+<li>AI role: <strong>sparring partner</strong>, testing on a model, without your documents</li>
 </ul>
+<div class="script-only">
 
+
+<p>During the 35 minutes this slide stays on the wall with a timer. At 33:00 the work switches from the team questions to the fear questions, written alone. Teams that finish early send every question through the machine test a second time, which is the cheapest way to find a question that only looks like a trace question.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="wand-pool-grows" data-chunk-num="13">
+<article class="chunk chunk-free width-standard" id="wand-pool-grows" data-chunk-num="15">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>5</i></span>
   
   <h2 class="chunk-heading">Resolution: the pool grows</h2>
-  <p><strong>Present, sharpen at the horizon, sort – and rebuild the knowledge questions.</strong></p>
+  <p><strong>Present, sharpen at the horizon, sort, and rebuild the knowledge questions.</strong></p>
 <ul>
 <li>The rebuild: &quot;What is the severity formula?&quot; becomes <strong>&quot;Your top findings: which formula component decided the order, and where did the rubric strain?&quot;</strong></li>
 <li>Same competence, but <strong>only the second version</strong> needs <em>your</em> work</li>
@@ -2191,7 +2310,8 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <div class="script-only">
 
 
-<p>A rebuild keeps the competence and moves the question into the person. &quot;What is the severity formula?&quot; can be answered from the Topic 3 material by anyone in the room, and by a model. &quot;Your top findings: which formula component decided the order, and where did the rubric strain?&quot; needs a list of findings that exists only on your own audit sheet, plus the memory of the moment the rubric did not fit. Sharpening at the horizon works the same way. If a model could fill in the horizon, the question still describes knowledge, and the group sends it back for another round. Writing questions like these is ordinary professional work; in interviews you will be on both sides of the table.</p>
+<p>In a session the resolution takes the questions back to the whole group. Teams present their questions, with a full cohort only a sample of them, and the group sharpens each one at its horizon and sorts it as trace or knowledge. Knowledge questions are rebuilt on the spot, together with the rebuilds from the two-minute exercise on the question types. Questions the time does not cover go into the pool unsorted, to be sharpened there.</p>
+<p>One rebuild shows the move. &quot;What is the severity formula?&quot; can be answered from the Topic 3 material by anyone in the room, and by a model. The rebuilt version asks which component of the formula decided the order of your own top findings, and where the rubric stopped fitting. It needs a list of findings that exists only on your audit sheet, and the memory of the moment the rubric did not fit. If a model could fill in a horizon, the question still describes knowledge and goes back for another round. Writing such questions is ordinary professional work; in job interviews you will be on both sides of the table.</p>
 </div>
   
   
@@ -2199,33 +2319,41 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="pool-open" data-chunk-num="14">
+<article class="chunk chunk-free width-standard" id="pool-open" data-chunk-num="16">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>6</i></span>
   
-  <h2 class="chunk-heading">The pool, from today</h2>
-  <p><strong>The question pool is in Moodle – openly visible from today (Topic 12), growing until the freeze date.</strong></p>
+  <h2 class="chunk-heading">Question pool: open from today</h2>
+  <p><strong>The question pool is in Moodle, openly visible from Topic 12 and growing until the freeze date.</strong></p>
 <ul>
 <li>We ask <strong>nothing you cannot see coming</strong></li>
-<li>Still open is <strong>whether your trace holds</strong>, and that you can influence</li>
 <li>Promised in week 1, redeemed today: <strong>full transparency</strong> as a position</li>
 <li><strong>The fear stack</strong> goes in with it, anonymous and mixed</li>
 </ul>
+<blockquote class="thi-aufloesung">
+<p><strong>Answer 4</strong> The pool reveals the questions, not your answers: whether your trace holds depends on the work behind your project, and that you can still influence.</p>
+</blockquote>
+<div class="script-only">
 
+
+<p>From Topic 12 the question pool is open in Moodle, and it keeps growing until the freeze date. Week 1 promised full transparency, and here the promise is kept: nothing in the final presentation comes as a surprise. When the session takes place, the fear stack from the task inversion is part of the pool, anonymous and mixed, so you can read the questions your fellow students fear most.</p>
+<p>In a term without a session for Topic 12, the lecturer compiles the pool from the question seeds of the course and opens it in Moodle on the date the session would have had.</p>
+<p>That answers the fourth question. Knowing every question in advance does not make you safe, because the pool holds questions and no answers. Whether your trace holds depends on the decisions, discards and prices you can bring to the table, and that part is still in your hands. Rehearse with the pool in your team, outside lecture and exercise, before the final presentation.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-figure width-wide" id="fig-anchor-sheet" data-chunk-num="15">
+<article class="chunk chunk-figure width-wide" id="fig-anchor-sheet" data-chunk-num="17">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>5</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>7</i></span>
   
-  <h2 class="chunk-heading">The anchor sheet</h2>
+  <h2 class="chunk-heading">Anchor sheet: four looks</h2>
   <p><figure class="figure-img" data-fig-id="anchor-sheet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" aria-labelledby="t d" id="psiINT-fig-3-root" role="img">
-  <title id="psiINT-fig-3-t">The anchor sheet: four looks – trace visible, anatomy complete, moderation active, the hardest question – with note lines; formative, it goes to the defender</title>
-  <desc id="psiINT-fig-3-d">Schema of the anchor sheet handout. A head row holds fields for defender, round and observer. Below, four numbered rows: 1 trace visible (decisions, discards, prices heard), 2 anatomy complete (claim, evidence, limit, price – which link was missing), 3 moderation active (acknowledge and sort, strongest reading, park and return), 4 the hardest question (how was the most uncomfortable objection handled – highlighted in yellow as the row where defenses tip or shine). Each row has ruled note lines. A footer names the real grading anchors behind the sheet.</desc>
+  <title id="psiINT-fig-3-t">The anchor sheet: four looks (trace visible, anatomy complete, moderation active, the hardest question) with note lines; formative, it goes to the defender</title>
+  <desc id="psiINT-fig-3-d">Schema of the anchor sheet handout. A head row holds fields for defender, round and observer. Below, four numbered rows: 1 trace visible (decisions, discards, prices heard), 2 anatomy complete (claim, evidence, limit, price: which link was missing), 3 moderation active (acknowledge and sort, stronger reading, park and return), 4 the hardest question (how was the most uncomfortable objection handled; highlighted in yellow as the row where defenses tip or shine). Each row has ruled note lines. A footer names the real grading anchors behind the sheet.</desc>
   <style>@scope (svg#psiINT-fig-3-root) {
 text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill: #031121; }
     .h { font-size: 28px; font-weight: 700; }
@@ -2242,7 +2370,7 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 
   <!-- Head -->
   <text class="h" x="40" y="52">Anchor sheet</text>
-  <text class="meta" x="250" y="52">formative – it goes to the defender, not to the examiner</text>
+  <text class="meta" x="250" y="52">formative: it goes to the defender, not to the examiner</text>
   <text class="meta" x="40" y="96">Defender</text>
   <rect class="field" x="140" y="76" width="220" height="30"/>
   <text class="meta" x="400" y="96">Round</text>
@@ -2260,32 +2388,33 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   <!-- Row 2: anatomy -->
   <rect x="40" y="225" width="380" height="85" fill="#1a2f6e"/>
   <text class="rowh" x="56" y="260">2 · Anatomy complete?</text>
-  <text class="sub" x="56" y="287">claim · evidence · limit · price – which link missing?</text>
+  <text class="sub" x="56" y="287">claim · evidence · limit · price: which link missing?</text>
   <line class="line" x1="450" y1="265" x2="1160" y2="265"/>
   <line class="line" x1="450" y1="300" x2="1160" y2="300"/>
 
   <!-- Row 3: moderation -->
   <rect x="40" y="320" width="380" height="85" fill="#1a2f6e"/>
   <text class="rowh" x="56" y="355">3 · Moderation active?</text>
-  <text class="sub" x="56" y="382">acknowledge/sort · strongest reading · park-and-return</text>
+  <text class="sub" x="56" y="382">sort · stronger reading · park and return</text>
   <line class="line" x1="450" y1="360" x2="1160" y2="360"/>
   <line class="line" x1="450" y1="395" x2="1160" y2="395"/>
 
   <!-- Row 4: hardest question, highlighted -->
   <rect x="40" y="415" width="380" height="85" fill="#fcd430"/>
   <text class="rowh-dark" x="56" y="450">4 · The hardest question?</text>
-  <text class="sub-dark" x="56" y="477">the most uncomfortable objection – tip or shine?</text>
+  <text class="sub-dark" x="56" y="477">the most uncomfortable objection: tip or shine?</text>
   <line class="line" x1="450" y1="455" x2="1160" y2="455"/>
   <line class="line" x1="450" y1="490" x2="1160" y2="490"/>
 
   <!-- Footer -->
-  <text class="hint" x="40" y="535">Real anchors behind the sheet: severity rubric (T03B) · context rubric (T06B) · audit element (T06) · renunciation sentence (T08B) · triple filing (T10B)</text>
+  <text class="hint" x="40" y="535">Anchors: severity rubric (Topic 3) · context rubric and audit element (Topic 6) · renunciation sentence (Topic 8) · triple filing (Topic 10)</text>
 </svg></figure></p>
 <p><strong>The anchors on it are the real grading anchors.</strong> The sheet is in Moodle, for your own rehearsal before the final presentation.</p>
 <div class="script-only">
 
 
-<p>The sheet, explained once: four looks – trace visible, anatomy complete (claim, evidence, limit, price), moderation active, and the handling of the most uncomfortable objection. The fourth is where defenses tip or shine. The anchor sheets carry the real grading anchors: the group-built rubrics, the audit element, the renunciation sentence, the triple filing. Use it when you rehearse with your team: one of you defends, the others fill in the sheet.</p>
+<p>The anchor sheet has four rows, one per look. The first asks whether the trace was visible: did the defender name decisions, discards and prices? The second checks the anatomy, claim, evidence, limit and price, and records which link was missing. The third looks at moderation: were questions sorted, was the stronger reading answered, did parked questions come back? The fourth records how the most uncomfortable objection was handled. Defenses tip or shine at that row.</p>
+<p>Behind the rows stand the real grading anchors of the semester: the severity rubric from Topic 3, which each of you built in Exercise U2, the context rubric and the audit element from Topic 6, the renunciation sentence from Topic 8 and the triple filing from Topic 10. Use the sheet when you rehearse with your team: one of you defends, the others fill it in.</p>
 </div>
   
   
@@ -2301,23 +2430,26 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-standard" id="sicherung-anatomy" data-chunk-num="16">
+<article class="chunk chunk-free width-wide" id="leitfragen-antwort-t12a" data-chunk-num="18">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>6</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>8</i></span>
   
-  <h2 class="chunk-heading">What counts in the assessment today</h2>
-  <p><strong>Graded (LO 6, LO 2): everything – you wrote the presentation questions today. Keim of the day: the questions you wrote.</strong></p>
-<ul>
-<li><strong>the anatomy</strong> claim → evidence → limit → price, and the three question types that test price, limit and evidence</li>
-<li><strong>the price</strong> is the discarded alternative from Topic 5, and only you can name it</li>
-<li>moderation as <strong>active leadership</strong>: acknowledge and sort · answer the strongest reading · park and return</li>
-<li><strong>the open pool</strong> in Moodle, growing until the final presentation, with the fear stack in it</li>
-<li><strong>the four looks of the anchor sheet:</strong> trace visible · anatomy complete · moderation active · the hardest objection handled. Before the final presentation, rehearse with your team, and run it once alone, aloud, with a timer.</li>
-</ul>
+  <h2 class="chunk-heading">The four questions for today, answered</h2>
+  <ol>
+<li><strong>Where does a defense tip, and why there?</strong> At limit and above all at price, because only your blind spot and your discarded alternative answer those questions.</li>
+<li><strong>Who leads the discussion in your final presentation?</strong> You do: the discussion is part of your 30 minutes, and how you lead it counts toward self and social competencies in your grade and can be practiced.</li>
+<li><strong>How can you tell a question that tests something from one that tests nothing?</strong> Ask a model without your protocols: if it answers well, the question asks for knowledge; rebuild it until only your trace can answer.</li>
+<li><strong>You can read every question in advance: why does that not make you safe?</strong> The pool reveals the questions, not your answers: whether your trace holds depends on the work behind your project, and that you can still influence.</li>
+</ol>
 <div class="script-only">
 
 
-<p>Today in the room: the two-answers vote; the anatomy and the disclosed question types; moderation craft; task inversion with machine-testing; the resolution, in which the questions were sharpened at their horizons and the knowledge questions rebuilt; the public pool. Graded is everything, because this topic <em>is</em> the question pool of Part C, written by you (LO 6): the open pool, growing in Moodle until the final presentation, and the fear-question mechanism. Keim of the day: the pool questions themselves. The anchor sheet is the grading grid of the presentation half, in Moodle and identical in Part C. Rehearsing is your job, outside lecture and exercise: with your team and the anchor sheet, then once alone, aloud, with a timer.</p>
+<h3>The four questions for today, answered</h3>
+<p><strong>1. Where does a defense tip, and why there?</strong> At the limit and, most often, at the price. Those questions are answered from your blind spot and from the alternatives you dropped, and a candidate who prepared only the claim and its evidence has nothing ready for them.</p>
+<p><strong>2. Who leads the discussion in your final presentation?</strong> You. The discussion belongs to your 30 minutes, the module handbook asks you to moderate it, and sorting, taking the stronger reading and parking with return are part of the grade.</p>
+<p><strong>3. How can you tell a question that tests something from one that tests nothing?</strong> By the machine test. Ask a model without your protocols: if it answers well, the question asks for knowledge; rebuild it until only your trace can answer. A trace question can only be answered from your own decisions, discards and prices.</p>
+<p><strong>4. You can read every question in advance: why does that not make you safe?</strong> The open pool contains questions, never answers. Whether your trace holds is decided by the work you did on your project, and you can still add to it before the final presentation.</p>
+<p>Compare these answers with what you guessed at the start of the session.</p>
 </div>
   
   
@@ -2325,21 +2457,70 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-question width-wide" id="frage-unsettled" data-chunk-num="17">
+<article class="chunk chunk-free width-standard" id="sicherung-anatomy" data-chunk-num="19">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>7</i></span>
-  <span class="chunk-label">question</span>
-  <h2 class="chunk-heading has-sub"><span class="hd-main">Does your defense hold?</span> <span class="hd-sub">what we did not settle today – you find out in the final presentation</span></h2>
+  <span class="chunk-num" aria-hidden="true"><i>1</i><i>9</i></span>
   
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Defending your design</span> <span class="hd-sub">what counts in the assessment today</span></h2>
+  <p><strong>Graded today (LO 6, LO 2): the question pool, the price question, and the anchor sheet.</strong></p>
+<ul>
+<li><strong>LO 6 · Part C:</strong> trace questions with their horizons form <strong>the question pool</strong> of your final presentation, open in Moodle from Topic 12 and growing until the freeze date (K12-1)</li>
+<li><strong>LO 6, LO 2 · Part C:</strong> in every defense comes <em>&quot;What did your decision cost?&quot;</em> A good answer names <strong>your discards</strong> from the Exercise U3 protocol and the price (K12-2)</li>
+<li><strong>LO 6 · Part C:</strong> the <strong>anchor sheet</strong> (trace visible · anatomy complete · moderation active · the hardest objection handled) is the grading grid of the presentation half, identical in Part C; use it in your team&#39;s rehearsal (K12-3)</li>
+</ul>
+<div class="script-only">
+
+
+<h3>What we did today</h3>
+<p>When the topic runs as a session, it moves through these steps. We start with two answers to the same final-presentation question and a vote, and trace the result to the difference between a smooth account and a trace. Then come the anatomy of a defense, claim, evidence, limit and price, and the three follow-up types that test its last three links; in pairs you rebuild a knowledge question into one of the types. The moderation moves follow. In the task inversion, teams of three write two or three questions with expected-answer horizons, test each on a model and rebuild what the model can answer; everyone adds a fear question to the stack. In the resolution the group sharpens the questions at their horizons, sorts them into trace and knowledge and rebuilds the knowledge questions. The pool opens in Moodle, and the anchor sheet is explained once.</p>
+<p>In a term without a session for this topic, or if you were absent: the pool and the anchor sheet are in Moodle. Write two trace questions with horizons for your own project, put them through the machine test, and then run the self-check once alone, aloud, with a timer. It feels silly and it works.</p>
+<h3>Balance of the topic</h3>
+<p>What holds: the trace, your decisions, discards and prices, is the part of a defense that a model cannot produce from your documents, so it is what the final presentation looks for. What does not hold: the idea that a complete and polished answer is the safe one, and the idea that knowing the questions settles the outcome. What stays open: how long the trace stays expensive to fake.</p>
+<h3>What you should know</h3>
+<ul>
+<li>the four links claim, evidence, limit and price, and that the price is the alternative you discarded (learning objective 1)</li>
+<li>which link each of the three follow-up types tests, and why the price question is where defenses tip most often (learning objective 2)</li>
+<li>the three moderation moves and why the discussion half of your 30 minutes is yours to lead (learning objective 3)</li>
+<li>the machine test, and how to rebuild a knowledge question into a trace question with a horizon (learning objective 4)</li>
+<li>the four looks of the anchor sheet</li>
+</ul>
+<h3>What you do not need to know</h3>
+<ul>
+<li>the reserve material in the appendix, the moderation card, the rebuilds and the recorded run, as knowledge: it is there for your rehearsal</li>
+<li>Wiggins (1998) and the NN/g State of UX 2026, which give the background of this assessment form</li>
+<li>the exact rows of the fear stack or of any single pool question by heart</li>
+</ul>
+<h3>Questions from the pool, with what a good answer names</h3>
+<p>Trace questions with their horizons form the question pool of your final presentation (K12-1). It is open in Moodle from Topic 12 and grows until the freeze date. For every pool question, its horizon says what a good answer names. In a session the task inversion writes the pool; in a term without one, the lecturer compiles it and opens it on the date the session would have had.</p>
+<p><em>&quot;What did your decision cost?&quot;</em> (K12-2, LO 6 and LO 2) comes in every defense. A good answer names the discarded alternative concretely, with lines from your iteration protocol from Exercise U3, and states the price. Going silent at this point is the most common moment where a defense tips. In a term without a session for Topic 12, Topic 5 carries this question: its discard question (K05-2) asks for the same link.</p>
+<p>The anchor sheet (K12-3) is the grading grid of the presentation half: trace visible, anatomy complete, moderation active, the hardest objection handled. It lies in Moodle, serves your team&#39;s own rehearsal, and is the same grid in Part C.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-exercise width-wide" id="challenge-bridge-prediction" data-chunk-num="18">
+<article class="chunk chunk-question width-wide" id="frage-unsettled" data-chunk-num="20">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>8</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>0</i></span>
+  <span class="chunk-label">question</span>
+  <h2 class="chunk-heading has-sub"><span class="hd-main">Does your defense hold?</span> <span class="hd-sub">what we did not settle today</span></h2>
+  <div class="script-only">
+
+
+<p>Question: Does your defense hold?</p>
+<p>We left this open, and it has to stay open: nobody can answer it today, for any team. The final presentation answers it. The pressure among fellow students is lower than in the final presentation, which is the reason to rehearse with your team before it counts. One part of the question reaches beyond your own defense. If the trace is what the assessment looks for, how long will it stay expensive to fake, and what would an assessment have to look for once it is cheap? <em>Food for thought, not assessed.</em></p>
+</div>
+  
+  
+  
+  
+  
+</article>
+<article class="chunk chunk-exercise width-wide" id="challenge-bridge-prediction" data-chunk-num="21">
+  
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>1</i></span>
   <span class="chunk-label">exercise</span>
   <h2 class="chunk-heading has-sub"><span class="hd-main">Until Topic 13: one dated prediction</span> <span class="hd-sub">collection task · voluntary, 20–30 minutes</span></h2>
   <p><strong>Task:</strong> One dated prediction about mobile UX (&quot;In 2030, …&quot;), plus the strongest counter-evidence you can find. Source required, for both directions if you can.</p>
@@ -2348,24 +2529,33 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li><strong>Result:</strong> one prediction and its counter-evidence, both with source</li>
 <li><strong>Where:</strong> the Padlet for Topic 13</li>
 <li><strong>Why:</strong> whoever drafts one has a head start on the final task; Topic 13 starts from a show of hands and runs either way</li>
-<li><strong>AI role: tool.</strong> A model may help you search – the sources must be real, checked, and yours to defend.</li>
+<li><strong>AI role: tool.</strong> A model may help you search; the sources must be real, checked, and yours to defend.</li>
 </ul>
+<div class="script-only">
 
+
+<p>A voluntary collection task for Topic 13, the last bridge of the semester. Write one dated prediction about mobile UX, a sentence that begins &quot;In 2030, …&quot;, and look for the strongest counter-evidence against it. Both need a source, in both directions if you manage. Plan 20–30 minutes and post the result on the Padlet for Topic 13 (<a href="https://padlet.com/padlets/s023p1nb3no9c3pgbs2s" target="_blank" rel="noopener noreferrer">https://padlet.com/padlets/s023p1nb3no9c3pgbs2s</a><button type="button" class="link-code" data-link-code="https://padlet.com/padlets/s023p1nb3no9c3pgbs2s" aria-label="Show this address large, with a code to scan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1 1h5.4v5.4H1V1zm1.3 1.3v2.8h2.8V2.3H2.3zM9.6 1H15v5.4H9.6V1zm1.3 1.3v2.8h2.8V2.3h-2.8zM1 9.6h5.4V15H1V9.6zm1.3 1.3v2.8h2.8v-2.8H2.3z"/><path d="M8 1h1.2v3.1H8V1zm0 4.3h1.2v2.4h2.3v1.2H8V5.3zm5.5 2.4H15v1.2h-1.5V7.7zM8 10.1h1.2v1.4H8v-1.4zm2.4 0H15v1.2h-1.9v1.4H15V15h-1.2v-2.1h-2.2v-1.4h-1.2v-1.4zM8 12.6h1.2V15H8v-2.4z"/></svg></button>, column &quot;T13&quot;). There is no deadline and no disadvantage for anyone who posts nothing.</p>
+<p>A model may help you search, but every source has to exist, be checked by you and be one you can defend. Topic 13 assigns its research camps by a show of hands and runs without your prediction. If you drafted one, you start the final task of the semester, the dated prediction, with a head start.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="danke" data-chunk-num="19">
+<article class="chunk chunk-free width-wide" id="danke" data-chunk-num="22">
   
-  <span class="chunk-num" aria-hidden="true"><i>1</i><i>9</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>2</i></span>
   
   <h2 class="chunk-heading">Thank you</h2>
   <p>Prof. Dr. Simon Nestler</p>
 <p><a href="mailto:simon.nestler@thi.de">simon.nestler@thi.de</a></p>
 <p>© Technische Hochschule Ingolstadt – Fakultät Informatik. Alle Rechte vorbehalten.</p>
+<div class="script-only">
 
+
+<p>From Topic 12 the question pool and the anchor sheet are in Moodle, after a session also the fear stack, together with the date list for the final presentations. Your dated prediction goes on the Padlet for Topic 13 if you like. Questions go to <a href="mailto:simon.nestler@thi.de">simon.nestler@thi.de</a>.</p>
+</div>
   
   
   
@@ -2380,11 +2570,11 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
   
-<article class="chunk chunk-free width-standard" id="fallback-task-inversion" data-chunk-num="20">
+<article class="chunk chunk-free width-standard" id="fallback-task-inversion" data-chunk-num="23">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>0</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>3</i></span>
   
-  <h2 class="chunk-heading">Fallbacks – task inversion</h2>
+  <h2 class="chunk-heading">Fallbacks: task inversion</h2>
   <ul>
 <li><strong>Only knowledge questions emerge:</strong> hand out the question-type grid as a template (&quot;build a why-not-otherwise question for project X&quot;)</li>
 <li>With low attendance, people write <strong>solo instead of in groups</strong>. The pool grows more slowly.</li>
@@ -2396,114 +2586,139 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-horizon-example" data-chunk-num="21">
+<article class="chunk chunk-free width-standard" id="reserve-horizon-example" data-chunk-num="24">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>1</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>4</i></span>
   
-  <h2 class="chunk-heading">Reserve – an expected-answer horizon, filled in</h2>
-  <p><strong>Question:</strong> &quot;Your top findings – which formula component decided the order, and where did the rubric strain?&quot;</p>
+  <h2 class="chunk-heading">Reserve: an expected-answer horizon, filled in</h2>
+  <p><strong>Question:</strong> &quot;Your top findings: which formula component decided the order, and where did the rubric strain?&quot;</p>
 <ul>
 <li><strong>Strong answer:</strong> names the component and the concrete finding · cites its own protocol or audit sheet · names where the rubric strained, and what that limit cost</li>
 <li>A <strong>weak answer</strong> recites the severity formula: no own finding, no strain, no price</li>
 </ul>
 <p>The horizon is the sorting tool: whatever a model could have said belongs on the weak side.</p>
+<div class="script-only">
 
+
+<p>A worked example of a horizon, for the rebuilt question about your top findings. A strong answer points to one component of the formula and to the finding it moved up or down. It refers to the person&#39;s own protocol or audit sheet, and it says at which point the rubric did not fit and what that cost. A weak answer stops at the formula itself: there is no finding of its own, no moment of strain and no price. Write your own horizons the same way. Anything a model could have produced without the audit sheet goes on the weak side.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-moderation-card" data-chunk-num="22">
+<article class="chunk chunk-free width-standard" id="reserve-moderation-card" data-chunk-num="25">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>2</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>5</i></span>
   
-  <h2 class="chunk-heading">Reserve – moderation emergency card</h2>
-  <p><strong>Three moves, one card – for the moment your head empties.</strong></p>
+  <h2 class="chunk-heading">Reserve: moderation emergency card</h2>
+  <p><strong>Three moves, one card, for the moment your head empties.</strong></p>
 <ul>
 <li><strong>acknowledge → sort:</strong> &quot;that is two questions; I take the harder one first&quot;</li>
-<li>Restate the question at its <strong>strongest reading</strong>, then answer that</li>
+<li>Restate the question at its <strong>stronger reading</strong>, then answer that</li>
 <li><strong>park and return:</strong> &quot;that belongs to the limit, I come back in two minutes&quot; (and come back)</li>
 </ul>
+<div class="script-only">
 
+
+<p>The card condenses the three moderation moves for the moment in the discussion when your head goes blank. Take it into your rehearsal and use it until you no longer need to look at it. Restating the question in its stronger reading also buys you a few seconds to think, which is worth more than any prepared phrase.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-two-answers" data-chunk-num="23">
+<article class="chunk chunk-free width-standard" id="reserve-two-answers" data-chunk-num="26">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>3</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>6</i></span>
   
-  <h2 class="chunk-heading">Reserve – the two answers, for re-reading</h2>
-  <p><strong>The same final-presentation question, answered twice – anonymized.</strong></p>
+  <h2 class="chunk-heading">Reserve: the two answers, for re-reading</h2>
+  <p><strong>The same final-presentation question, answered twice, anonymized.</strong></p>
 <ul>
 <li><strong>Answer 1, smooth:</strong> complete, well-formed, flawless, and reproducible by anyone with the documents</li>
 <li>Answer 2 <strong>has a trace</strong>: it stumbles once, says &quot;we discarded that, because…&quot;, and carries</li>
 </ul>
+<div class="script-only">
 
+
+<p>This is the short version of the two answers from the opening vote. The first is smooth: nothing is missing, nothing is wrong, and anyone with the project documents could have said it. The second has a trace: it stumbles once over a discarded alternative and its reason, and it holds. The full transcript follows once both answers are written out. [OFFEN: das vollständige anonymisierte Transkript der beiden vorgespielten Antworten ergänzen, sobald sie ausformuliert sind – bis dahin trägt diese Kurzfassung; nie ein toter Bildverweis.]</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-rebuilds" data-chunk-num="24">
+<article class="chunk chunk-free width-standard" id="reserve-rebuilds" data-chunk-num="27">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>4</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>7</i></span>
   
-  <h2 class="chunk-heading">Reserve – rebuilds: knowledge → trace</h2>
+  <h2 class="chunk-heading">Reserve: rebuilds, knowledge → trace</h2>
   <ul>
 <li>&quot;What is the <strong>severity formula</strong>?&quot; → &quot;Which formula component decided <em>your</em> ranking, and where did the rubric strain?&quot;</li>
 <li>&quot;Name the four <strong>audit grid lines</strong>.&quot; → &quot;Which grid line found nothing in your UI: oversight or genuinely clean, and how do you know?&quot;</li>
 <li>&quot;What does the <strong>renunciation sentence</strong> do?&quot; → &quot;What did <em>your</em> renunciation sentence cost, and what did it buy?&quot;</li>
 </ul>
+<div class="script-only">
 
+
+<p>Three rebuilds along the same pattern, each moving a question from course knowledge to your own project. The severity formula becomes a question about which part of it ordered your own list, and where the rubric did not fit. The four lines of the audit grid become a question about the line that found nothing in your interface, and whether that was a miss or a clean result. The renunciation sentence becomes a question about what yours cost and what it gained. Use them as models when you write questions for your rehearsal.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="reserve-recorded-run" data-chunk-num="25">
+<article class="chunk chunk-free width-standard" id="reserve-recorded-run" data-chunk-num="28">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>5</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>8</i></span>
   
-  <h2 class="chunk-heading">Self-study – the recorded run</h2>
-  <p><strong>Voluntary: record yourself (audio suffices) answering your fear question – including the three follow-up types.</strong></p>
+  <h2 class="chunk-heading">Self-study: the recorded run</h2>
+  <p><strong>Voluntary: record yourself (audio suffices) answering your fear question, including the three follow-up types.</strong></p>
 <ul>
 <li>Ask yourself <strong>the three types</strong>: why not otherwise · what if X changes · how would you notice you were wrong</li>
 <li><strong>Listen once</strong> and mark where you sounded smooth: there you were reconstructing</li>
 <li>30 min of <strong>honest effort</strong>, 10 of them uncomfortable</li>
 <li>There is <strong>no model solution</strong>: check the recording against the anchor sheet</li>
 </ul>
+<div class="script-only">
 
+
+<p>The recorded run is voluntary self-study for your own rehearsal. Answer your fear question aloud and record it; audio is enough. Then put the three follow-up types to yourself and answer each one. Listen to the recording once and mark the passages where you sounded smooth, because those are the places where you were reconstructing instead of remembering. Plan 30 minutes, about 10 of which will be uncomfortable. No model solution exists; the anchor sheet is the yardstick.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="sparring-block" data-chunk-num="26">
+<article class="chunk chunk-free width-standard" id="sparring-block" data-chunk-num="29">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>6</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>2</i><i>9</i></span>
   
   <h2 class="chunk-heading has-sub"><span class="hd-main">Sparring partner block</span> <span class="hd-sub">for self-study, copy-ready</span></h2>
-  <p><strong>Deepening prompt 1 (fear-question drill):</strong> &quot;Here is my final-presentation fear question: [paste]. First, answer it badly – smooth, complete, traceless – so I see what to avoid. Then interrogate <em>me</em>: ask it, then follow up with the three types (why not otherwise / what if X changes / how would you notice you were wrong), one at a time, and critique each of my answers for trace visibility.&quot;</p>
-<p><strong>Deepening prompt 2 (moderation rehearsal):</strong> &quot;Play a final-presentation discussant who asks me a two-in-one question, then interrupts, then asks something beside the point. I will practice: sorting, answering the strongest reading, and parking with return. After each exchange, tell me which moderation move I used and whether it landed.&quot;</p>
+  <p><strong>Deepening prompt 1 (fear-question drill):</strong> &quot;Here is my final-presentation fear question: [paste]. First, answer it badly (smooth, complete, traceless) so I see what to avoid. Then interrogate <em>me</em>: ask it, then follow up with the three types (why not otherwise / what if X changes / how would you notice you were wrong), one at a time, and critique each of my answers for trace visibility.&quot;</p>
+<p><strong>Deepening prompt 2 (moderation rehearsal):</strong> &quot;Play a final-presentation discussant who asks me a two-in-one question, then interrupts, then asks something beside the point. I will practice: sorting, answering the stronger reading, and parking with return. After each exchange, tell me which moderation move I used and whether it landed.&quot;</p>
 <p><strong>Check question:</strong> Give a model your core-argument slide and ask it to defend your project. Everything it produces without your protocols is the smooth answer from the opening. Where its defense matches yours, ask what that says about your argument&#39;s specificity.</p>
 <p><strong>Warning:</strong> Models are dangerously good at rehearsing you into smoothness. Practiced answers converge toward well-formed completeness, which is the losing register. Rehearse <em>questions</em> with the machine. Rehearse answers against your own protocol lines, out loud, with the stumbles left in.</p>
+<div class="script-only">
 
+
+<p>Use these prompts after the topic, in a language model of your choice. Here the model is a sparring partner for your rehearsal, as it was in the task inversion.</p>
+<p>The first prompt makes the model show you the smooth answer first and then question you with the three follow-up types, one after the other. Keep its critique where it points to a missing discard or price. The second prompt rehearses moderation under pressure: a double question, an interruption, a question beside the point. The check question shows how much of your defense a model can produce without your protocols. Whatever it reproduces is not yet your trace. The warning matters most: a model trains answers toward polish, and polish is what loses the vote at the start. Rehearse questions with the machine and answers against your own protocol.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-standard" id="weiterdenken" data-chunk-num="27">
+<article class="chunk chunk-free width-standard" id="weiterdenken" data-chunk-num="30">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>7</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>0</i></span>
   
   <h2 class="chunk-heading">To think further</h2>
   <ul>
@@ -2511,26 +2726,37 @@ text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill
 <li>Does <strong>the open pool</strong> advantage strategic learners over deep ones? Bug, or honest incentive design?</li>
 <li>The <strong>price question</strong> in <em>your</em> future workplace: who asks it, and what happens where nobody does?</li>
 <li>What exactly makes <strong>your fear question</strong> frightening: information about the question, or about a gap it found?</li>
-<li>If stumbling reads as authenticity, what does that do to a cohort assessed in its <strong>second or third language</strong> – and how would you tell a reconstructed answer from a carefully rehearsed one?</li>
+<li>If stumbling reads as authenticity, what does that do to a cohort assessed in its <strong>second or third language</strong>, and how would you tell a reconstructed answer from a carefully rehearsed one?</li>
 </ul>
+<div class="script-only">
 
+
+<p>These questions are not answered in this topic, and they are not part of the assessment. Two of them turn the topic on itself. The open pool shows every question in advance, so it may favour people who learn strategically, and whether that is a flaw or an honest incentive is worth arguing. And if a stumble reads as authenticity, a cohort that presents in its second or third language may be read differently from native speakers, and how to tell a reconstructed answer from one that was carefully rehearsed is open. The fear question you wrote is a third one, for yourself: whether the question frightened you or the gap it found.</p>
+</div>
   
   
   
   
   
 </article>
-<article class="chunk chunk-free width-wide" id="lit-sources" data-chunk-num="28">
+<article class="chunk chunk-free width-wide" id="lit-sources" data-chunk-num="31">
   
-  <span class="chunk-num" aria-hidden="true"><i>2</i><i>8</i></span>
+  <span class="chunk-num" aria-hidden="true"><i>3</i><i>1</i></span>
   
   <h2 class="chunk-heading">Sources</h2>
-  <p>Modulhandbuch M.Sc. UXD (SPO WS 24/25), UXDM_MXUP: assessment SA + presentation (30 min), presentation plus moderated discussion graded as one performance with the seminar paper, self and social competencies (moderation) – the formal basis.</p>
+  <p>Modulhandbuch M.Sc. UXD (SPO WS 24/25), UXDM_MXUP: assessment SA + presentation (30 min), presentation plus moderated discussion graded as one performance with the seminar paper, self and social competencies (moderation): the formal basis.</p>
 <p>The question pool and the fear stack (Moodle, open from Topic 12; primary source: this course, built by task inversion).</p>
-<p>The grading anchors on the sheet: severity rubric (Topic 03, your own from Exercise U2), context rubric (Topic 06, versioned in Moodle), audit element (Topic 06), renunciation sentence (Topic 08), triple filing (Topic 10).</p>
-<p>Wiggins, G. (1998). Educative Assessment. – the classical foundation for transparency and authentic assessment forms (background, not required reading).</p>
-<p>NN/g: State of UX 2026 – &quot;careful judgment&quot; as the differentiating competence; the professional context this assessment form aims at.</p>
+<p>The grading anchors on the sheet: severity rubric (Topic 3, your own from Exercise U2), context rubric (Topic 6, versioned in Moodle), audit element (Topic 6), renunciation sentence (Topic 8), triple filing (Topic 10).</p>
+<p>Wiggins, G. (1998). Educative Assessment. The classical foundation for transparency and authentic assessment forms (background, not required reading).</p>
+<p>NN/g: State of UX 2026: &quot;careful judgment&quot; as the differentiating competence; the professional context this assessment form aims at.</p>
+<div class="script-only">
 
+
+<h3>Glossary</h3>
+<p>The <em>trace</em> is what building leaves in your thinking: decisions, discarded alternatives and their cost. A <em>smooth answer</em> is complete and well-formed and could be rebuilt by anyone with the documents. The <em>anatomy of a defense</em> has four links: <em>claim</em>, <em>evidence</em>, <em>limit</em> and <em>price</em>, where the price is the alternative you discarded. The three <em>follow-up types</em> are &quot;Why not otherwise?&quot; for the price, &quot;What if X changes?&quot; for the limit and &quot;How would you notice you were wrong?&quot; for the evidence. A <em>trace question</em> needs the person&#39;s own work; a <em>knowledge question</em> can be answered by a model and tests nothing about the person. The <em>machine test</em> sorts the two. An <em>expected-answer horizon</em> says what a strong answer contains and what marks a weak one. The <em>fear stack</em> holds the anonymous fear questions, and the <em>anchor sheet</em> records four looks: trace, anatomy, moderation and the hardest objection.</p>
+<h3>Sources</h3>
+<p>The formal basis is the module handbook of the M.Sc. UXD (SPO WS 24/25), UXDM_MXUP: seminar paper plus a 30-minute presentation with moderated discussion, graded as one performance, with moderation under self and social competencies. The question pool and the fear stack are primary material of this course, built in the task inversion and open in Moodle from Topic 12. The grading anchors come from Topics 3, 6, 8 and 10 and are versioned in Moodle. For background, G. Wiggins, <em>Educative Assessment</em> (1998), lays the classical foundation for transparent and authentic assessment, and the NN/g State of UX 2026 names careful judgment as the competence that sets UX professionals apart.</p>
+</div>
   
   
   

@@ -11,7 +11,7 @@
 | 3 | Severity: formula and rubric | The redesign wanted to do everything right and cost 1.7 stars: the most severe flaw bothers nobody in the review. | 3 |
 | 4 | The fidelity decision | High fidelity has become free – and therefore worthless as a signal of maturity. | 1 |
 | 5 | Building with the machine | The tool builds faster than you can think – so which of you is designing? | 2, 4 |
-| 6 | Anchor I: The audit lab | The generated UI passes every first glance and fails the concrete context. | 4, 3 |
+| 6 | The audit lab | At first glance, generated user interfaces look good; their flaws often show only in a concrete context. | 4, 3 |
 | 7 | Friction by design | The same company that defends friction as protection ran an install flow that 65 % of users abandoned, until one simplification cut the drop-offs by 60 %. | 3, 9 |
 | 8 | Notifications: designing against the filter | Your notification competes against an AI filter that summarizes, throttles, or silences it. | 7 |
 | 9 | Offline states and sync conflicts *(no in-class session this term – self-study from the script)* | The sync engine is production-ready in 2026 – the UX of the conflict case is unresearched. | 8 |

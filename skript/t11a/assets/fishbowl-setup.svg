@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
-  <title id="t">The hearing setup: fishbowl with four camps – inner circle two per camp, outer ring of observers with a mandate, rotating student chair with three duties</title>
-  <desc id="d">Left: two concentric circles. The outer ring holds observer seats with the mandate to note every unsourced claim on both sides. The inner circle holds eight seats, two per camp: Commission at the top, Defense on the right, child-protection NGO at the bottom, creative industry on the left. A yellow seat between Commission and Defense marks the rotating student chair. Right: the chair's three duties – keep time, demand the follow-up question, refuse to summarize – with the rule that the chair moderates and never judges, and the fishbowl swap after fifteen minutes.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+  <title id="t">The hearing setup: fishbowl with four camps, inner circle two per camp, outer ring of observers with a mandate, rotating student chair with three duties</title>
+  <desc id="d">Left: two concentric circles. The outer ring holds observer seats with the mandate to note every unsourced claim on both sides. The inner circle holds eight seats, two per camp: Commission at the top, Defense on the right, child-protection NGO at the bottom, creative industry on the left. A yellow seat between Commission and Defense marks the rotating student chair. Right: the chair's three duties (keep time, demand the follow-up question, refuse to summarize) and the sequence: openings of two minutes per camp, a cross-examination of sixteen minutes, and the swap of inner circle and outer ring after eight minutes.</desc>
   <style>
     text { font-family: Inter, "Neue Haas Unica", Helvetica, Arial, sans-serif; fill: #031121; }
     .camp { font-size: 21px; font-weight: 700; }
@@ -13,7 +13,8 @@
     .seat { fill: #1a2f6e; }
     .obs { fill: #9aa1aa; }
   </style>
-  <rect width="1200" height="560" fill="#ffffff"/>
+  <rect width="1200" height="440" fill="#ffffff"/>
+  <g transform="translate(30,-8) scale(0.8)">
 
   <!-- Outer ring -->
   <circle cx="390" cy="285" r="220" fill="#e5effb"/>
@@ -45,28 +46,32 @@
   <circle class="seat" cx="425" cy="400" r="12"/>
   <text class="camp" x="390" y="372" text-anchor="middle">NGO</text>
 
-  <circle class="seat" cx="275" cy="250" r="12"/>
-  <circle class="seat" cx="275" cy="320" r="12"/>
-  <text class="camp" x="316" y="292" text-anchor="middle">Creative</text>
-  <text class="camp" x="316" y="316" text-anchor="middle">industry</text>
+  <circle class="seat" cx="262" cy="250" r="12"/>
+  <circle class="seat" cx="262" cy="320" r="12"/>
+  <text class="camp" x="334" y="292" text-anchor="middle">Creative</text>
+  <text class="camp" x="334" y="316" text-anchor="middle">industry</text>
 
   <!-- Chair, yellow, on the inner circle -->
   <circle cx="497" cy="178" r="15" fill="#fcd430" stroke="#031121" stroke-width="2"/>
-  <text class="label" x="527" y="168">Chair –</text>
+  <text class="label" x="527" y="168">Chair:</text>
   <text class="label" x="527" y="190">a student, rotating</text>
 
   <!-- Captions -->
-  <text class="label" x="60" y="60">Outer ring: observers with a mandate –</text>
-  <text class="label" x="60" y="84">note every unsourced claim, both sides</text>
+  <text class="label" x="60" y="60">Outer ring: observers with a mandate,</text>
+  <text class="label" x="60" y="84">noting every unsourced claim, both sides</text>
   <text class="label" x="255" y="540">Inner circle: 2 per camp</text>
 
+  </g>
+
   <!-- Right panel: the chair's duties -->
-  <text class="head" x="740" y="120">The chair's three duties</text>
-  <text class="dutyn" x="740" y="180">1</text><text class="duty" x="775" y="180">keep time</text>
-  <text class="dutyn" x="740" y="230">2</text><text class="duty" x="775" y="230">demand the follow-up question</text>
-  <text class="dutyn" x="740" y="280">3</text><text class="duty" x="775" y="280">refuse to summarize</text>
-  <line x1="740" y1="315" x2="1140" y2="315" stroke="#c7cdd4" stroke-width="2"/>
-  <text class="rule" x="740" y="355">The chair moderates – never judges.</text>
-  <text class="hint" x="740" y="420">Fishbowl swap after 15:00 –</text>
-  <text class="hint" x="740" y="444">fresh voices, same roles.</text>
+  <text class="head" x="740" y="50">The chair's three duties</text>
+  <text class="dutyn" x="740" y="105">1</text><text class="duty" x="775" y="105">keep time</text>
+  <text class="dutyn" x="740" y="150">2</text><text class="duty" x="775" y="150">demand the follow-up question</text>
+  <text class="dutyn" x="740" y="195">3</text><text class="duty" x="775" y="195">refuse to summarize</text>
+  <line x1="740" y1="225" x2="1140" y2="225" stroke="#c7cdd4" stroke-width="2"/>
+  <text class="rule" x="740" y="270">Sequence</text>
+  <text class="duty" x="740" y="310">Openings: 2:00 per camp</text>
+  <text class="duty" x="740" y="345">Cross-examination: 16:00</text>
+  <text class="hint" x="740" y="385">Swap after 8:00: inner circle and</text>
+  <text class="hint" x="740" y="409">outer ring trade places, same camps.</text>
 </svg>
